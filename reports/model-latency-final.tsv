@@ -1,0 +1,10 @@
+registered_model	raw_model_tested	provider	api	status	http	latency_ms	note
+sub2api/gpt-5.4	sub2api/gpt-5.4	sub2api	openai-responses	PASS	200	1886	OK
+qiniu/claude-4.5-sonnet	claude-4.5-sonnet	qiniu	openai-completions	PASS	200	2022	OK
+ai98/gemini-3-pro-preview-thinking	gemini-3-pro-preview-thinking	ai98	openai-completions	PASS	200	5850	OK
+kimi-coding/kimi-for-coding	kimi-for-coding	kimi-coding	openai-completions	FAIL	401	199	"{""error"":{""message"":""The API Key appears to be invalid or may have expired. Please verify your credentials and try again."",""type"":""invalid_authentication_error""}}"
+zhongzhuan/aws.amazon/claude-sonnet-4-6:once	aws.amazon/claude-sonnet-4-6:once	zhongzhuan	openai-completions	PASS	200	3650	OK
+zhongzhuan/aws.amazon/claude-opus-4-5:once	aws.amazon/claude-opus-4-5:once	zhongzhuan	openai-completions	PASS	200	3937	OK
+zhongzhuan/aws.amazon/claude-opus-4-6:once	aws.amazon/claude-opus-4-6:once	zhongzhuan	openai-completions	PASS	200	3494	OK
+zhongzhuan-stock/claude-sonnet-4-6	claude-sonnet-4-6	zhongzhuan-stock	openai-completions	PASS	200	3188	OK
+zhongzhuan-stock/claude-opus-4-6	claude-opus-4-6	zhongzhuan-stock	openai-completions	PASS	200	3777	OK
