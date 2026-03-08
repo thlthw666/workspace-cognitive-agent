@@ -1,0 +1,11 @@
+provider	api	status	http	latency_ms	note
+kimi-coding	openai-completions	FAIL	401	177	"{""error"":{""message"":""The API Key appears to be invalid or may have expired. Please verify your credentials and try again."",""type"":""invalid_authentication_error""}}"
+default	openai-completions	PASS	200	288	OK
+ai98	openai-completions	PASS	200	992	OK
+sub2api	openai-responses	PASS	200	490	OK
+yunyi-claude	anthropic-messages	PASS	200	2891	OK
+qiniu	openai-completions	PASS	200	114	OK
+zhizengzeng	openai-completions	PASS	200	351	OK
+qiniu-minimax	openai-completions	PASS	200	151	OK
+zhongzhuan	openai-completions	PASS	200	1528	OK
+zhongzhuan-stock	openai-completions	PASS	200	1500	OK

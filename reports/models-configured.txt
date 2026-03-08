@@ -1,0 +1,9 @@
+sub2api/gpt-5.4
+kimi-coding/kimi-for-coding
+qiniu/claude-4.5-sonnet
+ai98/gemini-3-pro-preview-thinking
+zhongzhuan/aws.amazon/claude-sonnet-4-6:once
+zhongzhuan/aws.amazon/claude-opus-4-5:once
+zhongzhuan/aws.amazon/claude-opus-4-6:once
+zhongzhuan-stock/claude-sonnet-4-6
+zhongzhuan-stock/claude-opus-4-6
