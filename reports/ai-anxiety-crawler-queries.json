@@ -1,0 +1,26 @@
+[
+  {
+    "query": "AI 焦虑 技术革命 历史 失业 身份 控制感 2025 2026",
+    "researchGoal": "从中文网页侧补足中文叙事、中文语境下的公众表达与媒体观察。"
+  },
+  {
+    "query": "https://docs.openclaw.ai",
+    "researchGoal": "抓取 OpenClaw 官方文档入口，提取核心能力、定位与使用场景。"
+  },
+  {
+    "query": "https://github.com/openclaw/openclaw",
+    "researchGoal": "抓取 OpenClaw GitHub 仓库，提取开源定位、特性与生态信息。"
+  },
+  {
+    "query": "WEF Future of Jobs 2025 AI automation report",
+    "researchGoal": "补充劳动力市场结构变化与岗位再配置数据。"
+  },
+  {
+    "query": "IMF generative AI labor market exposure 2024 2025",
+    "researchGoal": "补充宏观机构关于AI暴露度、收入分配与不平等影响的数据。"
+  },
+  {
+    "query": "Anthropic Economic Index AI labor market research 2025",
+    "researchGoal": "补充生成式AI在真实任务层面的职业影响证据。"
+  }
+]
