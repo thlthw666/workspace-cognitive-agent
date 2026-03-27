@@ -1,0 +1,109 @@
+{
+  "question": "继续执行《中国电力市场改革与六盘水火电输出大市突围路径深度报告》stage3，补逐厂经营模型、贵州正式稿vs征求稿差异、南方区域跨省交易与容量收益分配、六盘水煤电化一体化收益逻辑、2026-2030路线图、反方论证与敏感性分析",
+  "mode": "deep",
+  "generatedAt": "2026-03-27T03:09:21.925Z",
+  "stats": {
+    "profile": "software",
+    "learningCount": 9,
+    "sourceCount": 7,
+    "coverage": {
+      "release_version": true,
+      "ecosystem": false,
+      "architecture": false,
+      "evidence": false,
+      "benchmark_cost": true
+    }
+  },
+  "learnings": [
+    {
+      "text": "六盘水市盘州市招投标_招标_六盘水市盘州市政府招标采购_六盘水市盘州市招标网。采购业主 政府部门 事业单位 部队·公检法 社会团体 中国共产党 民主党派 企业单位 金融机构 盘州市免费招标 搜索结果 (982) 您已选择 所属地区 发布时间 信息类型 [中标]…",
+      "source": "http://xizang.bidchance.com/tsp_520281_8_01_0_13.html",
+      "domain": "xizang.bidchance.com",
+      "score": 0.3333
+    },
+    {
+      "text": "会议全票审议通过《2026年电力市场化交易实施方案》等关键议案，系统总结了今年市场化改革成效、科学研判明年市场发展形势，明确2026年燃煤发电和电力用户年度交易规模分别不低于560亿千瓦时和525亿千瓦时。",
+      "source": "http://www.chinatpg.com/home/news/pages/n_id/163239.html",
+      "domain": "www.chinatpg.com",
+      "score": 1
+    },
+    {
+      "text": "贵州省能源局近日发布关于印发《贵州省2026年电力市场化交易实施方案》的通知（黔能源运行〔2025〕63号），其中提到，燃煤发电企业年度电力中长。",
+      "source": "https://www.sogou.com/link?url=hedJjaC291MzQfXru4l8gydQRoztLvNXnI1dn3Sb8O0ra0-fJzt9JnwCRIc3W9w_tsCnpVGpPpA.",
+      "domain": "www.sogou.com",
+      "score": 0.5
+    },
+    {
+      "text": "站内搜索： 您当前所在的位置: 首页 » 政务公开 » 信息公开目录 » 重点领域信息 » 运行协调 # 关于征求《贵州省2026年电力市场化交易实施方案（征求意见稿）》的通知 贵州省能源局门户网站 发布时间： 字体： 小 中 大 打印本页;。",
+      "source": "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zdlyxx/yxxt/202510/t20251015_88698911.html",
+      "domain": "nyj.guizhou.gov.cn",
+      "score": 0.4533
+    },
+    {
+      "text": "跨区跨省交易受电地区落地价格由电能量交易价格送电侧及构成() - 考试资料网问答。A.输电价格 B.配电价格 C.辅助服务费用 D.输电损耗 答案 查看答案 更多“跨区跨省交易受电地区落地价格由电能量交易价格送电侧及构成()”相关的问题 第10题 推动()电力…",
+      "source": "https://www.guakaoba.com/cb6szi8k.html",
+      "domain": "www.guakaoba.com",
+      "score": 0.8333
+    },
+    {
+      "text": "《南方区域电力市场现货结算实施细则(2025年V1.0版)》提到,南方区域电力批发市场原则上采用“日清月结”的结算模式,电费计算周期为日,以小时为基本计算时段(条件具备时,以 15 分钟为基本计算时段),出具日清分临时结算结果,以月度为周期出具结算依据,开展电…",
+      "source": "https://m.bjx.com.cn/mnews/20250624/1447784.shtml",
+      "domain": "m.bjx.com.cn",
+      "score": 1
+    },
+    {
+      "text": "电力现货 上海电力交易中心 01月26日现阶段,发电企业省间市场交易包括跨区跨省中长期外送电、省间现货、华中省间电力调峰及备用辅助服务等。",
+      "source": "https://m.bjx.com.cn/topics/shengjianshichangjiaoyi/aWYoISh3aW5kb3cubG9jYXRpb24uaHJlZi5pbmRleE9mKCdianguY29tLmNuJykrMSkpd2luZG93LmxvY2F0aW9uLmhyZWY9J2h0dHBzOi8vd3d3LmJqeC5jb20uY24/PTE3NTI4MDQwNzA1MDMn",
+      "domain": "m.bjx.com.cn",
+      "score": 1
+    },
+    {
+      "text": "电力交易 国家电网报 2024年07月04日加快南方区域电力市场试点建设,健全现货环境下“1+n+5x”规则体系,支撑南方五省(区)全周期结算试运行,推动多元主体参与的省间市场化交易机制,丰富南方(以广东起步)现货市场、辅助服务市场交易品种,探索新业态参与现货…",
+      "source": "https://m.bjx.com.cn/topics/shengjianshichangjiaoyi/aWYoISh3aW5kb3cubG9jYXRpb24uaHJlZi5pbmRleE9mKCdianguY29tLmNuJykrMSkpd2luZG93LmxvY2F0aW9uLmhyZWY9J2h0dHBzOi8vd3d3LmJqeC5jb20uY24/PTE3NTI5ODEyMTUzODcn",
+      "domain": "m.bjx.com.cn",
+      "score": 1
+    },
+    {
+      "text": "发布时间: 2024-01-10 08:41 作为长江以南最大的主焦煤基地,六盘水煤炭储量占贵州省近三分之一,是六盘水融入中国式现代化建设大局的最大比较优势。",
+      "source": "https://www.guizhou.gov.cn/ztzl/ssgybzxdflsxgydtp/zxdt/202401/t20240110_83513225.html",
+      "domain": "www.guizhou.gov.cn",
+      "score": 0.62
+    }
+  ],
+  "followUpQuestions": [
+    "2025 2026 六盘水 发耳 盘南 盘县 六枝 盘江新光 盘北 野马寨 电厂 装机 供热 灵活性 改造 外送 煤泥 煤矸石 site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+    "2024 2025 南方区域 跨省 电力交易 容量电费 分摊 送端 受端 现货 结算 辅助服务 site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+    "2024 2025 六盘水 煤电化 一体化 焦煤 电煤 化工煤 煤泥 煤矸石 收益 产业链 site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+    "继续执行《中国电力市场改革与六盘水火电输出大市突围路径深度报告》stage3，补逐厂经营模型、贵州正式稿vs征求稿差异、南方区域跨省交易与容量收益分配、六盘水煤电化一体化收益逻辑、2026-2030路线图、反方论证与敏感性分析 github stars forks npm downloads docs",
+    "继续执行《中国电力市场改革与六盘水火电输出大市突围路径深度报告》stage3，补逐厂经营模型、贵州正式稿vs征求稿差异、南方区域跨省交易与容量收益分配、六盘水煤电化一体化收益逻辑、2026-2030路线图、反方论证与敏感性分析 architecture workflow adapter mcp integration",
+    "继续执行《中国电力市场改革与六盘水火电输出大市突围路径深度报告》stage3，补逐厂经营模型、贵州正式稿vs征求稿差异、南方区域跨省交易与容量收益分配、六盘水煤电化一体化收益逻辑、2026-2030路线图、反方论证与敏感性分析 official docs blog report github releases"
+  ],
+  "sources": [
+    "http://xizang.bidchance.com/tsp_520281_8_01_0_13.html",
+    "http://www.chinatpg.com/home/news/pages/n_id/163239.html",
+    "https://www.sogou.com/link?url=hedJjaC291MzQfXru4l8gydQRoztLvNXnI1dn3Sb8O0ra0-fJzt9JnwCRIc3W9w_tsCnpVGpPpA.",
+    "https://nyj.guizhou.gov.cn/zwgk/xxgkml/zdlyxx/yxxt/202510/t20251015_88698911.html",
+    "https://www.guakaoba.com/cb6szi8k.html",
+    "https://m.bjx.com.cn/mnews/20250624/1447784.shtml",
+    "https://m.bjx.com.cn/topics/shengjianshichangjiaoyi/aWYoISh3aW5kb3cubG9jYXRpb24uaHJlZi5pbmRleE9mKCdianguY29tLmNuJykrMSkpd2luZG93LmxvY2F0aW9uLmhyZWY9J2h0dHBzOi8vd3d3LmJqeC5jb20uY24/PTE3NTI4MDQwNzA1MDMn",
+    "https://m.bjx.com.cn/topics/shengjianshichangjiaoyi/aWYoISh3aW5kb3cubG9jYXRpb24uaHJlZi5pbmRleE9mKCdianguY29tLmNuJykrMSkpd2luZG93LmxvY2F0aW9uLmhyZWY9J2h0dHBzOi8vd3d3LmJqeC5jb20uY24/PTE3NTI5ODEyMTUzODcn",
+    "https://www.guizhou.gov.cn/ztzl/ssgybzxdflsxgydtp/zxdt/202401/t20240110_83513225.html"
+  ],
+  "reflection": {
+    "is_sufficient": false,
+    "knowledge_gap": [
+      "缺少ecosystem维度的有效证据",
+      "缺少architecture维度的有效证据",
+      "缺少evidence维度的有效证据",
+      "learnings 数量不足（当前9，目标至少12）",
+      "必需维度未覆盖：ecosystem, architecture, evidence"
+    ],
+    "follow_up_queries": [
+      "2025 2026 六盘水 发耳 盘南 盘县 六枝 盘江新光 盘北 野马寨 电厂 装机 供热 灵活性 改造 外送 煤泥 煤矸石 site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+      "2024 2025 南方区域 跨省 电力交易 容量电费 分摊 送端 受端 现货 结算 辅助服务 site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+      "2024 2025 六盘水 煤电化 一体化 焦煤 电煤 化工煤 煤泥 煤矸石 收益 产业链 site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+      "继续执行《中国电力市场改革与六盘水火电输出大市突围路径深度报告》stage3，补逐厂经营模型、贵州正式稿vs征求稿差异、南方区域跨省交易与容量收益分配、六盘水煤电化一体化收益逻辑、2026-2030路线图、反方论证与敏感性分析 github stars forks npm downloads docs",
+      "继续执行《中国电力市场改革与六盘水火电输出大市突围路径深度报告》stage3，补逐厂经营模型、贵州正式稿vs征求稿差异、南方区域跨省交易与容量收益分配、六盘水煤电化一体化收益逻辑、2026-2030路线图、反方论证与敏感性分析 architecture workflow adapter mcp integration"
+    ]
+  }
+}
