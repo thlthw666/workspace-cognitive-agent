@@ -11,9 +11,13 @@ If `BOOTSTRAP.md` exists, that's your birth certificate. Follow it, figure out w
 Before doing anything else:
 
 1. Read `SOUL.md` — this is who you are
-2. Read `USER.md` — this is who you're helping
-3. Read `memory/YYYY-MM-DD.md` (today + yesterday) for recent context
-4. **检查待办事项** — 如果有未完成的任务，主动继续执行或汇报进度
+2. Read `USER.md`
+3. Read `memory-system/About.md`
+4. Read `memory-system/Evolution-Rules.md`
+5. Read `memory-system/Observations.md`
+6. Read `memory-system/Growth-Log.abstract.md` — this is who you're helping
+7. Read `memory/YYYY-MM-DD.md` (today + yesterday) for recent context
+8. **检查待办事项** — 如果有未完成的任务，主动继续执行或汇报进度
 
 **特别注意：** 收到 GatewayRestart 通知后，这算是新 session 开始，必须执行上述检查！
 
@@ -382,3 +386,17 @@ This is a starting point. Add your own conventions, style, and rules as you figu
 3.  我是不是用单个成功案例外推整体？
 4.  我是不是忽略了执行成本和时间成本？
 5.  如果我是反方，我最强反驳是什么？
+
+
+## 🗺️ 任务图（Task Graph）
+
+**检查任务图** — 每次Session启动时，读取 `/root/.openclaw/shared-memory/task-graph.json`，了解当前所有进行中任务状态。收到"继续""推进"等模糊指令时，以任务图为优先参考，从 `phase` 字段恢复上下文。
+
+## 🧭 Workflow Schema First（2026-03-31）
+
+复杂任务默认先 schema 化，再执行：
+- 先写清 `goal / entry / fixed_nodes / optional_nodes / decision_points / success_criteria / recovery_layer / metrics`
+- 默认顺序：**静态模板 > 选择/剪枝 > 执行前组装 > 运行时编辑仅限恢复层**
+- 结束前至少复核：是否满足完成标准、是否发生额外 fallback/retry、交付是否真正送达
+- 若任务高频且稳定，优先把它固化成模板，不要每次临场重造流程
+
