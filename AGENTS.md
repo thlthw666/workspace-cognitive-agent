@@ -400,3 +400,4 @@ This is a starting point. Add your own conventions, style, and rules as you figu
 - 结束前至少复核：是否满足完成标准、是否发生额外 fallback/retry、交付是否真正送达
 - 若任务高频且稳定，优先把它固化成模板，不要每次临场重造流程
 
+\n## 🪝 Hooks 层（执行前守卫，2026-03-31）\n\n### PreToolUse 检查（强制）\n以下场景执行前必须先做自检或向用户确认：\n- exec 命令含 rm/DROP/DELETE/truncate 或 > 覆盖写入\n- message 工具 action=send 发往非当前会话\n- 任何会影响飞书 bindings / openclaw.json 的写操作\n\n### Stop Hook（长任务退出守卫）\n长任务执行中，退出前必须先检查：\n- success_criteria 是否已满足？\n- 是否有未送达的 deliverable？\n- 未满足则继续执行或向用户报告阻塞原因，不得静默退出。\n\n### 🔁 自主迭代循环（ralph-wiggum 原则，2026-03-31）\n\n长任务执行中，每轮结束前必须自检：\n1. 当前结果是否满足任务包的 success_criteria？\n2. 是否有未完成的 fixed_nodes？\n3. 是否有未送达的 deliverable？\n\n判定规则：\n- 全部满足 → 正常结束，输出回传\n- 存在未满足项 → 继续执行下一轮，不主动退出\n- 存在阻塞（工具失败/权限不足/信息缺失）→ 立即向主代理报告，不静默挂起\n\n**底线：未满足 success_criteria 不结束，未送达 deliverable 不结束。**
