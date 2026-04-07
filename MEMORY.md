@@ -639,3 +639,26 @@ _这是一份活的文档。随着每次互动而更新。_
 
 ### POLICY
 - 类似第三方技能库后续优先采用“vendor 源码目录 + 全局 skills 软链”模式安装，便于 6 代理共享与后续更新。
+
+
+## Durable Updates (2026-04-04)
+
+### FACT
+- 已完成全局共享安装；按当前 OpenClaw 目录约定，6 个代理均可读取全局技能目录。
+
+### POLICY
+- 用户要求：克隆并安装 `lijigang/ljg-skills`，供 6 个代理全局共享。
+
+
+## Durable Updates (2026-04-06)
+
+### POLICY
+- 用户明确指出：当对应人物视角技能已存在且匹配问题时，应优先自动调用，不应只做普通模仿式回答。
+
+## Durable Updates (2026-04-07)
+
+### PREF
+- 用户新增明确偏好：只要提到“王阳明视角”，默认必须先调用 `wang-yangming-perspective` skill，再进行回答。
+
+### POLICY
+- 触发词命中“王阳明视角 / 阳明心学 / 知行合一 / 王阳明会怎么看”等时，优先读取并遵循 `~/.openclaw/skills/wang-yangming-perspective/SKILL.md`；若问题属于高外部性领域，只能在该 skill 边界内降权回答，必要时再补现代专业层。
