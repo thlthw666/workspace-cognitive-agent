@@ -1,0 +1,50 @@
+{
+  "question": "围绕进入AI时代、技术快速发展与OpenClaw展开，系统分析人类面对技术革新时的焦虑，要求历史发展观、穿透底层原因，并为个体给出可执行的小切口行动建议，最终用于5万字以上长文。",
+  "mode": "deep",
+  "generatedAt": "2026-03-09T04:47:20.317Z",
+  "stats": {
+    "learningCount": 0,
+    "sourceCount": 0,
+    "coverage": {
+      "price": false,
+      "futures": false,
+      "supply": false,
+      "demand": false,
+      "cost": false,
+      "policy_trade": false
+    }
+  },
+  "learnings": [],
+  "followUpQuestions": [
+    "AI 焦虑 技术革命 历史 失业 身份 控制感 2025 2026 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+    "AI 焦虑 技术革命 历史 失业 身份 控制感 2025 2026 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "https://docs.openclaw.ai 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+    "https://docs.openclaw.ai site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "https://github.com/openclaw/openclaw 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+    "https://github.com/openclaw/openclaw site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "WEF Future of Jobs 2025 AI automation report 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+    "WEF Future of Jobs 2025 AI automation report site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+  ],
+  "sources": [],
+  "reflection": {
+    "is_sufficient": false,
+    "knowledge_gap": [
+      "缺少price维度的有效证据",
+      "缺少futures维度的有效证据",
+      "缺少supply维度的有效证据",
+      "缺少demand维度的有效证据",
+      "缺少cost维度的有效证据",
+      "缺少policy_trade维度的有效证据",
+      "learnings 数量不足（当前0，目标至少12）",
+      "来源多样性不足（当前0，目标至少4）",
+      "必需维度未覆盖：price, futures, supply, demand, policy_trade, cost"
+    ],
+    "follow_up_queries": [
+      "AI 焦虑 技术革命 历史 失业 身份 控制感 2025 2026 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+      "AI 焦虑 技术革命 历史 失业 身份 控制感 2025 2026 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "https://docs.openclaw.ai 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+      "https://docs.openclaw.ai site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "https://github.com/openclaw/openclaw 官方 数据 最新 site:gov.cn OR site:stats.gov.cn"
+    ]
+  }
+}

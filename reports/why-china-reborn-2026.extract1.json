@@ -1,0 +1,128 @@
+{
+  "question": "为什么中国能重生？写在中国两会召开和中东战火交映之际",
+  "mode": "deep",
+  "generatedAt": "2026-03-05T02:57:14.986Z",
+  "stats": {
+    "learningCount": 11,
+    "sourceCount": 11,
+    "coverage": {
+      "price": false,
+      "futures": false,
+      "supply": false,
+      "demand": false,
+      "cost": false,
+      "policy_trade": false
+    }
+  },
+  "learnings": [
+    {
+      "text": "At the 2026 Shanghai Two Sessions, several long-term expatriate residents of Shanghai attended the delivery of the Shanghai Govern…",
+      "source": "https://english.shanghai.gov.cn/en-TwoSessionsLatest/20260207/777d2047f7934149a5312deecf9b09ac.html",
+      "domain": "english.shanghai.gov.cn",
+      "score": 0.9533
+    },
+    {
+      "text": "Featured New Report China Economic Update - December 2024 China’s growth is estimated at 4。",
+      "source": "http://www.worldbank.org/cn",
+      "domain": "www.worldbank.org",
+      "score": 1
+    },
+    {
+      "text": "China’sreformandopening-uppolicy,whichstartedin197—智能组卷(涵盖高中各科精品题库)高考组卷网。",
+      "source": "http://zujuan.ks5u.com/home.aspx?mod=home&ac=show&op=paper&pID=1927708",
+      "domain": "zujuan.ks5u.com",
+      "score": 1
+    },
+    {
+      "text": "WB revises China's GDP growth forecast。",
+      "source": "http://www.mwr.gov.cn/english/news/200605/t20060511_101743.html",
+      "domain": "www.mwr.gov.cn",
+      "score": 1
+    },
+    {
+      "text": "The bank now expects China’s economy to expand by 6。",
+      "source": "http://english.www.gov.cn/news/top_news/2017/10/05/content_281475898626860.htm",
+      "domain": "english.www.gov.cn",
+      "score": 1
+    },
+    {
+      "text": "Situation in the Red Sea \" NHS Supply Chain。",
+      "source": "https://www.supplychain.nhs.uk/news-article/situation-in-the-red-sea/",
+      "domain": "www.supplychain.nhs.uk",
+      "score": 1
+    },
+    {
+      "text": "The Paris-based adviser to 28 oil-consuming nations also predicted that primary world energy demand would grow by 1。",
+      "source": "http://www.china.org.cn/environment/news/2008-11/19/content_16790574.htm",
+      "domain": "www.china.org.cn",
+      "score": 1
+    },
+    {
+      "text": "China releases white paper on Belt and Road cooperation_ANHUI·CHINA。",
+      "source": "http://english.ah.gov.cn/News/564269781.html",
+      "domain": "english.ah.gov.cn",
+      "score": 1
+    },
+    {
+      "text": "China releases white paper on Belt and Road cooperation - BELT AND ROAD PORTAL。",
+      "source": "https://eng.yidaiyilu.gov.cn/p/04HQL2PL.html",
+      "domain": "eng.yidaiyilu.gov.cn",
+      "score": 1
+    },
+    {
+      "text": "GLOBALink | China releases white paper on Belt and Road cooperation_Xi Jinping and the Belt and Road_湖南·一带一路英文版。",
+      "source": "https://hnydyl-en.rednet.cn/content/646754/55/13147019.html",
+      "domain": "hnydyl-en.rednet.cn",
+      "score": 1
+    },
+    {
+      "text": "GLOBALink | China releases white paper on Belt and Road cooperation。",
+      "source": "http://english.anhuinews.com/newscenter/headline/202310/t20231011_7160094.html",
+      "domain": "english.anhuinews.com",
+      "score": 1
+    }
+  ],
+  "followUpQuestions": [
+    "China 2026 Two Sessions Government Work Report high-quality development site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "World Bank China GDP growth history 1978 reform and opening site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "IEA World Energy Outlook China oil import Middle East Hormuz Malacca site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "为什么中国能重生？写在中国两会召开和中东战火交映之际 现货价格 区间 元/吨 最新",
+    "为什么中国能重生？写在中国两会召开和中东战火交映之际 主力合约 基差 近30日",
+    "为什么中国能重生？写在中国两会召开和中东战火交映之际 产能 产量 开工率 最新"
+  ],
+  "sources": [
+    "https://english.shanghai.gov.cn/en-TwoSessionsLatest/20260207/777d2047f7934149a5312deecf9b09ac.html",
+    "http://www.worldbank.org/cn",
+    "http://zujuan.ks5u.com/home.aspx?mod=home&ac=show&op=paper&pID=1927708",
+    "http://www.mwr.gov.cn/english/news/200605/t20060511_101743.html",
+    "http://english.www.gov.cn/news/top_news/2017/10/05/content_281475898626860.htm",
+    "https://www.supplychain.nhs.uk/news-article/situation-in-the-red-sea/",
+    "http://www.china.org.cn/environment/news/2008-11/19/content_16790574.htm",
+    "http://english.ah.gov.cn/News/564269781.html",
+    "https://eng.yidaiyilu.gov.cn/p/04HQL2PL.html",
+    "https://hnydyl-en.rednet.cn/content/646754/55/13147019.html",
+    "http://english.anhuinews.com/newscenter/headline/202310/t20231011_7160094.html"
+  ],
+  "reflection": {
+    "is_sufficient": false,
+    "knowledge_gap": [
+      "缺少price维度的有效证据",
+      "缺少futures维度的有效证据",
+      "缺少supply维度的有效证据",
+      "缺少demand维度的有效证据",
+      "缺少cost维度的有效证据",
+      "缺少policy_trade维度的有效证据",
+      "learnings 数量不足（当前11，目标至少12）",
+      "必需维度未覆盖：price, futures, supply, demand, policy_trade, cost"
+    ],
+    "follow_up_queries": [
+      "China 2026 Two Sessions Government Work Report high-quality development site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "World Bank China GDP growth history 1978 reform and opening site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "IEA World Energy Outlook China oil import Middle East Hormuz Malacca site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+    ]
+  }
+}

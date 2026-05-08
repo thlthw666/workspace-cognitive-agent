@@ -1,0 +1,706 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 6,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-05T03:06:21.155Z",
+  "results": [
+    {
+      "query": "site:mfa.gov.cn 沙特 伊朗 北京声明 2023",
+      "researchGoal": "沙伊和解中方角色",
+      "category": "general",
+      "intentTokens": [
+        "沙特",
+        "伊朗",
+        "北京声明",
+        "沙伊和解中方角色"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:mfa.gov.cn 沙特 伊朗 北京声明 2023"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 1,
+        "maxDomainRatio": 1,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "中华人民共和国、沙特阿拉伯王国、伊朗伊斯兰共和国三方联合声明_中华人民共和国外交部",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_677172/xgxw_677178/202303/t20230310_11039137.shtml",
+          "snippet": "为响应中华人民共和国主席习近平关于中国支持沙特阿拉伯王国同伊朗伊斯兰共和国发展睦邻友好关系的积极倡议,根据习近平主席与沙特、伊朗两国领导人就中国承办和支持沙伊两国举行会谈所达成的共识,沙伊双方为了在兄弟关系框架下通过对话和外交方式解决双方分歧,以恪守《联合国宪章》、《伊斯兰合作组织宪章》的宗旨和原则以及国际规章和惯例,沙特国务大臣、内阁成员、国家安全顾问穆萨伊德·本·穆罕默德·艾班和伊朗最高国家安全委员会秘书阿里·沙姆哈尼分别率领沙特和伊朗代表团于2023年3月6至10日在北京举行会谈。 沙伊双方赞赏并感谢伊拉克共和国和阿曼苏丹国于2021年至2022年期间承办多轮对话。双方赞赏并感谢中国领导人和政府承办和支持此次会谈并推动其取得成功。三国宣布,沙特和伊朗达成一份协议,包括同意恢复双方外交关系,在至多两个月内重开双方使馆和代表机构;强调尊重各国主权,不干涉别国内政;双方同意两国外长举行会晤,启动上述工作,安排互派大使,并探讨加强双边关系。双方同意将激活两国于2001年4月17日(伊历1422年1月22日)签署的安全合作协议和于1998年5月27日(伊历1419年2月2日)签署的经济、贸易、投资、技术、科学、文化、体育和青年领域总协议。三国均表示愿尽一切努力,加强国际地区和平与安全。 此声明于2023年3月10日在北京发表。 声明由中华人民共和国代表、中共中央政治局委员、中央外事工作委员会办公室主任王毅,沙特阿拉伯王国代表、国务大臣、内阁成员、国家安全顾问穆萨伊德·本·穆罕默德·艾班,伊朗伊斯兰共和国代表、最高国家安全委员会秘书阿里·沙姆哈尼共同签署。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mfa.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:mfa.gov.cn 沙特 伊朗 北京声明 2023"
+        },
+        {
+          "title": "重要新闻_中华人民共和国外交部",
+          "url": "https://www.mfa.gov.cn/zyxw/202303/t20230310_11039137.shtml",
+          "snippet": "为响应中华人民共和国主席习近平关于中国支持沙特阿拉伯王国同伊朗伊斯兰共和国发展睦邻友好关系的积极倡议,根据习近平主席与沙特、伊朗两国领导人就中国承办和支持沙伊两国举行会谈所达成的共识,沙伊双方为了在兄弟关系框架下通过对话和外交方式解决双方分歧,以恪守《联合国宪章》、《伊斯兰合作组织宪章》的宗旨和原则以及国际规章和惯例,沙特国务大臣、内阁成员、国家安全顾问穆萨伊德·本·穆罕默德·艾班和伊朗最高国家安全委员会秘书阿里·沙姆哈尼分别率领沙特和伊朗代表团于2023年3月6至10日在北京举行会谈。 沙伊双方赞赏并感谢伊拉克共和国和阿曼苏丹国于2021年至2022年期间承办多轮对话。双方赞赏并感谢中国领导人和政府承办和支持此次会谈并推动其取得成功。三国宣布,沙特和伊朗达成一份协议,包括同意恢复双方外交关系,在至多两个月内重开双方使馆和代表机构;强调尊重各国主权,不干涉别国内政;双方同意两国外长举行会晤,启动上述工作,安排互派大使,并探讨加强双边关系。双方同意将激活两国于2001年4月17日(伊历1422年1月22日)签署的安全合作协议和于1998年5月27日(伊历1419年2月2日)签署的经济、贸易、投资、技术、科学、文化、体育和青年领域总协议。三国均表示愿尽一切努力,加强国际地区和平与安全。 此声明于2023年3月10日在北京发表。 声明由中华人民共和国代表、中共中央政治局委员、中央外事工作委员会办公室主任王毅,沙特阿拉伯王国代表、国务大臣、内阁成员、国家安全顾问穆萨伊德·本·穆罕默德·艾班,伊朗伊斯兰共和国代表、最高国家安全委员会秘书阿里·沙姆哈尼共同签署。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mfa.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:mfa.gov.cn 沙特 伊朗 北京声明 2023"
+        },
+        {
+          "title": "中国沙特伊朗三方联合委员会第二次会议联合新闻稿_中华人民共和国外交部",
+          "url": "https://www.mfa.gov.cn/wjbxw_new/202411/t20241120_11529542.shtml",
+          "snippet": "为跟进落实《北京协议》,中国、沙特、伊朗三方联合委员会第二次会议于2024年11月19日在利雅得举行。会议由沙特阿拉伯王国外交部副大臣胡莱吉主持,中华人民共和国外交部副部长邓励、伊朗伊斯兰共和国外交部负责政治事务的副部长拉万齐分别率团与会。 沙伊重申遵守《北京协议》所有条款,将继续通过恪守《联合国宪章》、《伊斯兰合作组织宪章》和国际法,包括在尊重国家主权、独立、安全的基础上,巩固双方睦邻友好关系。沙伊欢迎中方继续发挥积极作用,认为中方支持并跟进落实《北京协议》至关重要。 中方强调愿继续支持和鼓励沙伊采取行动,发展两国各领域关系。 三方欢迎沙伊关系不断取得进展,这为沙伊各层级各领域直接交流提供了机遇。当前地区紧张局势升级将对地区和全球安全带来严重后果,在此背景下,沙伊高层官员进行接触、会晤、互访非常重要。与会各方赞赏沙伊领事服务取得的进展,在2024年前10个月,为伊朗8.7万余名正朝人员和2.5万余名副朝人员提供了安心、安全的朝觐服务;赞赏沙伊新闻联合委员会召开首次会议;赞赏沙特·费萨尔亲王外交学院同伊朗外交部政治和国际问题研究所签署谅解备忘录;沙伊愿签署避免双重征税协定。三方期待扩大三方经济、政治等各领域合作。 三方呼吁立即停止以色列在巴勒斯坦和黎巴嫩的军事行动,谴责以色列攻击、侵犯伊朗主权和领土完整的行为,呼吁确保人道主义援助和救援畅通无阻进入巴勒斯坦和黎巴嫩。三方认为,持续的暴力循环和局势升级严重威胁地区和全球安全,包括海上安全。 三方重申支持在联合国主持下,根据有关国际认可的原则全面政治解决也门问题。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mfa.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:mfa.gov.cn 沙特 伊朗 北京声明 2023"
+        },
+        {
+          "title": "中沙伊三方联合委员会首次副部级会议联合新闻稿_中华人民共和国外交部",
+          "url": "https://www.mfa.gov.cn/web/wjbxw_new/202312/t20231216_11203739.shtml",
+          "snippet": "2023年12月15日,中沙伊三方联合委员会首次会议在北京闭幕。中共中央政治局委员、中央外办主任王毅集体会见沙伊代表团团长。会议由中国外交部副部长邓励主持,跟进《北京协议》落实进展,沙特外交部副大臣胡莱吉和伊朗外交部副部长巴盖里分别率沙方和伊方代表团与会。 会议回顾了沙特阿拉伯王国和伊朗伊斯兰共和国在中华人民共和国支持下于今年3月达成《北京协议》以来,两国关系在协议引领下取得的积极成果,包括在利雅得和德黑兰重开两国使馆、两国外长互访和会晤。沙伊双方均对中方在其中发挥的重要作用,以及主办此次会议表示赞赏。 沙伊双方表示坚持全面落实《北京协议》。中方强调将继续发挥建设性作用,支持沙伊双方持续迈出加强关系步伐。三方就各领域三方合作进行了探讨。 三方对加沙地带和约旦河西岸当前形势延宕表示担忧,认为这对地区和国际和平安全构成威胁,强调应立即停止在加沙地带的军事行动,以可持续方式救助平民,反对强制迁移巴勒斯坦人。三方强调任何涉及巴勒斯坦前途的安排都必须反映巴勒斯坦人民的意愿,支持巴勒斯坦人民的建国权和自决权。 与会人员强调继续举行三方联合委员会会议,决定应沙特阿拉伯王国邀请于2024年6月在沙特举行联合委员会第二次会议。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mfa.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:mfa.gov.cn 沙特 伊朗 北京声明 2023"
+        },
+        {
+          "title": "王毅：促成沙伊和解树立了政治解决热点问题新典范",
+          "url": "https://www.mfa.gov.cn/web/wjbzhd/202401/t20240109_11220467.shtml",
+          "snippet": "2024年1月9日,中共中央政治局委员、外交部长王毅在2023年国际形势与中国外交研讨会上表示,习近平主席与沙特、伊朗领导人深度沟通,促成沙特和伊朗跨越恩怨、相向而行。在中方大力支持下,三方达成《北京协议》,沙伊宣布恢复外交关系,进而在中东地区掀起“和解潮”。叙利亚重返阿盟大家庭,卡塔尔与巴林、阿联酋,叙利亚与突尼斯、沙特,伊朗与苏丹,土耳其与埃及等纷纷复交或实现关系正常化,中东的命运正在重回地区各国人民的手中。\n王毅说,沙伊和解是对话与和平的重大胜利,也是中国特色热点问题解决之道的有益实践。中国始终是积极、善意、可靠的斡旋者,从不迷信武力,从不寻求地缘私利,从不搞强加于人,始终支持中东人民独立自主探索发展道路,支持中东国家通过对话协商化解分歧。中国将继续做中东安全稳定的促进者、发展繁荣的合作者、团结自强的支持者,为地区和解、和平、和谐作出更多贡献。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mfa.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:mfa.gov.cn 沙特 伊朗 北京声明 2023"
+        },
+        {
+          "title": "王毅:促成沙伊和解树立了政治解决热点问题新典范_中华人民共和国外交部",
+          "url": "https://www.mfa.gov.cn/wjdt_674879/gjldrhd_674881/202401/t20240109_11220467.shtml",
+          "snippet": "2024年1月9日,中共中央政治局委员、外交部长王毅在2023年国际形势与中国外交研讨会上表示,习近平主席与沙特、伊朗领导人深度沟通,促成沙特和伊朗跨越恩怨、相向而行。在中方大力支持下,三方达成《北京协议》,沙伊宣布恢复外交关系,进而在中东地区掀起“和解潮”。叙利亚重返阿盟大家庭,卡塔尔与巴林、阿联酋,叙利亚与突尼斯、沙特,伊朗与苏丹,土耳其与埃及等纷纷复交或实现关系正常化,中东的命运正在重回地区各国人民的手中。 王毅说,沙伊和解是对话与和平的重大胜利,也是中国特色热点问题解决之道的有益实践。中国始终是积极、善意、可靠的斡旋者,从不迷信武力,从不寻求地缘私利,从不搞强加于人,始终支持中东人民独立自主探索发展道路,支持中东国家通过对话协商化解分歧。中国将继续做中东安全稳定的促进者、发展繁荣的合作者、团结自强的支持者,为地区和解、和平、和谐作出更多贡献。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mfa.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:mfa.gov.cn 沙特 伊朗 北京声明 2023"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:mfa.gov.cn 巴勒斯坦 各派 北京宣言 2024",
+      "researchGoal": "巴勒斯坦内部和解北京会谈",
+      "category": "general",
+      "intentTokens": [
+        "巴勒斯坦",
+        "各派",
+        "北京宣言",
+        "巴勒斯坦内部和解北京会谈"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:mfa.gov.cn 巴勒斯坦 各派 北京宣言 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 1,
+        "maxDomainRatio": 0.5,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "巴勒斯坦各派在京签署《关于结束分裂加强巴勒斯坦民族团结的北京宣言》_中华人民共和国外交部",
+          "url": "https://www.mfa.gov.cn/web/wjbz_673089/tpsp/202407/t20240723_11458769.shtml",
+          "snippet": "相关链接: 微信 外交部 亚洲雄风 澜沧江—湄公河合作中国秘书处 中东瞭望 直通非洲 宽广太平洋 国际风 中国国际法前沿 边海纵横 外交帮扶 外交部使团事务办公室 领事直通车 外事管理 外交财悟 青春外交 老外交官之家 中国国际问题研究院 世知社 世界知识 微博 外交部 直通非洲 欧亚风景线 中欧信使 宽广太平洋 聚焦拉美 战略安全与军控在线 外交帮扶 领事直通车 青春外交 外交部发言人办公室系列账号 微博 微信 抖音 快手 哔哩哔哩",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mfa.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:mfa.gov.cn 巴勒斯坦 各派 北京宣言 2024"
+        },
+        {
+          "title": "王毅在巴勒斯坦各派内部和解对话闭幕式上的致辞 — 中华人民共和国外交部",
+          "url": "http://svideo.mfa.gov.cn/web/wjbzhd/202407/t20240723_11458728.shtml",
+          "snippet": "各位巴勒斯坦朋友, 各位使节: 中国同巴勒斯坦是相互信任的好兄弟、好伙伴,两国传统友好早已深入人心。巴勒斯坦14个派别秉持民族大义齐聚北京,这是巴勒斯坦解放事业中的重要历史性时刻。中方对各派为和解付出的努力表示赞赏,对北京对话取得成功表示祝贺,支持14个派别共同签署《关于结束分裂加强巴勒斯坦民族团结的北京宣言》。 中国人讲,“兄弟齐心,其利断金”。阿拉伯谚语说,“合作方能无畏”。巴勒斯坦各派只有用一个声音说话,正义之声才能更加响亮,唯有携起手来并肩前进,民族解放事业才能取得成功。相信只要巴勒斯坦各派求同存异、勠力同心,就一定能够团结最广大的巴勒斯坦人民,不断壮大巴勒斯坦整体力量,争取更多国际理解和支持,为巴勒斯坦民族正义事业提供最强有力的保障。 这次巴勒斯坦各派齐聚北京对话,达成的最重要共识是实现14个派别的大和解、大团结,最核心成果是明确巴解组织是所有巴勒斯坦人民的唯一合法代表,最突出亮点是同意围绕加沙战后治理组建临时民族和解政府,最强烈呼吁是要根据联合国有关决议实现巴勒斯坦真正的独立建国。在此次对话过程中,巴各派都强烈表达了促进和解的意愿,展现了坚守民族大义的决心,为饱受苦难的巴勒斯坦人民带来了宝贵希望。 巴勒斯坦内部和解的关键是坚定信心,把握方向,循序渐进。只有不断凝聚共识,并将之付诸实践,和解进程才能越走越实,内部才能更加团结统一。 和解是巴勒斯坦各派内部事务,同时离不开国际社会支持。今天在场的还有一些重要国家的使节,无论是埃及、阿尔及利亚还是俄罗斯的朋友们都在场。在推动和解的道路上,中方同广大阿拉伯、伊斯兰国家的方向是相同的、目标是一致的。中方愿同有关各方加强沟通协调,为落实好今天达成的《北京宣言》而作出努力,为维护中东地区和平稳定发挥建设性作用。 各位朋友, 巴勒斯坦问题是中东问题的核心。中方在巴勒斯坦问题上从没有任何私利。我们看重的是道义,主张的是公正。我们是",
+          "score": null,
+          "source": "bocha",
+          "domain": "svideo.mfa.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:mfa.gov.cn 巴勒斯坦 各派 北京宣言 2024"
+        },
+        {
+          "title": "巴勒斯坦各派在京签署《关于结束分裂加强巴勒斯坦民族团结的北京宣言》_中华人民共和国外交部",
+          "url": "http://svideo.mfa.gov.cn/web/wjbz_673089/xghd_673097/202407/t20240723_11458692.shtml",
+          "snippet": "2024年7月23日,中共中央政治局委员、外交部长王毅在北京出席巴勒斯坦各派内部和解对话闭幕式,见证巴勒斯坦14个派别共同签署《关于结束分裂加强巴勒斯坦民族团结的北京宣言》。 王毅在致辞中表示,进入新时代以来,习近平主席多次提出解决巴勒斯坦问题的倡议和主张,为解决好巴勒斯坦问题贡献了中国智慧和中国方案。此次,巴勒斯坦14个派别秉持民族大义齐聚北京,这是巴勒斯坦解放事业中的重要历史性时刻。中方对各派为和解付出的努力表示赞赏,对北京对话取得成功并签署《北京宣言》表示祝贺。 王毅指出,巴勒斯坦各派只有用一个声音说话,正义之声才能更加响亮,唯有携起手来并肩前进,民族解放事业才能取得成功。这次巴勒斯坦各派齐聚北京对话,达成的最重要共识是实现14个派别的大和解、大团结,最核心成果是明确巴解组织是所有巴勒斯坦人民的唯一合法代表,最突出亮点是同意围绕加沙战后治理组建临时民族和解政府,最强烈呼吁是要根据联合国有关决议实现巴勒斯坦真正的独立建国。巴勒斯坦各派的内部和解进程关键是坚定信心,把握方向,循序渐进。只有不断凝聚共识,并将之付诸实践,和解进程才能越走越实,才能更加团结统一。和解是巴勒斯坦各派内部事务,同时离不开国际社会支持。在推动和解的道路上,中方同广大阿拉伯、伊斯兰国家的方向是相同的、目标是一致的。 王毅表示,巴勒斯坦问题是中东问题的核心。中方在巴勒斯坦问题上从没有任何私利,是最早承认巴勒斯坦解放组织和巴勒斯坦国的国家之一,始终坚定支持巴勒斯坦人民恢复民族合法权利。我们看重的是道义,主张的是公正。当前,加沙冲突仍在延宕,外溢影响不断扩散,地区冲突多点共振。为走出当前冲突困境,中方倡议“三步走”: 第一步是推动加沙地带尽快实现全面、持久、可持续停火,确保人道援助和救援准入。国际社会应在停火止战问题上进一步凝聚合力。 第二步是秉持“巴人治巴”原则,携手推进加沙战后治理。加沙是巴勒斯坦不可分",
+          "score": null,
+          "source": "bocha",
+          "domain": "svideo.mfa.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:mfa.gov.cn 巴勒斯坦 各派 北京宣言 2024"
+        },
+        {
+          "title": "巴勒斯坦各派在京签署《关于结束分裂加强巴勒斯坦民族团结的北京宣言》_中华人民共和国外交部",
+          "url": "https://www.mfa.gov.cn/wjbz_673089/xghd_673097/202407/t20240723_11458692.shtml",
+          "snippet": "2024年7月23日,中共中央政治局委员、外交部长王毅在北京出席巴勒斯坦各派内部和解对话闭幕式,见证巴勒斯坦14个派别共同签署《关于结束分裂加强巴勒斯坦民族团结的北京宣言》。 王毅在致辞中表示,进入新时代以来,习近平主席多次提出解决巴勒斯坦问题的倡议和主张,为解决好巴勒斯坦问题贡献了中国智慧和中国方案。此次,巴勒斯坦14个派别秉持民族大义齐聚北京,这是巴勒斯坦解放事业中的重要历史性时刻。中方对各派为和解付出的努力表示赞赏,对北京对话取得成功并签署《北京宣言》表示祝贺。 王毅指出,巴勒斯坦各派只有用一个声音说话,正义之声才能更加响亮,唯有携起手来并肩前进,民族解放事业才能取得成功。这次巴勒斯坦各派齐聚北京对话,达成的最重要共识是实现14个派别的大和解、大团结,最核心成果是明确巴解组织是所有巴勒斯坦人民的唯一合法代表,最突出亮点是同意围绕加沙战后治理组建临时民族和解政府,最强烈呼吁是要根据联合国有关决议实现巴勒斯坦真正的独立建国。巴勒斯坦各派的内部和解进程关键是坚定信心,把握方向,循序渐进。只有不断凝聚共识,并将之付诸实践,和解进程才能越走越实,才能更加团结统一。和解是巴勒斯坦各派内部事务,同时离不开国际社会支持。在推动和解的道路上,中方同广大阿拉伯、伊斯兰国家的方向是相同的、目标是一致的。 王毅表示,巴勒斯坦问题是中东问题的核心。中方在巴勒斯坦问题上从没有任何私利,是最早承认巴勒斯坦解放组织和巴勒斯坦国的国家之一,始终坚定支持巴勒斯坦人民恢复民族合法权利。我们看重的是道义,主张的是公正。当前,加沙冲突仍在延宕,外溢影响不断扩散,地区冲突多点共振。为走出当前冲突困境,中方倡议“三步走”: 第一步是推动加沙地带尽快实现全面、持久、可持续停火,确保人道援助和救援准入。国际社会应在停火止战问题上进一步凝聚合力。 第二步是秉持“巴人治巴”原则,携手推进加沙战后治理。加沙是巴勒斯坦不可分",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mfa.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:mfa.gov.cn 巴勒斯坦 各派 北京宣言 2024"
+        },
+        {
+          "title": "王毅在巴勒斯坦各派内部和解对话闭幕式上的致辞_中华人民共和国外交部",
+          "url": "https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202407/t20240723_11458728.shtml",
+          "snippet": "各位巴勒斯坦朋友, 各位使节: 中国同巴勒斯坦是相互信任的好兄弟、好伙伴,两国传统友好早已深入人心。巴勒斯坦14个派别秉持民族大义齐聚北京,这是巴勒斯坦解放事业中的重要历史性时刻。中方对各派为和解付出的努力表示赞赏,对北京对话取得成功表示祝贺,支持14个派别共同签署《关于结束分裂加强巴勒斯坦民族团结的北京宣言》。 中国人讲,“兄弟齐心,其利断金”。阿拉伯谚语说,“合作方能无畏”。巴勒斯坦各派只有用一个声音说话,正义之声才能更加响亮,唯有携起手来并肩前进,民族解放事业才能取得成功。相信只要巴勒斯坦各派求同存异、勠力同心,就一定能够团结最广大的巴勒斯坦人民,不断壮大巴勒斯坦整体力量,争取更多国际理解和支持,为巴勒斯坦民族正义事业提供最强有力的保障。 这次巴勒斯坦各派齐聚北京对话,达成的最重要共识是实现14个派别的大和解、大团结,最核心成果是明确巴解组织是所有巴勒斯坦人民的唯一合法代表,最突出亮点是同意围绕加沙战后治理组建临时民族和解政府,最强烈呼吁是要根据联合国有关决议实现巴勒斯坦真正的独立建国。在此次对话过程中,巴各派都强烈表达了促进和解的意愿,展现了坚守民族大义的决心,为饱受苦难的巴勒斯坦人民带来了宝贵希望。 巴勒斯坦内部和解的关键是坚定信心,把握方向,循序渐进。只有不断凝聚共识,并将之付诸实践,和解进程才能越走越实,内部才能更加团结统一。 和解是巴勒斯坦各派内部事务,同时离不开国际社会支持。今天在场的还有一些重要国家的使节,无论是埃及、阿尔及利亚还是俄罗斯的朋友们都在场。在推动和解的道路上,中方同广大阿拉伯、伊斯兰国家的方向是相同的、目标是一致的。中方愿同有关各方加强沟通协调,为落实好今天达成的《北京宣言》而作出努力,为维护中东地区和平稳定发挥建设性作用。 各位朋友, 巴勒斯坦问题是中东问题的核心。中方在巴勒斯坦问题上从没有任何私利。我们看重的是道义,主张的是公正。我们是",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mfa.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:mfa.gov.cn 巴勒斯坦 各派 北京宣言 2024"
+        },
+        {
+          "title": "王毅在巴勒斯坦各派内部和解对话闭幕式上的致辞_中华人民共和国外交部",
+          "url": "https://svideo.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202407/t20240723_11458728.shtml",
+          "snippet": "各位巴勒斯坦朋友, 各位使节: 中国同巴勒斯坦是相互信任的好兄弟、好伙伴,两国传统友好早已深入人心。巴勒斯坦14个派别秉持民族大义齐聚北京,这是巴勒斯坦解放事业中的重要历史性时刻。中方对各派为和解付出的努力表示赞赏,对北京对话取得成功表示祝贺,支持14个派别共同签署《关于结束分裂加强巴勒斯坦民族团结的北京宣言》。 中国人讲,“兄弟齐心,其利断金”。阿拉伯谚语说,“合作方能无畏”。巴勒斯坦各派只有用一个声音说话,正义之声才能更加响亮,唯有携起手来并肩前进,民族解放事业才能取得成功。相信只要巴勒斯坦各派求同存异、勠力同心,就一定能够团结最广大的巴勒斯坦人民,不断壮大巴勒斯坦整体力量,争取更多国际理解和支持,为巴勒斯坦民族正义事业提供最强有力的保障。 这次巴勒斯坦各派齐聚北京对话,达成的最重要共识是实现14个派别的大和解、大团结,最核心成果是明确巴解组织是所有巴勒斯坦人民的唯一合法代表,最突出亮点是同意围绕加沙战后治理组建临时民族和解政府,最强烈呼吁是要根据联合国有关决议实现巴勒斯坦真正的独立建国。在此次对话过程中,巴各派都强烈表达了促进和解的意愿,展现了坚守民族大义的决心,为饱受苦难的巴勒斯坦人民带来了宝贵希望。 巴勒斯坦内部和解的关键是坚定信心,把握方向,循序渐进。只有不断凝聚共识,并将之付诸实践,和解进程才能越走越实,内部才能更加团结统一。 和解是巴勒斯坦各派内部事务,同时离不开国际社会支持。今天在场的还有一些重要国家的使节,无论是埃及、阿尔及利亚还是俄罗斯的朋友们都在场。在推动和解的道路上,中方同广大阿拉伯、伊斯兰国家的方向是相同的、目标是一致的。中方愿同有关各方加强沟通协调,为落实好今天达成的《北京宣言》而作出努力,为维护中东地区和平稳定发挥建设性作用。 各位朋友, 巴勒斯坦问题是中东问题的核心。中方在巴勒斯坦问题上从没有任何私利。我们看重的是道义,主张的是公正。我们是",
+          "score": null,
+          "source": "bocha",
+          "domain": "svideo.mfa.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:mfa.gov.cn 巴勒斯坦 各派 北京宣言 2024"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:state.gov red sea task force operation prosperity guardian",
+      "researchGoal": "美方红海行动",
+      "category": "general",
+      "intentTokens": [
+        "red",
+        "sea",
+        "task",
+        "force",
+        "operation",
+        "prosperity",
+        "guardian",
+        "美方红海行动"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:state.gov red sea task force operation prosperity guardian"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.6667,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:state.gov red sea task force operation prosperity guardian",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0 -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Securing the Red Sea: A Global Response - State Department Home",
+          "url": "https://2021-2025.state.gov/securing-the-red-sea-a-global-response/",
+          "snippet": "Sailors stand ready in the Red Sea! ? Dedicated maintenance and drills ensure peak operational capabilities for Operation Prosperity Guardian. Led by Combined Task Force 153, this international effort promotes maritime security in the Red Sea and Gulf of Aden. pic.twitter.com/Enm8XGN6SZ\n\n— Department of Defense ?? (@DeptofDefense) December 28, 2023\n\nIn January, together with 13 allies and partners, the U.S. issued an unequivocal warning that Houthi rebels would face consequences if their attacks did not cease. Additionally, the UN Security Council passed a resolution demanding the Houthis end attacks on merchant and commercial vessels. [...] Houthi attacks on commercial ships in the Red Sea are doubling shipping costs to the United States and having real human impacts—increasing the costs of food, medicine, and fuel. pic.twitter.com/8D7nyEI0cE\n\n— Department of State (@StateDept) March 2, 2024\n\n#### Response from the International Community\n\nThe Houthis’ reckless assaults on commercial vessels in the Red Sea and the Gulf of Aden are clear violations of international law. In response, the United States and the international community have taken action to counter these attacks and protect the lives of innocent mariners. \n\nIn December, the United States launched Operation Prosperity Guardian, a coalition of more than 20 nations committed to defending international shipping and deterring Houthi attacks in the Red Sea. [...] The Houthis’ reckless and indiscriminate attacks on international shipping in the Red Sea and Gulf of Aden are creating even worse food shortages in Yemen, Ethiopia, and Sudan, affecting the most vulnerable people.  \n\nThis is because the Red Sea and Gulf of Aden are a high-traffic global shipping route used to deliver food, fuel, humanitarian assistance, and other essential commodities to destinations all over the world, including Yemen. \n\nYou may not realize that Houthi attacks against commercial shipping vessels in the Red Sea are directly impacting people’s lives. Ships taking longer journeys increase the cost of food, medicine, and fuel, as well as life-saving aid to people who need it most. ⤵️ pic.twitter.com/YIkX1numQa\n\n— Department of State (@StateDept) February 2, 2024",
+          "score": 0.9996923,
+          "source": "tavily",
+          "domain": "2021-2025.state.gov",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "site:state.gov red sea task force operation prosperity guardian"
+        },
+        {
+          "title": "Joint Statement from the 6th U.S.-Singapore Strategic Partnership ...",
+          "url": "https://2021-2025.state.gov/joint-statement-from-the-6th-u-s-singapore-strategic-partnership-dialogue/",
+          "snippet": "ongoing deployment for Operation Prosperity Guardian under Combined Task Force 153: Red Sea Maritime Security.  The co-chairs reiterated the governments’ December 19 joint statement along with over 40 other partners condemning Houthi interference with navigational rights and freedoms in the waters around the Arabian Peninsula, particularly the Red Sea. The co-chairs welcomed the recent signing of the Security of Supply Arrangement (SOSA) between the U.S. Department of Defense and Singapore Ministry of Defense in December 2023 that would enable both sides to better address unanticipated supply chain disruptions that could affect defense needs. They also lauded the recently held 7th Law Enforcement and Homeland Security and Safety Cooperation Dialogue, which focused on the growing threat of [...] The co-chairs reaffirmed the strong defense and security partnership underpinned by the 1990 Memorandum of Understanding Regarding United States Use of Facilities in Singapore, the 2005 Strategic Framework Agreement for a Closer Cooperation Partnership in Defense and Security and accompanying 2005 Defense Cooperation Agreement (DCA), and the 2015 Enhanced DCA. Both sides benefit from U.S. forces’ access to military facilities in Singapore, which supports the United States’ presence in and engagement of the region, as well as from the United States’ provision of overseas training and technology access to the Singapore Armed Forces (SAF). Our two militaries also participate in overseas operations together, including during the SAF’s ongoing deployment for Operation Prosperity Guardian under [...] Official websites use .gov\n\nSecure .gov websites use HTTPS\n\n2021-2025 ARCHIVED CONTENT\n\nYou are viewing ARCHIVED CONTENT released online from January 20, 2021 to January 20, 2025.\n\nContent in this archive site is NOT UPDATED, and links may not function.\n\nFor current information, go to www.state.gov.\n\nPolicy Issues\n\nCountries & Areas\n\nBureaus & Offices\n\nAbout\n\nMission\n\nHistory\n\nAdministrative\n\nLeadership\n\nDirectories\n\n# Joint Statement from the 6th U.S.-Singapore Strategic Partnership Dialogue\n\nMedia Note\n\nOffice of the Spokesperson\n\nFebruary 28, 2024\n\nThe following statement was released by the Governments of the United States of America and Singapore on the occasion of the 6th United States-Singapore Strategic Partnership Dialogue.\n\nBegin Text.",
+          "score": 0.9993228,
+          "source": "tavily",
+          "domain": "2021-2025.state.gov",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "site:state.gov red sea task force operation prosperity guardian"
+        },
+        {
+          "title": "U.S.-Singapore Relations - United States Department of State",
+          "url": "https://2021-2025.state.gov/u-s-singapore-relations/",
+          "snippet": "including Operation Prosperity Guardian under Combined Task Force 153: Red Sea Maritime Security.   Singapore was the first Southeast Asian country to join the Global Coalition to Defeat ISIS (D-ISIS), and the Singapore Armed Forces have deployed imagery analysis teams, KC-135 aircraft refueling tankers, and medical teams to the D-ISIS campaign.  Singapore has also played a critical role in our counterpiracy efforts, including serving as the Commander of the Gulf of Aden counterpiracy Combined Task Force 151 in 2018, as well as hosting the Regional Cooperation Agreement on Combating Piracy and Armed Robbery against Ships in Asia (ReCAAP) Information Sharing Centre.  In 2014, we launched an annual Law Enforcement and Homeland Security and Safety Cooperation Dialogue to discuss cooperation [...] The United States and Singapore cooperate on the full range of security issues, to include border security, maritime security, military preparedness, counter proliferation, cybersecurity, and counterterrorism.  The 1990 Memorandum of Understanding Regarding the United States Use of Facilities in Singapore, renewed in 2019, and the 2005 Strategic Framework Agreement for a Closer Cooperation Partnership in Defense and Security and the Defense Cooperation Agreement, enhanced in 2015, underpin this strong partnership.  Singapore also benefits from the Unites States’ provision of overseas training and technology access to the Singapore Armed Forces.   The two militaries also participate in overseas operations together, most recently including Operation Prosperity Guardian under Combined Task [...] Official websites use .gov\n\nSecure .gov websites use HTTPS\n\n2021-2025 ARCHIVED CONTENT\n\nYou are viewing ARCHIVED CONTENT released online from January 20, 2021 to January 20, 2025.\n\nContent in this archive site is NOT UPDATED, and links may not function.\n\nFor current information, go to www.state.gov.\n\nPolicy Issues\n\nCountries & Areas\n\nBureaus & Offices\n\nAbout\n\nMission\n\nHistory\n\nAdministrative\n\nLeadership\n\nDirectories\n\n# U.S.-Singapore Relations\n\nFact Sheet\n\nOffice of the Spokesperson\n\nJuly 30, 2024",
+          "score": 0.99926203,
+          "source": "tavily",
+          "domain": "2021-2025.state.gov",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "site:state.gov red sea task force operation prosperity guardian"
+        },
+        {
+          "title": "G7 Foreign Ministers Declaration on Maritime Security and Prosperity",
+          "url": "https://www.state.gov/g7-foreign-ministers-declaration-on-maritime-security-and-prosperity",
+          "snippet": "trade through the Suez Canal connecting the Mediterranean Sea to the Indian and Pacific Oceans. In this regard, we commend the efforts of EU’s maritime operation “Aspides” and U.S.-led operation “Prosperity Guardian”. [...] 5.   _Protecting Freedom of Trade_: In the past year, indiscriminate Houthi attacks in the Red Sea have endangered maritime security of vessels and their crews, disturbed international trade, and exposed neighboring countries to environmental hazards. Enabled by Iran’s military, financial, and intelligence support, these illegal attacks have also contributed to increased tension in the Middle East and Yemen, with severe repercussions on the intra-Yemeni peace process. The vessel “Galaxy Leader” seized by the Houthis must be released immediately. We appreciate the efforts of all those countries that have engaged to ensure freedom of navigation in the Red Sea, protecting crucial shipping lanes and helping to restore regular flows of trade through the Suez Canal connecting the Mediterranean [...] 2.   _Shadow Fleet Task Force_: We invite members of the Nordic-Baltic 8 (Denmark, Estonia, Finland, Iceland, Latvia, Lithuania, Norway, Sweden), and possibly others, to join participating G7 members in a Shadow Fleet Task Force to enhance monitoring and detection and to otherwise constrain the use of shadow fleets engaged in illegal, unsafe or environmentally perilous activities, building on the work of others active in this area. The Task Force will constitute a response by the participating States to the call by the International Maritime Organization in its Resolution A.1192(33) of 6 December 2023 for Members States and all relevant stakeholders to promote actions to prevent illegal operations in the maritime sector by shadow fleets and their flag states, including illegal operations",
+          "score": 0.9916196,
+          "source": "tavily",
+          "domain": "www.state.gov",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "site:state.gov red sea task force operation prosperity guardian"
+        },
+        {
+          "title": "Bahrain - United States Department of State",
+          "url": "https://www.state.gov/reports/country-reports-on-terrorism-2023/bahrain",
+          "snippet": "Bahrain hosts the U.S. Navy’s Fifth Fleet and the U.S. Naval Forces Central Command headquarters, as well as the International Maritime Security Construct and the Combined Maritime Forces multilateral maritime security coalitions.  In December, U.S. Secretary of Defense Austin announced in Bahrain the launch of Operation Prosperity Guardian with participation from 20 countries, including Bahrain, to protect commercial shipping in the Red Sea and the Gulf of Aden and defend shipping lanes from Houthi attacks emanating from Yemen. [...] In this section\n\n## Bahrain\n\nOverview:  The United States and Bahrain continued close counterterrorism cooperation in 2023.  In September, U.S. Secretary of State Blinken and Bahrain’s Crown Prince/Prime Minister Salman bin Hamad Al Khalifa signed the Comprehensive Security Integration and Prosperity Agreement (or C-SIPA) in Washington, a strategic security and economic framework to promote cooperation across the defense and security, trade and investment, and science and technology sectors.  Bahrain continued to support efforts to counter Iran’s malign activities in the region and acted as a global counterterrorism (CT) partner. [...] ## View report by:\n\n### On This Page\n\nTags\n\nWe use cookies to make our website work better and improve your experience. By continuing to use the site, you agree to our privacy policy.\n\nWe use cookies to make our website work better and improve your experience. By continuing to use the site, you agree to our privacy policy.\n\n### Have feedback about our website?\n\n### Note: we can’t address visa or passport issues through this box\n\n{{ error }}\n\n## Thank you!\n\nThank you for sharing your feedback!",
+          "score": 0.9993333,
+          "source": "tavily",
+          "domain": "www.state.gov",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:state.gov red sea task force operation prosperity guardian"
+        },
+        {
+          "title": "Senior Administration Officials On Yemen - State Department Home",
+          "url": "https://2021-2025.state.gov/senior-administration-officials-on-yemen/",
+          "snippet": "The United States and the international community have been united in our response and in condemning these attacks in the strongest terms and have taken extensive diplomatic action to counter these attacks.  Last month, the United States operated – launched Operation Prosperity Guardian, a coalition of more than 20 nations committed to defending international shipping and deterring Houthi attacks in the Red Sea.  The U.S. also joined more than 40 nations in condemning Houthi threats.  This month, together with 13 allies and partners, the U.S. issued an unequivocal warning that Houthi rebels would bear the consequences if their attacks did not cease.  And last week, the UN Security Council passed a resolution demanding the Houthis end attacks on merchant and commercial vessels. [...] SENIOR ADMINISTRATION OFFICIAL TWO:  No, I mean, I don’t think – we’re always – with the State Department, we always are looking for diplomatic opportunities to continue to engage and work with international partners and multilateral institutions to address both the international – the challenges with the international shipping in the Red Sea and addressing Houthis’ terrorist behavior.  We do work with international partners, again, when we talk about these designations and looking at countries to possibly do some more actions.  But again, this is part of a broader effort to look at all ways to engage to get them to stop this activity in the Red Sea and their destabilizing terrorist behavior.  But I’ll turn to [Senior Administration Official One] if she wants to talk a little bit about [...] I think the context is also one in which the recent attacks since November are really unacceptable.  We cannot sit idly by and watch what the Houthis are doing in the Red Sea and not recognize their actions for what they are, and so I think we have tried to design in this action a way to take forward what would be a natural response, which is to designate the Houthis, who are day in, day out committing terrorism in the Red Sea at the moment, as Specially Designated Global Terrorists, while making sure that given what we have learned, given how we are – the evolving situation on the ground in Yemen and trying to find a way forward, using unprecedented carveouts to minimize the humanitarian consequences that we saw with the Trump administration’s designation.",
+          "score": 0.9992679,
+          "source": "tavily",
+          "domain": "2021-2025.state.gov",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:state.gov red sea task force operation prosperity guardian"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:imo.org red sea shipping safety",
+      "researchGoal": "国际海事组织视角",
+      "category": "general",
+      "intentTokens": [
+        "red",
+        "sea",
+        "shipping",
+        "safety",
+        "国际海事组织视角"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:imo.org red sea shipping safety"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.8333,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:imo.org red sea shipping safety",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_domain_concentration:1 -> searx_low_relevance:0.4167"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "IMO Secretary-General spotlights seafarer safety amid ongoing Red ...",
+          "url": "https://www.imo.org/en/mediacentre/pages/WhatsNew-2073.aspx",
+          "snippet": "Logo\ndescription\n\n# IMO Secretary-General spotlights seafarer safety amid ongoing Red Sea attacks and resurging piracy\n\nIMO Secretary-General Arsenio Dominguez has underscored the plight of seafarers on the frontlines of maritime security threats, in light of ongoing attacks on shipping in the Red Sea as well as rising cases of piracy off the coast of Somalia. \n\nOpening the 108th session of the Maritime Safety Committee (MSC 108), which meets in London from 15 to 24 May 2024 to discuss maritime security and safety issues, he stated:  \n\n“The safety and well-being of seafarers remain of utmost importance, especially considering the ongoing challenges highlighted by recent distressing events in the Red Sea and off the coast of Somalia. [...] “Seafarers affected by these incidents must not be forgotten and it is incumbent upon us to pursue every available avenue to secure their safe return to their loved ones and their livelihoods.”   \n\nHe reiterated his call for the immediate release of the Galaxy Leader and its crew, who remain hijacked since November 2023. \n\nThe Committee, which deals with all matters related to maritime safety and maritime security under the scope of IMO, will discuss possible actions to address the critical situation facing shipping in the Red Sea. The issue continues to impact the global economy and freedom of navigation, while endangering the marine environment. It has already cost the lives of innocent seafarers. [...] “Seafarers affected by these incidents must not be forgotten and it is incumbent upon us to pursue every available avenue to secure their safe return to their loved ones and their livelihoods.”   \n\nHe reiterated his call for the immediate release of the Galaxy Leader and its crew, who remain hijacked since November 2023. \n\nThe Committee, which deals with all matters related to maritime safety and maritime security under the scope of IMO, will discuss possible actions to address the critical situation facing shipping in the Red Sea. The issue continues to impact the global economy and freedom of navigation, while endangering the marine environment. It has already cost the lives of innocent seafarers.",
+          "score": 0.8539252,
+          "source": "tavily",
+          "domain": "www.imo.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:imo.org red sea shipping safety"
+        },
+        {
+          "title": "[PDF] RESOLUTION MSC.564(108) (adopted on 23 May 2024)",
+          "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.564(108).pdf",
+          "snippet": "RESOLUTION MSC.564(108) (adopted on 23 May 2024) SECURITY SITUATION IN THE RED SEA AND GULF OF ADEN RESULTING FROM HOUTHI ATTACKS ON COMMERCIAL SHIPS AND SEAFARERS MSC 108/20/Add.1 Annex 17, page 1 I:\\MSC\\108\\MSC 108-20-Add.1.docx ANNEX 17 RESOLUTION MSC.564(108) (adopted on 23 May 2024) SECURITY SITUATION IN THE RED SEA AND GULF OF ADEN RESULTING FROM HOUTHI ATTACKS ON COMMERCIAL SHIPS AND SEAFARERS THE MARITIME SAFETY COMMITTEE, RECALLING the purposes of the International Maritime Organization (IMO) as set forth in Article 1 of the Convention, and the mission in the Strategic Plan of IMO to promote safe, secure, environmentally sound, efficient, and sustainable shipping through cooperation, REAFFIRMING its commitment to the principles enshrined in the United Nations Charter, the United [...] to the marine environment and consequential effects on the livelihoods of local communities, RECALLING ALSO the shipping industry best practice guidance promulgated through IMO's website and the industry security website, RECOGNIZING the IMO Secretary-General's commitment that IMO will continue to contribute to enhancing the safety of seafarers and transit of vessels of all States through the Red Sea and Gulf of Aden, and will closely monitor the situation, in collaboration with Member States and partners from the industry, 1 EXTENDS its deepest condolences to the families of those seafarers that lost their lives during the attack by the Houthis on the M/V True Confidence on 6 March 2024; 2 DEPLORES AND CONDEMNS in the strongest possible terms the illegal and unjustifiable attacks by the [...] 12 DETERMINES to keep this matter under review and take such further action as may be necessary in light of developments, and INVITES other relevant Committees to do likewise as appropriate; 13 ACKNOWLEDGES the IMO Secretary-General's commitment that IMO will continue to contribute to enhancing the safety of seafarers and transit of vessels of all States through the Red Sea and the Gulf of Aden and REQUESTS the Secretary-General to closely monitor the situation, in collaboration with Member States and international industry bodies.  RESOLUTION MSC.564(108) (adopted on 23 May 2024) SECURITY SITUATION IN THE RED SEA AND GULF OF ADEN RESULTING FROM HOUTHI ATTACKS ON COMMERCIAL SHIPS AND SEAFARERS RESOLUTION MSC.564(108) (adopted on 23 May 2024) SECURITY SITUATION IN THE RED SEA AND GULF OF",
+          "score": 0.7906115,
+          "source": "tavily",
+          "domain": "wwwcdn.imo.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:imo.org red sea shipping safety"
+        },
+        {
+          "title": "Maritime Safety Committee - 109th session (MSC 109), 2-6 ... - IMO.org",
+          "url": "https://www.imo.org/en/mediacentre/meetingsummaries/pages/msc-109th-session.aspx",
+          "snippet": "The Committee heard various statements delivered by Member States about the ongoing attacks on international shipping in the Red Sea area and the Black Sea area. \n\nThe Committee expressed concern over the safety and welfare of seafarers, freedom of navigation, threats to the marine environment and stability of the global supply chain resulting from the attacks by Houthis on commercial ships in the Red Sea and Gulf of Aden. \n\nThe Committee reiterated the call for the immediate release of the MV Galaxy Leader and its 25 seafarers which have remained captive since its hijacking in November 2023, marking a year of imprisonment of innocent seafarers. [...] \\\\\\\n\nThe Maritime Safety Committee met for its 109th session at IMO Headquarters in London (in-person with hybrid participation) from 2 to 6 December 2024. The meeting was chaired by Mrs. Mayte Medina of the United States, supported by Vice-Chair, Capt. Theofilos Mozas of Greece.    \n\n## MSC 109 highlights\n\n### 1. Attacks against seafarers and international shipping\n\nThe Committee heard various statements delivered by Member States about the ongoing attacks on international shipping in the Red Sea area and the Black Sea area. \n\nThe Committee expressed concern over the safety and welfare of seafarers, freedom of navigation, threats to the marine environment and stability of the global supply chain resulting from the attacks by Houthis on commercial ships in the Red Sea and Gulf of Aden. [...] The Committee expressed gratitude to the European Union for the support provided through Operation ASPIDES, as well as all Member States providing assets to the region. \n\nThe Committee commended the IMO Secretary-General's strong commitment and efforts, including his recent visit to the countries in the region, to re-establish safety and security in the Red Sea and the immediate release of the MV Galaxy Leader. The Committee also took note of statements related to the Black Sea area. \n\n### 2. Amendments to mandatory IGC and IGF Codes adopted\n\nThe Committee adopted amendments to the following mandatory Codes under SOLAS:\n\nInternational Code for the Construction and Equipment of Ships Carrying Liquefied Gases in Bulk (IGC Code)",
+          "score": 0.7593865,
+          "source": "tavily",
+          "domain": "www.imo.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:imo.org red sea shipping safety"
+        },
+        {
+          "title": "Dark fleet, decarbonization and geopolitical pressures remain top ...",
+          "url": "https://www.imo.org/en/mediacentre/pressbriefings/pages/dark-fleet-decarbonization-geopolitics-top-maritime-focus-areas.aspx",
+          "snippet": "Red Sea region\n\nIMO has confirmed reports of at least 69 attacks on international shipping in the Red Sea area, occurring between November 2023 and November 2024. None have been reported to IMO since November 2024. These illegal and unjustifiable attacks have resulted in widespread impacts on the industry and global economy.\n\nThe Secretary-General said that efforts are ongoing to secure the release of the MV Galaxy Leader and its 25-person crew, who remain detained since the ship was taken hostage in November 2023.\n\nAs his first mission of the year, the Secretary-General will be in Egypt next week to open the IMO Regional Presence Office in Alexandria, to coordinate technical assistance in the region to support maritime safety, security and environmental protection. [...] The Secretary-General called on all Member States to carry out their obligations as Parties to IMO instruments, in line with the resolution adopted by the IMO Assembly in December 2023. The issue will be discussed further at the upcoming session of the IMO’s Legal Committee (24 to 28 March 2025).\n\nRed Sea region\n\nIMO has confirmed reports of at least 69 attacks on international shipping in the Red Sea area, occurring between November 2023 and November 2024. None have been reported to IMO since November 2024. These illegal and unjustifiable attacks have resulted in widespread impacts on the industry and global economy. [...] Mr. Dominguez said: “Sub-standard shipping has been on IMO’s agenda for many years. Not a single ship that does not meet the required IMO standards should be operating out there. That’s why we are ramping up the way that we provide technical cooperation and capacity-building to Member States [to effectively enforce IMO regulations].”\n\nWhile IMO does not impose sanctions, it follows sanctions set by the UN Security Council.\n\nThe Secretary-General called on all Member States to carry out their obligations as Parties to IMO instruments, in line with the resolution adopted by the IMO Assembly in December 2023. The issue will be discussed further at the upcoming session of the IMO’s Legal Committee (24 to 28 March 2025).\n\nRed Sea region",
+          "score": 0.74229145,
+          "source": "tavily",
+          "domain": "www.imo.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:imo.org red sea shipping safety"
+        },
+        {
+          "title": "Red Sea area - International Maritime Organization",
+          "url": "https://www.imo.org/en/MediaCentre/HotTopics/Pages/Red-Sea.aspx",
+          "snippet": "Contact us Careers\n\nEnglish Français Español Русский العربية 汉语\n\nIMO WEB ACCOUNTS\n\n# Red Sea area\n\n Home\n Media Centre\n Hot Topics\n Red Sea area\n\nConflict-related attacks in the Red Sea area - general information.\n\nThis page provides (non-exhaustive) relevant information and links.\n\nThe IMO Secretary-General has condemned the attacks against international shipping in the Red Sea area and reiterated the strong commitment of the International Maritime Organization to protect seafarers, ships and cargoes. Seafarer safety is paramount.\n\n### Highlighted incidents\n\nIMO is closely monitoring the incidents taking place in the Red Sea area. Download the latest list of incidents.\n\n#### 2025\n\nMV Minervagracht [...] ### Red Sea Project for maritime security\n\nThe Regional Programme for Maritime Security in the Red Sea Area, funded by the European Union, aims to develop capacities and promote adequate security and safety standards for maritime, port and land-based law-enforcement authorities, regional dialogue at the operational-level based on sound maritime domain awareness (MDA). IMO is working closely with the International Criminal Police Organization (INTERPOL), the United Nations Office on Drugs and Crime (UNODC), and the Intergovernmental Authority on Development (IGAD).\n\nProject countries: Djibouti, Ethiopia, Somalia, Sudan, and Yemen.\n\nRead more.\n\n### Port security project - South Atlantic and Indian Oceans [...] The project on Port Security and Safety of Navigation in Eastern and Southern Africa and the Indian Ocean is Sponsored by the European Union, under the overall strategic direction of the Indian Ocean Commission (IOC), and implemented jointly with the International Criminal Police Organization (INTERPOL) and the United Nations Office on Drugs and Crime (UNODC).\n\nProject countries: Angola, Comoros, Kenya, Madagascar, Mauritius, Mozambique, Namibia, Seychelles and the United Republic of Tanzania.\n\nRead more.\n\n### Communications received from Member States\n\nCommunications from Member States and Associate Members are available on IMODOCS.\n\nLatest communications received and circulated:",
+          "score": 0.709684,
+          "source": "tavily",
+          "domain": "www.imo.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:imo.org red sea shipping safety"
+        },
+        {
+          "title": "IMO condemns “illegal, unjustifiable” attacks on ships in ...",
+          "url": "https://www.imo.org/en/MediaCentre/PressBriefings/pages/IMO-MSC-resolution-Red-Sea.aspx",
+          "snippet": "Logo\ndescription\n\n# IMO condemns “illegal, unjustifiable” attacks on ships in Red Sea\n\nIMO Member States call for an immediate end to ongoing attacks on ships and seafarers transiting through the Red Sea and Gulf of Aden.\n\nfigure\n\nThe IMO Maritime Safety Committee (MSC) condemns attacks on commercial vessels in the Red Sea area.\n\nMember States of the International Maritime Organization (IMO) - the UN agency that regulates global shipping - have called for an immediate end to ongoing attacks on ships and seafarers transiting through the Red Sea and Gulf of Aden. [...] The resolution, adopted on 23 May, encouraged ship operators and vessels to carefully assess the nature and unpredictability of recent events, as well as the potential of continued attacks in the area, when considering transit plans. \n\nThe Maritime Safety Committee met for its 108th session from 15 to 24 May.\n\nRead full MSC 108 meeting summary\n\nMember States of the International Maritime Organization (IMO) - the UN agency that regulates global shipping - have called for an immediate end to ongoing attacks on ships and seafarers transiting through the Red Sea and Gulf of Aden.",
+          "score": 0.6897452,
+          "source": "tavily",
+          "domain": "www.imo.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:imo.org red sea shipping safety"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:reuters.com China Saudi Iran deal March 2023",
+      "researchGoal": "主流媒体复核",
+      "category": "general",
+      "intentTokens": [
+        "saudi",
+        "iran",
+        "deal",
+        "march",
+        "主流媒体复核"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:reuters.com China Saudi Iran deal March 2023"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:reuters.com China Saudi Iran deal March 2023",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0 -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Saudi Arabia urges improved maritime security in Gulf as ties with ...",
+          "url": "https://www.reuters.com/world/middle-east/saudi-foreign-minister-arrives-tehran-amid-rapprochement-iran-tv-2023-06-17/",
+          "snippet": "Iran and Saudi Arabia agreed in March, in a deal brokered by China, to end a diplomatic rift and reestablish relations following years of",
+          "score": 0.9980732,
+          "source": "tavily",
+          "domain": "www.reuters.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:reuters.com China Saudi Iran deal March 2023"
+        },
+        {
+          "title": "Reaction to Iran and Saudi Arabia resuming ties - Reuters",
+          "url": "https://www.reuters.com/world/middle-east/reaction-iran-saudi-arabia-resuming-ties-2023-03-10/",
+          "snippet": "March 10 (Reuters) - Here are some key quotes and reactions after Iran and Saudi Arabia agreed on Friday to re-establish relations in deal announced after four days of previously undisclosed talks in Beijing.\n\n## STATEMENT ISSUED BY IRAN, SAUDI ARABIA AND CHINA\n\nTehran and Riyadh agreed \"to resume diplomatic relations between them and re-open their embassies and missions within a period not exceeding two months\".\n\nThe Reuters Gulf Currents newsletter is a weekly briefing from Doha on geopolitics with the latest news from the Iran conflict. Sign up here.\n\n\"The agreement includes their affirmation of the respect for the sovereignty of states and the non-interference in internal affairs,\" the statement said.\n\nAdvertisement · Scroll to continue [...] ## U.N. SECRETARY-GENERAL ANTONIO GUTERRES\n\nU.N. Secretary-General Antonio Guterres welcomed the deal and praised China, Oman and Iraq for promoting the talks.\n\n\"Good neighbourly relations between Iran and Saudi Arabia are essential for the stability of the Gulf region,\" U.N. spokesperson Stephane Dujarric said in a statement.\n\n\"The Secretary-General reiterates his readiness to use his good offices to further advance regional dialogue to ensure durable peace and security in the Gulf region,\" he said.\n\n## CHIEF NEGOTIATOR OF YEMEN'S IRAN-BACKED HOUTHI MOVEMENT, MOHAMMED ABDULSALAM\n\n\"The region needs the resumption of normal ties between its countries for the Islamic nation to reclaim its lost security as a result of foreign interference.\"\n\nHEZBOLLAH [...] Advertisement · Scroll to continue\n\n## IRAN’S FOREIGN MINISTER HOSSEIN AMIRABDOLLAHIAN\n\n\"The neighbourhood policy, as the key axis of the Iranian government’s foreign policy, is strongly moving in the right direction and the diplomatic apparatus is actively behind the preparation of more regional steps.\"\n\nCHINA'S TOP DIPLOMAT WANG YI\n\n\"This is a victory for dialogue, a victory for peace, offering major good news at a time of much turbulence in the world.\"\n\nChina will continue to play a constructive role in handling hotspot issues in the world and demonstrate its responsibility as a major nation, Wang said. \"The world is not just limited to the Ukraine issue,\" he said.\n\n## U.S. PRESIDENT JOE BIDEN",
+          "score": 0.9832145,
+          "source": "tavily",
+          "domain": "www.reuters.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:reuters.com China Saudi Iran deal March 2023"
+        },
+        {
+          "title": "Middle East flashpoints that could be affected by Saudi-Iran deal",
+          "url": "https://www.reuters.com/world/middle-east/middle-east-flashpoints-that-could-be-affected-by-saudi-iran-deal-2023-03-12/",
+          "snippet": "Skip to main content\n\n# Middle East flashpoints that could be affected by Saudi-Iran deal\n\nBy Reuters\n\nChina's director of the Office of the Central Foreign Affairs Commission Wang Yi, Ali Shamkhani, the secretary of Iran’s Supreme National Security Council and Saudi national security adviser  Musaad bin Mohammed Al Aiban meet in Beijing\n\nWang Yi, a member of the Political Bureau of the Communist Party of China (CPC) Central Committee and director of the Office of the Central Foreign Affairs Commission, Ali Shamkhani, the secretary of Iran’s Supreme National Security Council, and Minister of State and national security adviser of Saudi Arabia Musaad bin Mohammed Al... Purchase Licensing Rights, opens new tab Read more [...] BEIRUT, March 12 (Reuters) - Here is a summary of the situation in parts of the Middle East where Iran and Saudi Arabia have been involved in proxy conflicts and which could be affected by a Beijing-brokered deal to re-establish relations between the two regional powers.\n\n## YEMEN\n\nRiyadh intervened in Yemen at the head of a Western-backed coalition in 2015 against the Houthi movement after the Iran-aligned group ousted the internationally recognised government from power in the capital, Sanaa.\n\nThe Reuters Gulf Currents newsletter is a weekly briefing from Doha on geopolitics with the latest news from the Iran conflict. Sign up here.\n\nAdvertisement · Scroll to continue [...] Advertisement · Scroll to continue\n\n## SYRIA\n\nIran has offered military, economic and diplomatic support to President Bashar al-Assad since his crackdown of protests in 2011 left him isolated.\n\nChina also provided cover for Syria at the United Nations and kept up economic and political ties with Damascus.\n\nEarly on, Riyadh backed insurgents trying to topple Assad to weaken Tehran. But as Iran's support helped Assad turn the tide, Saudi backing for the armed and political opposition has waned.\n\nThe Saudi-Iranian deal comes as Arab isolation of Assad is thawing. Saudi has said more engagement could lead to Syria's return to the Arab League.\n\nSyria's foreign ministry welcomed the deal as an \"important step\" that could boost regional stability. The opposition's umbrella body did not comment.",
+          "score": 0.9807288,
+          "source": "tavily",
+          "domain": "www.reuters.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:reuters.com China Saudi Iran deal March 2023"
+        },
+        {
+          "title": "Frustrated Khamenei pushed for Saudi-Iran deal clinched in China",
+          "url": "https://www.reuters.com/world/middle-east/frustrated-khamenei-pushed-saudi-iran-deal-clinched-china-2023-03-16/",
+          "snippet": "The deal was struck after a seven-year diplomatic rupture. For Saudi Arabia, a deal could mean improved security. In 2019, the kingdom blamed",
+          "score": 0.9973888,
+          "source": "tavily",
+          "domain": "www.reuters.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:reuters.com China Saudi Iran deal March 2023"
+        },
+        {
+          "title": "China's Xi speaks with Saudi crown prince, supports Saudi-Iran talks",
+          "url": "https://www.reuters.com/world/chinas-xi-speaks-with-saudi-crown-prince-supports-saudi-iran-talks-2023-03-28/",
+          "snippet": "Xi recently helped broker , opens new tab a surprise deal between Iran and Saudi Arabia, Middle East rivals, earlier this month to restore",
+          "score": 0.9951325,
+          "source": "tavily",
+          "domain": "www.reuters.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:reuters.com China Saudi Iran deal March 2023"
+        },
+        {
+          "title": "Saudi, Iranian foreign ministers to meet to pave way to re-open ...",
+          "url": "https://www.reuters.com/world/middle-east/saudi-iranian-foreign-ministers-meet-pave-way-re-open-embassies-saudi-state-news-2023-03-22/",
+          "snippet": "The deal between the regional powers, Sunni Muslim Saudi Arabia and long-time rival Shi'ite Iran, brokered by China, was announced after",
+          "score": 0.994089,
+          "source": "tavily",
+          "domain": "www.reuters.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:reuters.com China Saudi Iran deal March 2023"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:apnews.com Gaza ceasefire resolution 2728",
+      "researchGoal": "事件时间线复核",
+      "category": "general",
+      "intentTokens": [
+        "gaza",
+        "ceasefire",
+        "resolution",
+        "事件时间线复核"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:apnews.com Gaza ceasefire resolution 2728"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:apnews.com Gaza ceasefire resolution 2728",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_domain_concentration:1 -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Israel's Cabinet approves deal for ceasefire in Gaza - AP News",
+          "url": "https://apnews.com/article/israel-palestinians-hamas-war-news-01-17-2025-9a97e6c7b2badb3d3e278ab090d6ad15",
+          "snippet": "The government announced the approval after 1 a.m. Jerusalem time and confirmed the ceasefire will go into effect on Sunday. The hourslong Cabinet meeting went well past the beginning of the Jewish Sabbath, a sign of the moment’s importance. In line with Jewish law, the Israeli government usually halts all business for the Sabbath except in emergency cases of life or death.\n\nMediators Qatar and the United States announced the ceasefire on Wednesday, but the deal was in limbo for more than a day as Prime Minister Benjamin Netanyahu insisted there were last-minute complications that he blamed on the Hamas militant group. On Friday, the smaller security Cabinet recommended approving the deal. [...] The second — and much more difficult — phase of the ceasefire is meant to be negotiated during the first. The remainder of the hostages, including male soldiers, are to be released during this phase.\n\nBut Hamas has said it will not release the remaining captives without a lasting ceasefire and a full Israeli withdrawal, while Israel has vowed to keep fighting until it dismantles the group and to maintain open-ended security control over the territory.\n\nLonger-term questions about postwar Gaza remain, including who will rule the territory or oversee the daunting task of reconstruction.\n\nThe conflict has destabilized the Middle East and sparked worldwide protests. It also highlighted political tensions inside Israel, drawing fierce resistance from Netanyahu’s far-right coalition partners. [...] Relatives and friends of people killed and abducted by Hamas and taken into Gaza, react to the ceasefire announcement as they take part in a demonstration in Tel Aviv, Israel, Wednesday, Jan. 15, 2025. (AP Photo/Oded Balilty)\n\nRelatives and friends of people killed and abducted by Hamas and taken into Gaza, react to the ceasefire announcement as they take part in a demonstration in Tel Aviv, Israel, Wednesday, Jan. 15, 2025. (AP Photo/Oded Balilty)\n\nJERUSALEM (AP) — Israel’s Cabinet approved a deal early Saturday for a ceasefire in Gaza that would release dozens of hostages held there and pause the 15-month war with Hamas, bringing the sides a step closer to ending their deadliest and most destructive fighting ever.",
+          "score": 0.96538115,
+          "source": "tavily",
+          "domain": "apnews.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:apnews.com Gaza ceasefire resolution 2728"
+        },
+        {
+          "title": "Many unresolved questions remain as a ceasefire begins in Gaza",
+          "url": "https://apnews.com/article/gaza-war-ceasefire-next-steps-israel-palestinians-9c2044da8a891e87aaa3b127d9fb9724",
+          "snippet": "CAIRO (AP) — Bombardment stopped and Israeli troops pulled back in Gaza on Friday under a ceasefire between Israel and Hamas. But will the agreement lead, as U.S. President Donald Trump proclaimed, to “a Strong, Durable, and Everlasting Peace”?\n\nIt took pressure on Israel and Hamas from the United States, Arab countries and Turkey, each saying it was time to end a two-year war that has devastated the Gaza Strip, killed tens of thousands of Palestinians, sparked other conflicts around the region and increasingly isolated Israel.\n\nThat push sealed an agreement on a first phase that is to free the remaining living Israeli hostages within days in exchange for the release of hundreds of Palestinians imprisoned by Israel.\n\nBut it left unanswered a long list of questions over what happens next. [...] Displaced Palestinians walk along the coastal road near Wadi Gaza in the central Gaza Strip, moving toward northern Gaza, Friday, Oct. 10, 2025, after Israel and Hamas have agreed to a pause in their war and the release of the remaining hostages. (AP Photo/Abdel Kareem Hana)\n\nDisplaced Palestinians walk along the coastal road near Wadi Gaza in the central Gaza Strip, moving toward northern Gaza, Friday, Oct. 10, 2025, after Israel and Hamas have agreed to a pause in their war and the release of the remaining hostages. (AP Photo/Abdel Kareem Hana) [...] Displaced Palestinians walk along the coastal road near Wadi Gaza in the central Gaza Strip, moving toward northern Gaza, Friday, Oct. 10, 2025, after Israel and Hamas have agreed to a pause in their war and the release of the remaining hostages. (AP Photo/Abdel Kareem Hana)\n\nDisplaced Palestinians walk along the coastal road near Wadi Gaza in the central Gaza Strip, moving toward northern Gaza, Friday, Oct. 10, 2025, after Israel and Hamas have agreed to a pause in their war and the release of the remaining hostages. (AP Photo/Abdel Kareem Hana)",
+          "score": 0.96210754,
+          "source": "tavily",
+          "domain": "apnews.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:apnews.com Gaza ceasefire resolution 2728"
+        },
+        {
+          "title": "Thousands of Palestinians return home as Gaza ceasefire begins",
+          "url": "https://apnews.com/article/gaza-shelling-ceasefire-israel-c832ff32cf332805ffb50bffa35e8220",
+          "snippet": "WADI GAZA, Gaza Strip (AP) — Tens of thousands of Palestinians headed back to the heavily destroyed northern Gaza Strip on Friday as a U.S.-brokered ceasefire came into effect in a deal that raised hopes for ending the Israel-Hamas war. All the remaining hostages were set to be released within days.\n\nQuestions remain over who will govern Gaza as Israeli troops gradually pull back and whether Hamas will disarm, as called for in U.S. President Donald Trump’s ceasefire plan. Prime Minister Benjamin Netanyahu, who unilaterally ended a ceasefire in March, hinted that Israel might renew its offensive if Hamas does not give up its weapons. [...] The latest truce nevertheless marks a key step toward ending a ruinous two-year war that was triggered by Hamas’ 2023 attack on Israel. The fighting has killed tens of thousands of Palestinians and displaced around 90% of the Gaza population of some 2 million, often multiple times. Many of them will find fields of rubble where their homes once stood.\n\nThe military confirmed the start of the ceasefire Friday, and the remaining 48 hostages, around 20 of them believed to be alive, are to be released by Monday. Palestinians said heavy shelling in parts of Gaza earlier on Friday had mostly stopped after the military’s announcement. [...] Thousands of people are waiting in central parts of the Gaza Strip for the ceasefire to come into effect between Israel and Hamas. Many of them are hoping to go back but many fear their homes have been destroyed in the last Israeli offensive on Gaza City.\n\nA ceasefire between Israel and Hamas came into effect in Gaza on Friday, the military said, hours after Israel’s Cabinet approved a deal to pause the fighting and exchange the remaining hostages for Palestinian prisoners.\n\nIsrael and Hamas prepare for negotiations in Egypt ahead of possible ceasefire - AP Explains",
+          "score": 0.95759624,
+          "source": "tavily",
+          "domain": "apnews.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:apnews.com Gaza ceasefire resolution 2728"
+        },
+        {
+          "title": "Israeli Cabinet approves Trump's plan for Gaza ceasefire | AP News",
+          "url": "https://apnews.com/live/israel-hamas-updates-10-9-2025",
+          "snippet": "Palestinians celebrate following the announcement that Israel and Hamas have agreed to the first phase of a ceasefire to pause the fighting, outside Al-Aqsa Hospital in Deir al-Balah, central Gaza Strip, Thursday, Oct. 9, 2025. Celebrations remain limited, as relief is mixed with mourning and concern for what comes next. (AP Photo/Abdel Kareem Hana)\n\nPalestinians celebrate following the announcement that Israel and Hamas have agreed to the first phase of a ceasefire to pause the fighting, outside Al-Aqsa Hospital in Deir al-Balah, central Gaza Strip, Thursday, Oct. 9, 2025. Celebrations remain limited, as relief is mixed with mourning and concern for what comes next. (AP Photo/Abdel Kareem Hana) [...] Palestinians celebrate following the announcement that Israel and Hamas have agreed to the first phase of a ceasefire to pause the fighting, outside Al-Aqsa Hospital in Deir al-Balah, central Gaza Strip, Thursday, Oct. 9, 2025. Celebrations remain limited, as relief is mixed with mourning and concern for what comes next. (AP Photo/Abdel Kareem Hana)\n\nPalestinians celebrate following the announcement that Israel and Hamas have agreed to the first phase of a ceasefire to pause the fighting, outside Al-Aqsa Hospital in Deir al-Balah, central Gaza Strip, Thursday, Oct. 9, 2025. Celebrations remain limited, as relief is mixed with mourning and concern for what comes next. (AP Photo/Abdel Kareem Hana) [...] A senior Hamas official and lead negotiator made a speech laying out what he says are the core elements of the ceasefire deal: completely ending the war in Gaza, releasing more than 2,000 Palestinian prisoners, opening the border crossing with Egypt, allowing aid to flow, and an Israeli withdrawal from Gaza.\n\nKhalil al-Hayya said the Trump administration and mediators gave assurances that the 2-year war is over.\n\n“We declare today that we have reached an agreement to end the war and the aggression against our people,” Al-Hayya said in a televised speech Thursday evening.",
+          "score": 0.93721074,
+          "source": "tavily",
+          "domain": "apnews.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:apnews.com Gaza ceasefire resolution 2728"
+        },
+        {
+          "title": "Israel's Cabinet approves a deal for a ceasefire in Gaza | AP News",
+          "url": "https://apnews.com/live/israel-hamas-ceasefire-updates",
+          "snippet": "Many Israelis support a ceasefire deal that would bring the hostages home and end the war in Gaza. But some families of fallen soldiers and of hostages oppose any agreement that they perceive grants too many concessions to Hamas.\n\n \n\n## Russia voices hopes that ceasefire can secure lasting stability in Gaza\n\nBy VLADIMIR ISACHENKOV\n\nShare\n\n Facebook\n Copy\n\n  Link copied\n Print)\n Email\n X\n LinkedIn\n Bluesky\n Flipboard\n Pinterest\n Reddit\n\nRussia’s Foreign Ministry voiced hopes Thursday that the long-awaited agreement to pause the fighting in the Gaza Strip will help secure lasting stability in Gaza. [...] This was the first time Putin has commented publicly on the agreement since mediators announced it earlier this week. Putin spoke after meeting with his Iranian counterpart, Masoud Pezeshkian, and said they touched on the Gaze ceasefire during their talks at the Kremlin.\n\nPutin said that in addition to freeing Israeli hostages and Palestinian prisoners, the deal must open the way for more food, fuel and medicine into Gaza.\n\n“At the same time, it is important not to weaken efforts to comprehensively resolve the Palestinian-Israeli conflict on the generally recognized international legal basis,” he said, “which provides for the creation of an independent Palestinian state existing in peace and security with Israel.” [...] Under the ceasefire agreement — which is awaiting approval from Israel’s security cabinet and government — aid entry to Gaza is to be ramped up to hundreds of trucks a day of food, medicine, supplies and fuel to alleviate the humanitarian crisis. That is far more than Israel has allowed in throughout the war.\n\nJust 40 to 50 aid trucks a day have entered the territory in recent weeks.\n\nSpeaking to reporters in Geneva by video from Jerusalem, Peeperkorn said an influx of aid could help to rebuild electricity, water, waste management systems and other infrastructure that have been damaged in more than 15 months of fighting in Gaza.\n\nPeeperkorn cited a need for generator parts and “generator oil” that have not been allowed into Gaza.",
+          "score": 0.9224824,
+          "source": "tavily",
+          "domain": "apnews.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:apnews.com Gaza ceasefire resolution 2728"
+        },
+        {
+          "title": "These are the terms of the Israel-Hamas draft ceasefire deal | AP News",
+          "url": "https://apnews.com/article/israel-hamas-gaza-ceasefire-draft-terms-hostages-3df21b67620fdc8f62aa1d1e96487880",
+          "snippet": "A man looks at smoke rising following an explosion inside the Gaza Strip, from an observation point in Sderot, southern Israel, on Jan. 13, 2025. (AP Photo/Ariel Schalit, File)\n\nA man looks at smoke rising following an explosion inside the Gaza Strip, from an observation point in Sderot, southern Israel, on Jan. 13, 2025. (AP Photo/Ariel Schalit, File)\n\nCAIRO (AP) — If the Israel-Hamas ceasefire deal goes according to the current draft, then fighting will stop in Gaza for 42 days, and dozens of Israeli hostages and hundreds of Palestinian prisoners will be freed. In this first phase Israeli troops will pull back to the edges of Gaza, and many Palestinians will be able to return to what remains of their homes as stepped-up aid flows in. [...] Israel has said it will not agree to a complete withdrawal until Hamas’ military and political capabilities are eliminated and it cannot rearm — ensuring Hamas no longer runs Gaza. Hamas says it will not hand over the last hostages until Israel removes all troops from everywhere in Gaza.\n\nSo the negotiations will have to get both sides to agree to an alternative for governing Gaza. Effectively, Hamas has to agree to its own removal from power — something it has said it is willing to do, but it may seek to keep a hand in any future government, which Israel has vehemently rejected.\n\nThe draft agreement says a deal on the second phase must be worked out by the end of the first.\n\nPressure will be on both sides to reach a deal, but what happens if they don’t? It could go in many directions. [...] A man looks at smoke rising following an explosion inside the Gaza Strip, from an observation point in Sderot, southern Israel, on Jan. 13, 2025. (AP Photo/Ariel Schalit, File)\n\nA man looks at smoke rising following an explosion inside the Gaza Strip, from an observation point in Sderot, southern Israel, on Jan. 13, 2025. (AP Photo/Ariel Schalit, File)\n\nHundreds marched in Jerusalem on Tuesday against an expected agreement between Israel and Hamas for a ceasefire in Gaza and the release of hostages. Israeli protesters chanted, “You don’t make a deal with the devil,” and shouted that the Israeli government has “no mandate to surrender to Hamas.”",
+          "score": 0.9219218,
+          "source": "tavily",
+          "domain": "apnews.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:apnews.com Gaza ceasefire resolution 2728"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

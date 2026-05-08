@@ -1,0 +1,79 @@
+tags: [memory, lifecycle:P0]
+lifecycle: P0
+
+- 2026-04-13 18:41 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-13 18:41 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-13 18:41 | reject_keyword | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-13 18:42 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-13 18:42 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-13 18:42 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-13 18:42 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-13 20:01 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-13 20:01 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-13 21:25 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-13 21:25 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-13 21:26 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-13 21:26 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-13 21:28 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-13 21:28 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-13 21:28 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-14 00:02 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-14 00:02 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-14 00:02 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-14 04:02 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-14 04:02 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-14 04:02 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-14 14:02 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-14 14:02 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-14 14:02 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-14 20:02 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-14 20:02 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-14 20:02 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-15 02:04 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-15 02:04 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-15 02:04 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-15 06:02 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-15 06:02 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-15 06:02 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-15 14:02 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-15 14:02 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-15 14:02 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-15 16:04 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-15 16:04 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-15 16:04 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-16 00:02 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-16 00:02 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-16 00:02 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-16 20:04 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-16 20:04 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-16 20:04 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-16 20:13 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-16 20:13 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-16 20:13 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-16 22:20 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-16 22:20 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-16 22:20 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-17 04:03 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-17 04:03 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-17 04:03 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-17 08:07 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-17 08:07 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-17 08:07 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-17 10:03 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-17 10:03 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-17 10:03 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-17 16:03 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-17 16:03 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-17 16:03 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-17 18:03 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-17 18:03 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-17 18:03 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-18 00:03 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-18 00:03 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-18 00:03 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-18 04:02 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-18 04:02 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-18 04:02 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必
+- 2026-04-20 02:27 | not_actionable | agent-evolution-ledger 四维档案系统初始化完成。
+- 2026-04-20 02:27 | not_actionable | 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+- 2026-04-20 02:27 | already_promoted | Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TEST/TMP、阶段汇报、stub，写后必

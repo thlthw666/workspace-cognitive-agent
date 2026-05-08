@@ -1,0 +1,1161 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 6,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-05T03:01:30.946Z",
+  "results": [
+    {
+      "query": "site:unesco.org China 5000 years civilization archaeology Liangzhu",
+      "researchGoal": "文明连续性证据",
+      "category": "general",
+      "intentTokens": [
+        "years",
+        "civilization",
+        "archaeology",
+        "liangzhu",
+        "文明连续性证据"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:unesco.org China 5000 years civilization archaeology Liangzhu"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.6667,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:unesco.org China 5000 years civilization archaeology Liangzhu",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0 -> searx_low_relevance:0.4167"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "[PDF] Archaeological Ruins of Liangzhu City",
+          "url": "https://whc.unesco.org/document/218056",
+          "snippet": "Criterion (iv): The Archaeological Ruins of Liangzhu illustrates the transition from small-scale Neolithic societies to a large integrated political unit with hierarchy, rituals and crafts. It includes outstanding examples of early urbanization expressed in earthen monuments, city and landscape planning, social hierarchy expressed in burial differentiations in cemeteries within the property, socio-cultural strategies for organization of space, and materialization of power. It represents the great achievement of prehistoric rice-cultivating civilization of China over 5000 years ago, and as an outstanding example of early urban civilization. [...] the shape, categories, decorative patterns, functions, materials and the complex processing technologies and exquisite craftsmanship of the artefacts. Together with the archaeological sites, they authentically and credibly demonstrate the degree of development of the rice-cultivating civilization in the lower reaches of the Yangtze River in the Neolithic period and provide a panorama of Archaeological Ruins of Liangzhu City as an early regional urban civilization. [...] Criterion (iii): The Archaeological Ruins of Liangzhu City, as the centre of power and belief of Liangzhu culture, is an outstanding testimony of an early regional state with rice-cultivating agriculture as its economic base, and social differentiation and a unified belief system, which existed in the lower reaches of the Yangtze River in the Late Neolithic period of China. It provides unparalleled evidence for concepts of cultural identity, social and political organization, and the development of society and culture in the late Neolithic and early Bronze Age in China and the region.",
+          "score": 0.99989927,
+          "source": "tavily",
+          "domain": "whc.unesco.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:unesco.org China 5000 years civilization archaeology Liangzhu"
+        },
+        {
+          "title": "Archaeological Ruins of Liangzhu City - UNESCO",
+          "url": "https://whc.unesco.org/en/list/1592/",
+          "snippet": "Criterion (iv): The Archaeological Ruins of Liangzhu illustrates the transition from small-scale Neolithic societies to a large integrated political unit with hierarchy, rituals and crafts. It includes outstanding examples of early urbanization expressed in earthen monuments, city and landscape planning, social hierarchy expressed in burial differentiations in cemeteries within the property, socio-cultural strategies for organization of space, and materialization of power. It represents the great achievement of prehistoric rice-cultivating civilization of China over 5000 years ago, and as an outstanding example of early urban civilization.\n\nIntegrity [...] Criterion (iii): The Archaeological Ruins of Liangzhu City, as the centre of power and belief of Liangzhu culture, is an outstanding testimony of an early regional state with rice-cultivating agriculture as its economic base, and social differentiation and a unified belief system, which existed in the lower reaches of the Yangtze River in the Late Neolithic period of China. It provides unparalleled evidence for concepts of cultural identity, social and political organization, and the development of society and culture in the late Neolithic and early Bronze Age in China and the region. [...] decorative patterns, functions, materials and the complex processing technologies and exquisite craftsmanship of the artefacts. Together with the archaeological sites, they authentically and credibly demonstrate the degree of development of the rice-cultivating civilization in the lower reaches of the Yangtze River in the Neolithic period and provide a panorama of Archaeological Ruins of Liangzhu City as an early regional urban civilization.",
+          "score": 0.9998697,
+          "source": "tavily",
+          "domain": "whc.unesco.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:unesco.org China 5000 years civilization archaeology Liangzhu"
+        },
+        {
+          "title": "Archaeology: the living past - UNESCO Digital Library",
+          "url": "https://unesdoc.unesco.org/ark:/48223/pf0000394612_eng",
+          "snippet": "... China – laying a solid foundation for over 5,000 years of Chinese civilization. full-body clay statue was excavated at the Xinglonggou site in Aohan",
+          "score": 0.99982184,
+          "source": "tavily",
+          "domain": "unesdoc.unesco.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:unesco.org China 5000 years civilization archaeology Liangzhu"
+        },
+        {
+          "title": "Sites of Hongshan Culture: The Niuheliang Archaeological Site, the ...",
+          "url": "https://whc.unesco.org/en/tentativelists/5804/",
+          "snippet": "of a prehistory 5,000 years ago. They are essential for the exploration of the origin of the Chinese civilization, and are constitutive of an irreplaceable part of ancient East Asian civilization. [...] the techniques of architecture and jade-making developed then reached the heyday in China 6,000-5,000 years ago. Furthermore, the Hongshan inhabitants created an integral and unique sacrificial system, involving ancestor worship, dragon-prioritized animal worship, and Heaven and Earth worship, all of which were practiced with jade artifacts that served as media between human and divine worlds. The material and cultural accomplishments made by Hongshan people were significantly contributory to the formation of the Chinese civilization, which is demonstrated by the dragon-centered worship still popular today. Simply put, the Niuheliang, Hongshanhou, and Weijiawopu sites have provided important messages for our understanding of a prehistory 5,000 years ago. They are essential for the [...] The Hongshanhou and Weijiawopu Archaeological Sites are integrally maintained, along with a set of well-preserved residential ruins, caller caves, sacrificial pits, and trenches. Village arrangement is clearly visible, and tools are placed on the surface of the residential houses, showing the scenes of the Hongshan people’s daily life thousands of years ago. Additionally, the houses’ orderly organization in rows and the semi-subterranean construction style have influences upon modern village arrangement and house construction in northeast China.\n\n#### Comparison with other similar properties\n\nI. Comparison between the Niuheliang Archaeological Site and the Yaoshan Cemetery of Liangzhu Culture",
+          "score": 0.998884,
+          "source": "tavily",
+          "domain": "whc.unesco.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:unesco.org China 5000 years civilization archaeology Liangzhu"
+        },
+        {
+          "title": "Archaeological discovery of the Hongshan culture jade dragons",
+          "url": "https://courier.unesco.org/en/articles/archaeological-discovery-hongshan-culture-jade-dragons",
+          "snippet": "The archaeological finds also reveal that throughout its development, the Hongshan culture maintained close ties with neighbouring Neolithic cultures: the Yangshao culture (7,000-5,000 years ago) of the Central Plains, the Lingjiatan culture (5,800-5,300 years ago) of the Yangtze-Huai River area, and the Liangzhu culture (5,300-4,300 years ago) of the Lower Yangtze River. As an example, the vibrant painted pottery of the Yangshao culture spread northward to Hongshan culture, while the imagery of Hongshan jade figurines and coiled dragons influenced both Lingjiatan and Liangzhu cultures. Through these early interactions, integration, and exchanges, the Chinese pluralistic unity emerged in prehistoric China – laying a solid foundation for over 5,000 years of Chinese civilization. [...] ## Prayers for rain\n\nJade dragons are iconic of the Hongshan culture and symbolize the formation of over 5,000 years of Chinese civilization – dragon is a totem of the Chinese nation and, according to legend, possesses divine power to summon rain. The area of Hongshan culture is primarily mountainous and hilly, with drought being a major obstacle to agriculture. The appearance of jade dragons is closely related to rituals for praying for rain and bountiful harvests. [...] 1 July 2025\n\nLast update:5 August 2025\n\n Dragon de jade découvert dans une tombe du site de Yuanbaoshan, dans le nord-est de la Chine. Pièce emblématique de la culture de Hongshan, remontant à environ 6 500 à 5 000 ans, il combine une tête de porc et un corps enroulé de dragon. \n\nThis jade dragon, merging a pig's head with the coiled body of a dragon, was discovered in a tomb at the Niuheliang site in northeastern China. It represents an iconic artefact of the Hongshan culture, which thrived around 6,500–5,000 years ago.\n\n© The Chinese Archaeological Museum",
+          "score": 0.9982317,
+          "source": "tavily",
+          "domain": "courier.unesco.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:unesco.org China 5000 years civilization archaeology Liangzhu"
+        },
+        {
+          "title": "[PDF] Nominations to the World Heritage List",
+          "url": "https://whc.unesco.org/document/173599",
+          "snippet": "Ancient ferrous metallurgy sites I 43 COM 8B.11 10 Bahrain Dilmun Burial Mounds I 43 COM 8B.12 11 Iraq Babylon I 43 COM 8B.13 12 Australia Budj Bim Cultural Landscape I 43 COM 8B.14 13 China Archaeological Ruins of Liangzhu City I 43 COM 8B.15 14 India Jaipur City, Rajasthan D 43 COM 8B.16 15 Indonesia Ombilin Coal Mining Heritage of Sawahlunto I 43 COM 8B.17 16 Japan Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan I 43 COM 8B.18 17 Lao People's Democratic Republic Megalithic Jar Sites in Xiengkhuang – Plain of Jars I 43 COM 8B.19 18 Myanmar Bagan I 43 COM 8B.20 19 Republic of Korea Seowon, Korean Neo-Confucian Academies I 43 COM 8B.21 20 Austria Großglockner High Alpine Road D 43 COM 8B.22 21 Austria / Germany / Hungary / Slovakia Frontiers of the Roman Empire – The Danube [...] 26 Indonesia Ombilin Coal Mining Heritage of Sawahlunto 1610 I (ii)(iv) 27 Iraq Babylon 278 Rev I (iii)(vi) 21 Italy Le Colline del Prosecco di Conegliano a Valdobbiadene 1571 Rev (see 8B.Add) (v) 51 Jamaica Sunken City of Port Royal – A Relict and Continuing Cultural Landscape 1595 D (iii)(v)(vi) Japan Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan 1593 I (iii)(iv) 29 Lao People's Democratic Republic Megalithic Jar Sites in Xiengkhuang – Plain of Jars 1587 I (iii) 31 Myanmar Bagan 1588 I (iii)(iv)(vi) 32 1 In compliance with Decision 42 COM 8, the evaluation of “sites associated with recent conflicts” shall be undertaken once a comprehensive reflection has taken place and the Committee at its 44th session has discussed and decided how these sites might relate to the purpose [...] ziggurat-like shape. Two of the last Dilmun kings have been identified as Ri’ Mum and Yagli-‘El in relation to the royal mounds 8 and 10. The Dilmun Burial Mounds illustrate globally-unique characteristics not only with regards to their numbers, density and scale but also in terms of construction typology and details, such as their alcove-equipped burial chambers. Criterion (iii): The Dilmun Burial Mounds represent unique sepulchral testimony to the Early Dilmun civilization over a period of 300 years. As remains of settlements are scarce and buried under thick layers of soil, the Dilmun Burial Mounds are the most extensive and most apparent evidence of the Early Dilmun culture. At the time, the newly gained prosperity allowed the island’s ancient inhabitants to develop an elaborate",
+          "score": 0.96691406,
+          "source": "tavily",
+          "domain": "whc.unesco.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:unesco.org China 5000 years civilization archaeology Liangzhu"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:chinadaily.com.cn Chinese civilization continuity discourse",
+      "researchGoal": "中国文明叙事",
+      "category": "general",
+      "intentTokens": [
+        "civilization",
+        "continuity",
+        "discourse",
+        "中国文明叙事"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:chinadaily.com.cn Chinese civilization continuity discourse"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.6667,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Xi attends dialogue between CPC, world political parties - Chinadaily.com.cn",
+          "url": "https://www.chinadaily.com.cn/a/202303/15/WS6411b4dda31057c47ebb4ab5_6.html",
+          "snippet": "Share Share - WeChat On civilization Xi proposes Global Civilization Initiative Xi stressed that tolerance, coexistence, exchanges and mutual learning among different civilizations play an irreplaceable role in advancing humanity's modernization process and making the garden of world civilization flourish, as the future of all countries is closely connected nowadays. Xi calls for respect for diversity of civilizations Countries need to uphold the principles of equality, mutual learning, dialogue and inclusiveness among civilizations, and let cultural exchanges transcend estrangement, mutual learning transcend clashes, and inclusiveness transcend any sense of superiority. Xi stresses importance of inheritance, innovation of civilizations The inheritance and innovation of civilizations shoul",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.chinadaily.com.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:chinadaily.com.cn Chinese civilization continuity discourse"
+        },
+        {
+          "title": "Chinese 'renaissance' and shared future - EUROPE - Chinadaily.com.cn",
+          "url": "https://europe.chinadaily.com.cn/epaper/2018-06/29/content_36477405.htm",
+          "snippet": "The idea of a community of common destiny for mankind could shape global thinking for generations to come Any serious discussion on the reinvention of the Chinese civilization implies both a long view of time and a broad consideration of space. In that senteractions between a rapid economic re-emergence and a profound sociopolitical transformation, the Chinese \"renaissance\" is also a process of opening up to the world in which China is a receiver of external ideas and practices but also acts as an emitter.  Fol0 years ago under the leadership of Deng Xiaoping, Western modernity has certainly had an impact on Chinese society, but the Middle Kingdom, has also in many ways influenced global affairs.  The 21st century outward projection of China, whose scope and depth haveple of a Chinese inte",
+          "score": null,
+          "source": "bocha",
+          "domain": "europe.chinadaily.com.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:chinadaily.com.cn Chinese civilization continuity discourse"
+        },
+        {
+          "title": "Communication key to shared future for mankind - Opinion - Chinadaily.com.cn",
+          "url": "https://www.chinadaily.com.cn/a/201905/03/WS5ccb6174a3104842260b98f4.html",
+          "snippet": "[Photo/VCG] The Conference on Dialogue of Asian Civilizations, which will be held later this month following the proposal of President Xi Jinping, demonstrates China's deep thinking and responsibility for promoting the development of civilization in Asia and the world. The conference will have great and far-reaching significance to the construction of a community of shared future for mankind. The history of humanity is one of the coexistence and joint development of multiple civilizations. In his article on exchanges among civilizations and mutual learning, published by the Qiushi journal on May 1, Xi wrote that \"civilization becomes colorful because of exchanges, and abundant because of mutual learning\". He urged nations to \"seek wisdom, absorb nutrition from different civilizations, prov",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.chinadaily.com.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:chinadaily.com.cn Chinese civilization continuity discourse"
+        },
+        {
+          "title": "Xinjiang: An integral part of Chinese civilization - Chinadaily.com.cn",
+          "url": "https://www.chinadaily.com.cn/a/202406/12/WS66699a7da31082fc043cc256_6.html",
+          "snippet": "Share Share - WeChat Xiao Xiaoyong, professor at the School of Ethnology and Sociology at the Minzu University of China and head of the Silk and Road and ethic Archeology Research Institute (right) speaks during the roundtable themed on The archaeology of Xinjiang and \"Unity in Diversity\" of Chinese Civilization on Wednesday. Jiang Dong/China Daily Pan said there have been concerns that if Xinjiang is considered an integral part of the Chinese civilization, it might lose its cultural identity. Such concerns are unnecessary, because Chinese civilization in modern times always strives for harmonious coexistence, consistently seeking common ground while reserving differences, and continually pursuing peaceful and mutually beneficial outcomes. Top BACK TO THE TOP English",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.chinadaily.com.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:chinadaily.com.cn Chinese civilization continuity discourse"
+        },
+        {
+          "title": "Experts take on Chinese civilization and cultural evolution - Chinadaily.com.cn",
+          "url": "https://global.chinadaily.com.cn/a/202306/26/WS6498b83fa310bf8a75d6b7df.html",
+          "snippet": "MA XUEJING/CHINA DAILY Editor's note: In recent years, Chinese culture has spread around the world, which shows that it is becoming increasingly popular. As one of the most ancient civilizations, China has a long history and creates the splendid Chinese culture which has greatly impacted the world. Three experts share their views on the issue with China Daily. Belt and Road helps cultural exchanges By Hussein Askary In early June, at a meeting on cultural inheritance and development, President Xi Jinping called for \"shouldering new cultural missions and building a modern Chinese civilization\". This statement may appear paradoxical, but it will not appear to be contradictory if we understand the Chinese civilizational and cultural evolution. In its 5,000 years of development, the Chinese ci",
+          "score": null,
+          "source": "bocha",
+          "domain": "global.chinadaily.com.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:chinadaily.com.cn Chinese civilization continuity discourse"
+        },
+        {
+          "title": "China-proposed initiative on global civilization hailed - Chinadaily.com.cn",
+          "url": "https://www.chinadaily.com.cn/a/202303/16/WS64132d59a31057c47ebb4ea7.html",
+          "snippet": "Share Share - WeChat Xi Jinping, general secretary of the Communist Party of China (CPC) Central Committee and Chinese president, attends the CPC in Dialogue with World Political Parties High-Level Meeting via video link and delivers a keynote address in Beijing, capital of China, March 15, 2023. [Photo/Xinhua] Initiative: Cultural diversity emphasized Leaders of political parties and organizations from around the world have hailed the China-proposed Global Civilization Initiative, saying that it has great relevance, together with the Global Development Initiative and Global Security Initiative, to building up countries' consensus on addressing mounting global challenges in terms of peace, security, development and harmonious coexistence. Their commentosa, who is also the president of the",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.chinadaily.com.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:chinadaily.com.cn Chinese civilization continuity discourse"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:britannica.com Abrahamic religions Middle East history",
+      "researchGoal": "圣经叙事历史背景",
+      "category": "general",
+      "intentTokens": [
+        "abrahamic",
+        "religions",
+        "middle",
+        "east",
+        "history",
+        "圣经叙事历史背景"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:britannica.com Abrahamic religions Middle East history"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.8333,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:britannica.com Abrahamic religions Middle East history",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0.0833 -> searx_low_relevance:0.4167"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Islamic world - Middle East, Africa, Asia | Britannica",
+          "url": "https://www.britannica.com/topic/Islamic-world/Cultural-core-areas-of-the-settled-world",
+          "snippet": "In the Nile-to-Oxus region two major traditions arose during the Axial Age: the Abrahamic in the west and the Mazdean in the east. Because they required exclusive allegiance through an individual confession of faith in a just and judging deity, they are called confessional religions. This deity was a unique all-powerful creator who remained active in history, and each event in the life of every individual was meaningful in terms of the judgment of God at the end of time. The universally applicable truth of these new religions was expressed in sacred writings. The traditions reflected the mercantile environment in which they were formed in their special concern for fairness, honesty, covenant keeping, moderation, law and order, accountability, and the rights of ordinary human beings. These [...] The period from 800 to 200 bce has been called the Axial Age because of its pivotal importance for the history of religion and culture. The world’s first religions of salvation developed in the four core areas. From these traditions—for example, Judaism, Mazdeism, Buddhism, and Confucianism—derived all later forms of high religion, including Christianity and Islam. Unlike the religions that surrounded their formation, the Axial Age religions concentrated transcendent power into one locus, be it symbolized theistically or nontheistically. Their radically dualistic cosmology posited another realm, totally unlike the earthly realm and capable of challenging and replacing ordinary earthly values. The individual was challenged to adopt the right relationship with that “other” realm, so as to [...] religions existed in all parts of the settled world. The Christian Roman Empire was locked in conflict with its counterpart to the east, the Zoroastrian-Mazdean Sāsānian empire. Another Christian empire, Aksum, in East African Abyssinia, was involved alternately with each of the others. In the context of these regional interrelationships, inhabitants of Arabia made their fateful entrance into international political, religious, and economic life.",
+          "score": 0.99923277,
+          "source": "tavily",
+          "domain": "www.britannica.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:britannica.com Abrahamic religions Middle East history"
+        },
+        {
+          "title": "Middle Eastern religion | Definition, Beliefs, Practices, Types, & Facts",
+          "url": "https://www.britannica.com/topic/Middle-Eastern-religion",
+          "snippet": "The decipherment of Mesopotamian and Egyptian literatures in the 19th century opened new vistas of ancient Middle Eastern history. Hitherto, scholarly knowledge had been limited to the contents of classical Hebrew, Greek, and Latin literatures. Explorations and excavations in the Middle East yielded not only texts but also an abundance of ancient art objects, artifacts of daily life, and architecture and thus have revolutionized scholarly knowledge of the ancient Middle East, including its religions. A ziggurat excavated at Babylon illustrates the form of the biblical Tower of Babel. The prototype of the biblical story of the Deluge has turned up in the Gilgamesh epic. A fragment (dating from about 1400 bc) of that Babylonian epic has been found at Megiddo in Israel, showing that the [...] Classical literature remains an important source for ancient Middle Eastern religion. The Roman historian Livy wrote many descriptions of religious rites of the ancient Middle East. The Roman poet Virgil’s Aeneid and Eclogues reflect Egyptian, Semitic, and Anatolian, as well as Greek, antecedents. The Greek biographer Plutarch’s De Iside et Osiride (“Concerning Isis and Osiris”) is still the best description of the Egyptian myth of Isis and Osiris and of the cult of the dead. The Greek satirist Lucian’s De Dea Syra (“Concerning the Syrian Goddess”) is of enduring value for an understanding of Canaanite religion. The writings of Herodotus, the 5th-century-bc Greek historian, remain an indispensable source for the cultural history and religion of the ancient Middle East. And owing to the [...] epic has been found at Megiddo in Israel, showing that the Mesopotamian version was current in Palestine before the Hebrews, under Joshua, conquered the land about 1200 bc. A previously little-known people, the Hittites, are, because of archaeological discoveries, now recognized as a major power of antiquity with a rich legacy of religious texts, especially rituals.",
+          "score": 0.9988305,
+          "source": "tavily",
+          "domain": "www.britannica.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:britannica.com Abrahamic religions Middle East history"
+        },
+        {
+          "title": "Monasticism - Abrahamic, Faiths, Celibacy | Britannica",
+          "url": "https://www.britannica.com/topic/monasticism/The-Abrahamic-religions",
+          "snippet": "which originated in Turkic-speaking areas of southwestern Central Asia, became widespread in the Islamic Middle Ages and then returned to the western reaches of the Ottoman Empire (14th–20th centuries) from India. The actual or alleged ingestion of cannabis drugs and the nonconformist, antinomian doctrines of the order have given it some popular appeal. [...] + Organizational or institutional types\n    - Eremitic\n    - Quasi-eremitic\n    - Cenobitic\n    - Quasi-monastic\n    - Mendicant friars and orders\n    - Other organizational or institutional types\n  + Hierarchical and status types\n    - Sacerdotal\n    - Secondary and tertiary orders\n Varieties of monasticism in the religions of the world\n\n  + Religions of South Asia\n    - Hinduism\n    - Jainism\n    - Buddhism\n    - Sikhism\n    - Daoism\n    - Other Asian varieties\n  + The Abrahamic religions\n    - Judaism\n    - Islam\n    - Christianity\n Monasticism in the 20th century\n\n  + History\n  + Scholarship\n Monasticism today\n\n References & Edit History  Related Topics\n\nImages\n\nmonasticism   Tibetan Buddhist monk reading with handbell in Lamayuru Monastery, Ladakh, India   St. Benedict of Nursia [...] Although used by scholars to describe similar institutions and practices in other religions, the terms monk and monastic are historically and etymologically Christian. A sweeping view of Christian monastic history reveals a gradual shift of emphasis from the contemplative to the socially active. Highly meditative orders emerged in the Eastern Orthodox Church and other churches based on the Greek liturgy, the Mount Athos (Greece) complex (founded in the 10th century) being the most famous among them. The large variety of Roman Catholic orders displays eclectic emphases: the Benedictines, Cistercians, Carthusians, Carmelites, and certain orders designated as “minor” (in the Latin sense of humble or modest, rather than lower in a hierarchy or organization) emphasize meditation. The",
+          "score": 0.99390244,
+          "source": "tavily",
+          "domain": "www.britannica.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:britannica.com Abrahamic religions Middle East history"
+        },
+        {
+          "title": "Abraham | Facts & Significance - Britannica",
+          "url": "https://www.britannica.com/biography/Abraham",
+          "snippet": "Abraham (flourished early 2nd millennium bce) was the first of the Hebrew patriarchs and a figure revered by the three great monotheistic religions—Judaism, Christianity, and Islam. According to the biblical book of Genesis, Abraham left Ur, in Mesopotamia, because God called him to found a new nation in an undesignated land that he later learned was Canaan. He obeyed unquestioningly the commands of God, from whom he received repeated promises and a covenant that his “seed” would inherit the land. In Judaism the promised offspring is understood to be the Jewish people descended from Abraham’s son, Isaac, born of his wife Sarah. Similarly, in Christianity the genealogy of Jesus is traced to Isaac, and Abraham’s near-sacrifice of Isaac is seen as a foreshadowing of Jesus’ sacrifice on the [...] •History\n\nTop Questions\n\n### Why is Abraham important?\n\nAbraham was the first of the Hebrew patriarchs and a figure revered by the three great monotheistic religions—Judaism, Christianity, and Islam. According to the biblical account, Abraham was called by God to leave his country and his people and journey to an undesignated land, where he became the founder of a new nation.\n\n### Where was Abraham from?\n\nThe Bible states that Abraham was raised in “Ur of the Chaldeans” (Ur Kasdim). Most scholars agree that Ur Kasdim was the Sumerian city Ur, today Tall al-Muqayyar (or Tall al-Mughair), about 200 miles (300 km) southeast of Baghdad in lower Mesopotamia. He lived for a while in Harran, before settling near Hebron in Canaan.\n\n### What was Abraham’s family like? [...] ### What did Abraham believe in?\n\nIn Mesopotamia Abraham’s family worshipped “other gods.” In Canaan they adopted the name of the Canaanites’ supreme god, El, for a god Abraham experienced as uniquely transcendent and personal, to whom he entrusted himself and his family, worshipping that god exclusively as “God Most High.” Hence, Abraham is traditionally considered the first monotheist.\n\n## News •\n\nUS ambassador causes uproar by claiming Israel has a right to much of the Middle East  • Feb. 21, 2026, 4:25 PM ET (AP)",
+          "score": 0.96485513,
+          "source": "tavily",
+          "domain": "www.britannica.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:britannica.com Abrahamic religions Middle East history"
+        },
+        {
+          "title": "Judaism | Definition, Origin, History, Beliefs, & Facts - Britannica",
+          "url": "https://www.britannica.com/topic/Judaism",
+          "snippet": "## The ancient Middle Eastern setting\n\nThe Bible depicts the family of the Hebrew patriarchs—Abraham, Isaac, and Jacob (all early 2nd millennium bce)—as having its chief seat in the northern Mesopotamian town of Harran, which then belonged to the Hurrian kingdom of Mitanni. From there Abraham, the founder of the Hebrew people, is said to have migrated to Canaan (comprising roughly the region of modern Israel and Lebanon), which was a vortex of west Asian, Egyptian, and east Mediterranean cultures throughout the biblical period and later ages. From Canaan the Hebrew ancestors of the people of Israel (named after the patriarch Jacob, also called Israel) migrated to Egypt, where they lived in servitude; a few generations later they returned to occupy part of Canaan. [...] Although plainer when compared with some of the learned literary creations of Mesopotamia, Canaan, and Egypt, the earliest biblical writings are so imbued with contemporary ancient Middle Eastern elements that the once-held assumption that Israelite religion began on a preliterate level must be rejected. Late-born amid high civilizations, the Israelite religion had from the start features characteristic of all the known religions of the area. Implanted on the land bridge between Africa and Asia, it was exposed to crosscurrents of foreign thought throughout its history.\n\n## The pre-Mosaic period: the religion of the patriarchs [...] ## The pre-Mosaic period: the religion of the patriarchs\n\nIsraelite tradition identified YHWH (by scholarly convention pronounced Yahweh), the God of Israel, with the creator of the world, who had been known and worshipped from the beginning of time. Abraham did not discover this God but entered into a new covenantal relationship with him, in which Abraham was promised the land of Canaan and numerous progeny. God fulfilled that promise, it is believed, through the actions of the Hebrew leader Moses (14th–13th century bce): he liberated the people of Israel from Egypt, imposed covenantal obligations on them at Mt. Sinai, and brought them to the Promised Land.",
+          "score": 0.96432143,
+          "source": "tavily",
+          "domain": "www.britannica.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:britannica.com Abrahamic religions Middle East history"
+        },
+        {
+          "title": "textile - Students | Britannica Kids | Homework Help",
+          "url": "https://www.sogou.com/link?url=hedJjaC291Mnt20A5pdnPzVc9eKwTfgergfIXtyLnAVYnpKNAad5VLmVgPu7VobobFxBmj57ard6OXxbIBvJqA..",
+          "snippet": "in the Middle East before spreading to Europe. Archaeologists found the oldest knitted ... History Among the oldest man-made articles in the world are fragments of textiles. They ...",
+          "score": 1,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:britannica.com Abrahamic religions Middle East history"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:pewresearch.org religion middle east identity politics",
+      "researchGoal": "宗教与身份政治数据",
+      "category": "general",
+      "intentTokens": [
+        "religion",
+        "middle",
+        "east",
+        "identity",
+        "politics",
+        "宗教与身份政治数据"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:pewresearch.org religion middle east identity politics"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:pewresearch.org religion middle east identity politics",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_empty -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Religious and Cultural Identity in Israel",
+          "url": "https://www.pewresearch.org/religion/2016/03/08/identity/",
+          "snippet": "Overall, 22% of Jews say being Jewish is primarily about religion, while more than half (55%) say being Jewish is essentially about ancestry and/or culture. By comparison, about twice as many Muslims in Israel say being a Muslim is mainly about religion (45%). But the differing perspectives about identity are not unique to Jews; while Muslims are more likely than Jews to say their identity is primarily a matter of religion, about three-in-ten Muslims (29%) say being Muslim is primarily a matter of ancestry or culture. Similarly, about a third of Israeli Christians (34%) and Druze (33%) say their Christian/Druze identity is mainly about ancestry/culture. [...] Plurality of Muslims say being Muslim is mostly about religion\n\nArabs in Israel have multiple potential identities – including Arab, Palestinian and Israeli – in addition to their religious identities. When asked about the essence of Muslim identity, a plurality of Muslims in Israel (45%) say being Muslim is primarily a matter of religion to them, personally. But there are some divisions among Muslims about the essence of their identity. Fully 30% of Muslims say being a Muslim is mainly about ancestry or culture, and about one-in-five say Muslim identity is tied up in religion and ancestry/culture. [...] and lived largely among the Mizrahim in the Middle East and North Africa.",
+          "score": 0.9985104,
+          "source": "tavily",
+          "domain": "www.pewresearch.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:pewresearch.org religion middle east identity politics"
+        },
+        {
+          "title": "Religion in the Middle East and North Africa - Pew Research Center",
+          "url": "https://www.pewresearch.org/religion/2025/06/09/religion-in-the-middle-east-and-north-africa/",
+          "snippet": "As of 2020, the Middle East-North Africa region – the birthplace of Judaism, Christianity and Islam – is home to 440 million people, up 24% since 2010. Muslims make up the vast majority of the region’s population (94%). There is no other major geographic region with such a high concentration of a single religion. While most of the world’s Muslims live elsewhere, the Middle East-North Africa region is the only large region with a Muslim majority. [...] Muslims tend to be younger than Jews in the Middle East and North Africa; Jews living in the region (primarily in Israel) had a median age of about 31, as of 2020. (We do not have sufficient data on people in other religious categories across the Middle East and North Africa to reliably estimate their age structure.)\n\nNext: Religion in North America \n\n← Prev Page\n\n1 … 11 12 13 14 15 … 18\n\nNext Page →\n\n##### RECOMMENDED CITATION:\n\nHackett, Conrad, Marcin Stonawski, Yunping Tong, Stephanie Kramer, Anne Fengyan Shi and Dalia Fahmy. 2025. “How the Global Religious Landscape Changed From 2010 to 2020.” Pew Research Center. doi: 10.58094/fj71-ny11.\n\n1. Religious identity is measured differently in Israel than elsewhere. Refer to Chapter 8 for further explanation.↩ [...] In Oman, the share of the population that is Muslim declined to 82% (down 8 points). Hindus and Christians made up rising shares of Oman’s population from 2010 to 2020 as a result of immigration, especially from India. Over the decade, immigrants accounted for most of Oman’s overall population increase of 1.8 million.\n\n### Median age of religious groups\n\nThe Middle East-North Africa region has a relatively young population, with a median age of about 25. The only major region of the world with a younger population is sub-Saharan Africa.",
+          "score": 0.9969957,
+          "source": "tavily",
+          "domain": "www.pewresearch.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:pewresearch.org religion middle east identity politics"
+        },
+        {
+          "title": "The World's Muslims: Religion, Politics and Society",
+          "url": "https://www.pewresearch.org/religion/2013/04/30/the-worlds-muslims-religion-politics-society-overview/",
+          "snippet": "Middle East-North Africa region, nearly as many (85%) share this view. [...] Across the 23 countries where the question was asked, most Muslims see no inherent conflict between religion and science. This view is especially widespread in the Middle East and North Africa (median of 75%) even though, as previously noted, many Muslims in the region are highly committed to their faith. Across the other regions surveyed, medians of 50% or more concur that religion and science are compatible. The one exception is South Asia, where fewer than half (45%) share this view. [...] While Muslims widely embrace democracy and religious freedom, many also want religion to play a prominent role in politics. Medians of at least six-in-ten in Southeast Asia (79%), South Asia (69%), and the Middle East and North Africa (65%) say religious leaders should have at least some influence over political matters. This includes medians of at least a quarter across these three regions who would like to see religious leaders exert a large influence on politics. Muslims in the other two regions where the question was asked are less comfortable with the merger of politics and faith. Fewer than three-in-ten Muslims in Central Asia (28%) and Southern and Eastern Europe (22%) say religious leaders should wield influence in political matters. And among these, less than one-in-ten think",
+          "score": 0.99596137,
+          "source": "tavily",
+          "domain": "www.pewresearch.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:pewresearch.org religion middle east identity politics"
+        },
+        {
+          "title": "Religion, politics and public life in Israel",
+          "url": "https://www.pewresearch.org/religion/2016/03/08/religion-politics-and-public-life/",
+          "snippet": "Numbers, Facts and Trends Shaping Your World\n\nRead our research on:\n\n##### Topics\n\nFull Topic List\n\n##### Regions & Countries\n\n##### Formats\n\nRead Our Research On:\n\n|\n\n#### Israel’s Religiously Divided Society\n\n# 10. Religion, politics and public life\n\nIsraeli law defines the country as a Jewish and a democratic state, and there is widespread agreement among Israeli Jews that their country’s Jewish identity is compatible with democratic principles. About three-in-four Jews – including majorities of all four Jewish identity groups – say the country can be both a Jewish and a democratic state. [...] But there are major differences on this question among Jews from different religious identity groups. Very few Haredim (3%) and just 11% of Datiim say democracy should be given preference over halakha. Meanwhile, about nine-in-ten Hilonim (89%) say democracy should be the priority. On this question, Masortim fall in the middle of the spectrum; 56% favor democracy and 23% favor halakha, while 17% say “it depends” or give another response.\n\nRussian-speaking Jews heavily favor democracy over halakha (74% vs. 5%), but nearly all Yiddish-speaking Jews in Israel say halakha should take precedence over democratic principles if there is a conflict.\n\nIsraeli Arabs favor democracy over halakha [...] Few Israeli Jews identify with the Conservative or Reform movements. But Hilonim stand out from other groups for their support of Conservative and Reform rabbis being able to conduct marriages in Israel. Nearly two-thirds of Hilonim (65%) say they favor this, compared with very few Haredim (2%) and Datiim (7%).\n\nDespite the fact that Masortim are sometimes compared with Conservative Jews in the U.S. (and “Masorti” is the Hebrew name of the Conservative movement in Israel), just 24% of Masortim favor allowing Conservative and Reform rabbis to officiate marriages in Israel.",
+          "score": 0.9888419,
+          "source": "tavily",
+          "domain": "www.pewresearch.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:pewresearch.org religion middle east identity politics"
+        },
+        {
+          "title": "[PDF] How the Global Religious Landscape Changed From 2010 to 2020",
+          "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/06/PR_2025.06.09_global-religious-change_report.pdf",
+          "snippet": "103 Median age of religious groups 104 12. Religion in the Middle East and North Africa 105 Religious change 106 Substantial change within countries 106 Median age of religious groups 108 13. Religion in North America 109 Religious change 110 Substantial change within countries 111 Median age of religious groups 112 14. Religion in sub-Saharan Africa 113 Religious change 114 Substantial change within countries 114 Median age of religious groups 116 15. Why we revised our estimates for 2010 117 How do our 2010 global estimates differ from what we published before? 118 Our new approach to measuring religion in China 120 7 PEW RESEARCH CENTER Our new approach to folk religions 123 Maximizing comparability of sources and methods 124 Other revisions to our 2010 estimates 125 Acknowledgements [...] religion and region, 2020 World Asia- Pacific Europe Latin America-Caribbean Middle East- North Africa North America Sub-Saharan Africa Muslims 24.1 26.0 34.1 -- 24.5 27.9 17.1 Hindus 28.6 28.6 36.4 35.6 -- 30.2 38.0 Christians 30.8 30.5 45.1 31.0 -- 44.2 19.6 Other religions 33.9 36.2 -- 38.6 -- 36.9 20.2 Religiously unaffiliated 36.8 38.1 38.9 28.4 -- 30.7 18.6 Jews 38.2 40.3 52.9 -- 31.2 44.0 36.4 Buddhists 39.8 39.8 40.4 40.8 -- 42.7 -- All 30.6 32.0 42.5 30.9 24.8 38.5 18.7 Note: Median ages for regions with insufficient age structure data are not shown. Source: Pew Research Center estimates based on more than 2,700 censuses and surveys. “How the Global Religious Landscape Changed From 2010 to 2020” PEW RESEARCH CENTER 29 PEW RESEARCH CENTER Do people mostly live as religious [...] at 2.2%. 1 The “Religiously unaffiliated” category includes people who say they are atheist, agnostic or “nothing in particular” in response to a Pew Research Center survey question about religious identity, as well as people who choose a “No religion” or “None” option in other surveys and national censuses. While they do not identify with any religion, some religiously unaffiliated people do hold religious or spiritual beliefs and engage in religious or spiritual practices – though typically at lower levels than are found among people in the same country who have a religious affiliation. For details, read our 2024 report “Religious ‘Nones‘ in America: Who They Are and What They Believe” and our 2018 report “Being Christian in Western Europe.” 2 Outside of Israel, we generally use a",
+          "score": 0.86613256,
+          "source": "tavily",
+          "domain": "www.pewresearch.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:pewresearch.org religion middle east identity politics"
+        },
+        {
+          "title": "[PDF] Comparing Levels of Religious Nationalism Around the World",
+          "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2025/01/pg_2025.01.28_comp-rel-nat_report.pdf",
+          "snippet": "countries. Sizable majorities in many middle-income countries – including around three-quarters or more in Indonesia, the Philippines and Tunisia – consider being part of their country’s historically predominant religion very important for truly sharing the national identity. And in every middle-income country surveyed, roughly a quarter or more say this. In high-income countries, much smaller shares emphasize religion as an aspect of national identity. Israel stands out as the only high-income country where at least a third say following the predominant religion – Judaism, in this case – is a very important element of national identity. In other high-income countries, fewer than a quarter strongly agree. And in many high-income countries, roughly half or more say that being a member of [...] are the same as their own (and to have strong religious beliefs, period). Jump to Chapter 2 for more on views of national leaders and their religious traits. Religion plays more of a role in national identity in the middle-income countries than the high-income countries surveyed. While comparatively few people in most high-income countries say Countries with higher shares of religiously affiliated people also more likely to see religion as helpful Source: Spring 2024 Global Attitudes Survey. “Comparing Levels of Religious Nationalism Around the World” PEW RESEARCH CENTER 15 PEW RESEARCH CENTER www.pewresearch.org that sharing the country’s historically predominant religion is very important for being “truly” part of that nation, half or more in most middle-income countries see religion as [...] of religion to national identity vary? Religiously unaffiliated least likely to view religion as central to national identity % who say being a [Christian, Buddhist, etc.] is very important to being truly [survey country nationality], by religious identity Note: Those who did not answer are not shown. Only religious groups with large enough samples sizes for analysis are included. In Japan, respondents were asked about being a Buddhist and being a Shinto as two items; in South Korea, about being a Christian and being a Buddhist; and in Nigeria, about being a Christian and being a Muslim. Source: Spring 2024 Global Attitudes Survey. “Comparing Levels of Religious Nationalism Around the World” PEW RESEARCH CENTER 47 PEW RESEARCH CENTER www.pewresearch.org In every country where the sample",
+          "score": 0.9976949,
+          "source": "tavily",
+          "domain": "www.pewresearch.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:pewresearch.org religion middle east identity politics"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:worldbank.org MENA fragile conflict violence",
+      "researchGoal": "中东国家治理与冲突背景",
+      "category": "general",
+      "intentTokens": [
+        "mena",
+        "fragile",
+        "conflict",
+        "violence",
+        "中东国家治理与冲突背景"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:worldbank.org MENA fragile conflict violence"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.3333,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Event  Unlocking Opportunities in Fragile Markets  World Bank Live",
+          "url": "http://live.worldbank.org/unlocking-opportunities-in-fragile-markets",
+          "snippet": "Watch the replay Making progress in countries affected by fragility, conflict and violence is fundamental to ending extreme poverty and achieving global development goals. By 2030, the share of the poor living in countries affected by fragility and conflict is expected to triple, from 14 percent today to nearly half by 2030. The event aims to raise awareness of the need to scale up financing in areas affected by conflict and fragility and examine the role of partnerships in attracting transformational investments. Bringing together leaders from the public and private sectors, the discussion will cover the main constraints to scaling up, as well as focus on innovative solutions across sectors. Browse Our Events Search past and upcoming events by keyword, by topic or by region. Browse the li",
+          "score": null,
+          "source": "bocha",
+          "domain": "live.worldbank.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:worldbank.org MENA fragile conflict violence"
+        },
+        {
+          "title": "For a future without violence: Giving voices and care to women survivors",
+          "url": "https://blogs.worldbank.org/nasikiliza/future-without-violence-giving-voices-and-care-women-survivors",
+          "snippet": "This page in: English Français English English Français Pour un avenir sans violence : donner une voix et des soins aux survivantes The rate of intimate partner violence is 34 percent higher in conflict-affected economies than in economies not afflicted by conflict. the impact can last for generations fight against poverty To support gender equality and women’s empowerment in fragile and conflict settings Evidence shows that when a mother controls resources, there is a stronger positive impact on children’s health and education Get updates from Nasikiliza Language: English Français Portuguese I agree with the terms of the Privacy Notice and consent to my personal data being processed, to the extent necessary, to receive these updates. Nobel Peace Prize Winner and Founder of Panzi Hospital,",
+          "score": null,
+          "source": "bocha",
+          "domain": "blogs.worldbank.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:worldbank.org MENA fragile conflict violence"
+        },
+        {
+          "title": "Fragilité et conflits : En première ligne de la lutte contre la pauvreté",
+          "url": "https://openknowledge.worldbank.org/handle/10986/33324?locale-attribute=fr",
+          "snippet": "Fragility and conflict pose a critical threat to the global goal of ending extreme poverty. Between 1990 and 2015, successful development strategies reduced the proportion of the world’s people living in extreme poverty from 36 to 10 percent. But in many fragile and conflict-affected situations (FCS), poverty is stagnating or getting worse. The number of people living in proximity to conflict has nearly doubled worldwide since 2007. In the Middle East and North Africa, one in five people now lives in such conditions. The number of forcibly displaced persons worldwide has also more than doubled in the same period, exceeding 70 million in 2017. If current trends continue, by the end of 2020, the number of extremely poor people living in economies affected by fragility and conflict will excee",
+          "score": null,
+          "source": "bocha",
+          "domain": "openknowledge.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.4,
+          "subQuery": "site:worldbank.org MENA fragile conflict violence"
+        },
+        {
+          "title": "undefined - Fragile and conflict affected situations  Data",
+          "url": "https://data.worldbank.org/indicator/EN.ATM.CO2E.PC?locations=F1",
+          "snippet": "This page in: EN.ATM.CO2E.PC Fragile and conflict affected situations Close Line Bar Map Also Show Share Details Label Download Selected Countries and Economies Country Most Recent Year Most Recent Value Fragile and conflict affected situations Country Most Recent Year Most Recent Value",
+          "score": null,
+          "source": "bocha",
+          "domain": "data.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.4,
+          "subQuery": "site:worldbank.org MENA fragile conflict violence"
+        },
+        {
+          "title": "Addressing Climate Change in Fragile States : An Example from Yemen",
+          "url": "https://openknowledge.worldbank.org/handle/10986/22604",
+          "snippet": "It is predicted that the effects of climate change, especially extreme floods and droughts, will significantly affect the worlds fragile and least developed countries. Yemen, with its struggling economy and various levels of fagility and conflict, faces daunting development challenges. Challenged with diminishing water resources, increasing reliance on agriculture half of which is rain-fed and frequent floods and droughts, Yemenis face the daunting task of coping with the potentially devastating effects of climate variability and further climate change as the growth of global greenhouse gas emissions continues apace. It is estimated that climate change induced price increases will increase agricultural gross domestic product (GDP), while decreasing real household incomes and food security.",
+          "score": null,
+          "source": "bocha",
+          "domain": "openknowledge.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.4,
+          "subQuery": "site:worldbank.org MENA fragile conflict violence"
+        },
+        {
+          "title": "Battle-related deaths (number of people) - Least developed countries: UN classification, Bangladesh  Data",
+          "url": "https://data.worldbank.org/indicator/VC.BTL.DETH?locations=XL-BD",
+          "snippet": "License : CC BY-4.0   Line Bar Map Also Show Share Details Label Internally displaced persons, total displaced by conflict and violence (number of people) Internally displaced persons, new displacement associated with disasters (number of cases) Internally displaced persons, new displacement associated with conflict and violence (number of cases) Voice and Accountability: Percentile Rank, Lower Bound of 90% Confidence Interval Download Selected Countries and Economies Country Most Recent Year Most Recent Value Least developed countries: UN classification Country Most Recent Year Most Recent Value",
+          "score": null,
+          "source": "bocha",
+          "domain": "data.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.4,
+          "subQuery": "site:worldbank.org MENA fragile conflict violence"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:icj-cij.org south africa v israel order 2024",
+      "researchGoal": "国际法维度",
+      "category": "general",
+      "intentTokens": [
+        "south",
+        "africa",
+        "israel",
+        "order",
+        "国际法维度"
+      ],
+      "engineUsed": [
+        "searxng"
+      ],
+      "subQueries": [
+        "site:icj-cij.org south africa v israel order 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 5,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:icj-cij.org south africa v israel order 2024",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "East, west, south, north, northeast, southeast等词有什么用法？",
+          "url": "https://zhidao.baidu.com/question/530580005336540725.html",
+          "snippet": "2023年11月9日 · East, west, south, north, northeast, southeast等词有什么用法？east, west, south, north, northeast, southeast等一些表示方位的词，在使用这些词表达方位时应注意以下几点： 1. 英汉 …",
+          "score": 0.39999999999999997,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:icj-cij.org south africa v israel order 2024"
+        },
+        {
+          "title": "“ In the south of”和“ to the south of”区别在哪？_百度知道",
+          "url": "https://zhidao.baidu.com/question/379810883390449684.html",
+          "snippet": "2023年10月6日 · “ In the south of”和“ to the south of”区别在哪？ 先给你大家制作一个表格，来看下他们的区别，这样更加容易对比了解一、含义区别：1. \"To the south of\" 表示某地位于另一地点的南边， …",
+          "score": 0.3,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:icj-cij.org south africa v israel order 2024"
+        },
+        {
+          "title": "South China 和southern China有什么区别?_百度知道",
+          "url": "https://zhidao.baidu.com/question/659247082978535805.html",
+          "snippet": "2024年4月22日 · South China和southern China在地理和语境上有所区别。 首先，从地理角度来看，South China通常指的是中国的南部地区，包括广东、广西、海南、香港和澳门等省份和特别行政区 …",
+          "score": 0.24,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:icj-cij.org south africa v israel order 2024"
+        },
+        {
+          "title": "in south of China和in the south of China有什么区别_百度知道",
+          "url": "https://zhidao.baidu.com/question/986194289122601499.html",
+          "snippet": "2019年7月10日 · 回答： 1. 不能说in south of China, 必须说 in the south of China (在中国南方）。“in the south of China”指的是范围之内的南部。可以说south of China，但它是个副词短语 ,表示范围之外的南 …",
+          "score": 0.19999999999999998,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:icj-cij.org south africa v israel order 2024"
+        },
+        {
+          "title": "“south”与“southern”有什么区别？_百度知道",
+          "url": "https://zhidao.baidu.com/question/1873274379934958147.html",
+          "snippet": "2024年12月6日 · “south”与“southern”有什么区别？ 一、用法区别：1、south：- 作为名词，\"south\"指的是方向上的南，南方或南面，通常使用定冠词\"the\"。 - 首字母大写时，\"SOUTH\"可用来指代某个特定",
+          "score": 0.17142857142857143,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:icj-cij.org south africa v israel order 2024"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:csis.org china middle east diplomacy saudi iran",
+      "researchGoal": "中国中东外交事件人物",
+      "category": "general",
+      "intentTokens": [
+        "middle",
+        "east",
+        "diplomacy",
+        "saudi",
+        "iran",
+        "中国中东外交事件人物"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:csis.org china middle east diplomacy saudi iran"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.8333,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:csis.org china middle east diplomacy saudi iran",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0 -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "China and the Middle East - CSIS",
+          "url": "https://www.csis.org/analysis/china-and-middle-east",
+          "snippet": "The Saudi ambition to draw closer to China grew after U.S. outrage at the murder of Jamal Khashoggi and now-President Biden’s promise during the 2020 presidential campaign that he would treat the Saudis “like the pariahs that they are.” This ambition has dampened in recent years, partly because the Biden administration has reassured Saudi Arabia that it is not hostile, and because China's regional diplomacy has demonstrated it is no substitute for the United States. While some expected that the Chinese role brokering a Saudi-Iranian agreement a year ago was a sign of China’s regional diplomatic clout, it was largely Saudi determination that drove the diplomacy—including China’s own involvement—and China has played no serious role trying to resolve the conflict in Gaza or resolving issues [...] China, as you know, has created a hierarchy of relationships, with the most elevated being a “comprehensive strategic partnership.” In the Middle East, it has such a partnership with Saudi Arabia, the UAE, Iran, Egypt, and Algeria. The latter, it feels to me, is mostly sentimental, tied to the links the two revolutionary countries established in the 1950s and have sustained in the decades since. As China has become more market-oriented, it has turned a mercantile eye toward regional states, making shrewd efforts to build ties where they have the most potential for China.\n\n#### Saudi Arabia [...] #### Saudi Arabia\n\nSaudi Arabia has been among the Middle Eastern countries most interested in courting China. Part of the interest is simply about energy: China was driving global growth and Saudi Arabia has the world’s largest proven oil reserves. As Saudi Arabia sees its role as “the world’s central banker of oil,” it would be ludicrous in the Saudi view not to build a close relationship with the world’s largest customer for imported oil. Strategically, Saudi Arabia also sought to displace Iran as China's largest foreign supplier of energy. From a Saudi perspective, closer trade relations with China puts a cap on how close Iranian-Chinese relations can grow and gives the Saudis some assurances that China will not advance Iranian interests in international forums.",
+          "score": 0.8539252,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:csis.org china middle east diplomacy saudi iran"
+        },
+        {
+          "title": "Middle East Notes and Comment: Saudi Arabia Steps Out - CSIS",
+          "url": "https://www.csis.org/analysis/middle-east-notes-and-comment-saudi-arabia-steps-out",
+          "snippet": "It should not be so surprising that much of Washington’s attention toward the Saudi-Iranian agreement on March 10 to restore diplomatic relations focused on China. After all, at a time when the U.S. security debate is increasingly centered on Great Power competition, China playing an unprecedented diplomatic role in the Middle East counts as big news. [...] New Analysis\n\nAfter Saudi Arabia and Iran announced they would resume diplomatic relations in a deal struck after days of secret talks mediated by Chinese diplomats in Beijing, Jon broke down why Saudi Arabia and Iran struck a deal now, what it means that China helped broker it, and what it all tells us about the U.S. role in the Gulf. You can read his Critical Questions here. [...] But by paying so much attention to China, Americans risk missing the most important part of this agreement: the changing regional role of Saudi Arabia. A week of smoothly integrated diplomacy not only showed Saudi Arabia to be a skillful diplomatic actor, but also a creative one. The popular image of Saudi Arabia in the United States is that of a largely passive consumer of U.S.-provided security. With the agreement, Saudi Arabia cast off the passivity of many decades, and demonstrated it is a diplomatic force to be reckoned with.",
+          "score": 0.85157084,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:csis.org china middle east diplomacy saudi iran"
+        },
+        {
+          "title": "Saudi Arabia Steps Out - CSIS",
+          "url": "https://www.csis.org/analysis/saudi-arabia-steps-out",
+          "snippet": "It would be uncharitable to say that all that China provided to the negotiating process was catering, but it is also hard to imagine that China did much either to reassure or to pressure either side. China’s diplomatic history in the Middle East is a record of seeking participation without deep involvement. China has sought to play a more active role in Arab-Israel diplomacy, where it encourages both sides to show mutual respect and pursue win-win solutions. It was a party to the Iran nuclear deal, where it similarly encouraged all sides to show mutual respect and pursue win-win solutions. Some have argued that since China represents about 30 percent of Iran’s global trade, China has leverage over Tehran. But China has no record of being willing to sacrifice its own interests in the [...] Commentary\nby \n\nJon B. Alterman\n\nPublished March 22, 2023\n\nIt should not be so surprising that much of Washington’s attention toward the Saudi-Iranian agreement on March 10 to restore diplomatic relations focused on China. After all, at a time when the U.S. security debate is increasingly centered on great power competition, China playing an unprecedented diplomatic role in the Middle East counts as big news. [...] Saudi Arabia has done just that. It will have its hands full managing its new engagement with Iran, and reining in the variety of Iranian actions throughout the region. It will try to ensure China remains involved, pushing Iran to live up to its commitments. It is likely to engage more actively in diplomacy to end its eight-year engagement in Yemen, and it will need to work with neighbors, especially the UAE, to align policy on both security and energy issues. And Saudi Arabia will need to engage deeply and in a sustained way with the United States, whose security guarantees remain vital to the defense of the Kingdom.",
+          "score": 0.8506799,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:csis.org china middle east diplomacy saudi iran"
+        },
+        {
+          "title": "China's Middle East Major Country Diplomacy against the ...",
+          "url": "https://interpret.csis.org/translations/chinas-middle-east-major-country-diplomacy-against-the-background-of-upheaval-in-the-middle-east/",
+          "snippet": "to make joint efforts to propel the evolution of the international order in a just and reasonable direction and promote the common development of all countries and world peace.19 China’s Middle East major country diplomacy should be designed to meet the development needs of this overall environment and situation. At the regional level, peace and development have not always been the main currents. Since the upheaval in the Middle East in 2010, the situation in the region has been exceptionally complex. Politically, multiple contradictions and conflicts are intertwined. A camp-like confrontation centered on two Middle East regional powers, Saudi Arabia and Iran, has formed within the Islamic world, and a Cold War-like trend has intensified.20:</em> <em>Risks and Responses to Promoting the [...] in politics has not only caused the level of traditional security threats in the Middle East to rise continuously, but the conflict between Saudi Arabia and Iran has also been exploited by extremists, and has turned into a root cause behind the growth of extremist organizations. Whereas the security situation in the Middle East has been created by the region’s deteriorating economic and political problems, it in turn further affects the political and economic situation in the region. Many problems at the three levels interact and influence each other, and have deteriorated further under the intervention of the United States, Russia, and other foreign powers. The Middle East has thus long been caught in a “quagmire” of intertwined economic, political, and security problems from which it is [...] 在合作论坛机制上，推进中阿合作论坛建设。始于2004年的中阿合作论坛旨在加强中国与阿拉伯国家的对话、合作与交流。自党的十八大召开以来,中阿合作论坛相继举行了2014第六届、2016第七届、2018第八届和2020年第九届部长级会议。会议发布的行动执行计划也越来越系统和详细。论坛“不仅对中阿合作发挥了政治引领作用，促进了双方的政治互信，而且拓宽了许多合作领域”。因此，中阿合作论坛机制能够有效地促进中国与中东国家在政治、经济、安全、人文等领域的进一步合作。\n\nChina designed its Middle East major country diplomacy after the 18th Party Congress in the face of changes in the world unseen in a century and the upheaval in the Middle East. Guided by the top-level strategic design, China’s Middle East major country diplomacy since the upheaval in the Middle East has achieved fruitful results, and this is closely related to the basic concepts behind China’s Middle East major country diplomacy.\n\n面对世界百年未有大变局和中东剧变的大势，中国在党的十八大以后设计了中国中东大国外交。在顶层战略设计引领下，中东剧变以来的中国中东大国外交取得了丰硕的成果，这与中国中东大国外交基本理念密切相关。",
+          "score": 0.8014549,
+          "source": "tavily",
+          "domain": "interpret.csis.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:csis.org china middle east diplomacy saudi iran"
+        },
+        {
+          "title": "What the Red Sea Crisis Reveals about China's Middle East Strategy",
+          "url": "https://www.csis.org/analysis/what-red-sea-crisis-reveals-about-chinas-middle-east-strategy",
+          "snippet": "And yet, for the past four months, the confident Chinese diplomacy of last March has been absent. As the Middle East has slid into violence, there has been no sign of Chinese mediation and little sign of actual Chinese diplomacy—despite more than a half-century of support for Palestinians, more than a decade of close ties with Israel, and tens of billions of dollars of investment in Iran, Saudi Arabia, Egypt, and beyond.\n\n#### Read the full article in Foreign Policy\n\nJon Alterman\n\n### Jon B. Alterman\n\n### Programs & Projects\n\nHome\n\n## Footer\n\nCenter for Strategic and International Studies  \n1616 Rhode Island Avenue, NW  \nWashington, DC 20036  \nTel: 202.887.0200  \nFax: 202.775.3199\n\n### Media Inquiries\n\nSee Media Page for more interview, contact, and citation details. [...] Last March, it was hard to miss the sense of satisfaction on the face of Wang Yi. Having just brokered a peace agreement between Saudi Arabia and Iran, the former Chinese foreign minister gently nudged his two counterparts together. He stood between them and was in firm control.\n\nThere was every reason for Wang to feel satisfied. China had not only done what many considered impossible, but it was also the only country that possibly could—or so the argument went. The two countries were enemies, but each trusted China. The United States was focused on Middle East security, but China was actually providing it. Wang’s improbable success was yet another sign of China’s rising role in the Middle East. [...] ## Departments submenu\n\n## Regions submenu\n\n## Topics submenu\n\n## Primary Menu\n\n## About CSIS\n\n## About CSIS submenu\n\n## About Menu\n\n## About CSIS submenu\n\n### North Korea's Ninth Party Congress: What Happened? | The Capital Cable #130\n\n### Confronting the China Challenge - Betting on America\n\n### Would Regime Change Solve the Iran Challenge? | State of Play\n\n### Epic Fury: The Campaign Against Iran’s Missile & Nuclear Infrastructure\n\n## About Menu\n\n## About CSIS submenu\n\n## Executive Ed Navigation\n\n# What the Red Sea Crisis Reveals about China’s Middle East Strategy\n\nPhoto: PEDRO PARDO/AFP via Getty Images\n\nPhoto: PEDRO PARDO/AFP via Getty Images\n\nCommentary\nby \n\nJon B. Alterman\n\nPublished February 15, 2024\n\nThis commentary was originally published in Foreign Policy on March 8, 2023.",
+          "score": 0.79958355,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:csis.org china middle east diplomacy saudi iran"
+        },
+        {
+          "title": "China in the Middle East",
+          "url": "https://www.csis.org/analysis/china-middle-east-0",
+          "snippet": "In terms of the BRI in the Middle East, you have to look at specific countries. In Iran, BRI looks very different from the UAE, which also looks very different from Saudi Arabia. China has differentiated within BRI and has different priorities and different approaches towards different country. For example, the UAE is seen as China's hub for regional trade. A lot of the Chinese export go to the UAE first and then disperse among the region. For Saudi Arabia, we see bigger ticket items like cooperation and the alignment of China's BRI and Saudi Arabia's Vision 2030. [...] In 15 years, China would like to see the emergence of some regional security architecture that would act as a replacement of the current U.S.-dominated security structure. China is very keen on fostering the independence and autonomy of Middle Eastern key players in the region, including Saudi Arabia, Iran, and the UAE to think creatively about what the future regional security architecture will look like.\n\nDr. Alterman: Rick, to you. [...] It was more of a top line declaration of principles, meant more for a geopolitical purpose. That is one piece that is changing. Looking at the evolution of their diplomacy on issues like Palestinian reconciliation, or the Iran-Syria deal, they're learning. Their depth is growing. They're starting to train mediators. They're trying to build deeper ties, but they still have a long way to go before they have that intuitive understanding of the region. This is particularly the case outside of the areas they've been involved in, places where their diplomacy could become more active and involved if they made that choice.",
+          "score": 0.7522497,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:csis.org china middle east diplomacy saudi iran"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:brookings.edu middle east regional order 2025",
+      "researchGoal": "地区秩序分析",
+      "category": "general",
+      "intentTokens": [
+        "middle",
+        "east",
+        "regional",
+        "order",
+        "地区秩序分析"
+      ],
+      "engineUsed": [
+        "searxng"
+      ],
+      "subQueries": [
+        "site:brookings.edu middle east regional order 2025"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.8333,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:brookings.edu middle east regional order 2025",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_empty"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Middle East (中东)为什么叫Middle East，middle是以哪里而言 ...",
+          "url": "https://www.zhihu.com/question/482198335",
+          "snippet": "2021年8月26日 · 其实我们一直潜移默化的受到欧洲中心主义论的影响，才因此自称“东方人”。正如歌词所唱：“古老的东方有一条龙，它的名字就叫中国”。其实仔细想想还挺奇怪的，地球是圆的，我们也 …",
+          "score": 0.13333333333333333,
+          "source": "searxng",
+          "domain": "www.zhihu.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": true,
+          "finalScore": 0.4,
+          "subQuery": "site:brookings.edu middle east regional order 2025"
+        },
+        {
+          "title": "“middle”和“medium”有什么区别 - 百度知道",
+          "url": "https://zhidao.baidu.com/question/60261379.html",
+          "snippet": "2008年7月13日 · 二、用法不同 1、middle：middle作为名词使用时表示中间，作为形容词使用时表示中间的。 2、medium：medium作为名词使用时表示手段，工具，作为形容词使用时表示中等的。 三、 …",
+          "score": 1.2,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:brookings.edu middle east regional order 2025"
+        },
+        {
+          "title": "mid、medium和middle的用法区别,_百度知道",
+          "url": "https://zhidao.baidu.com/question/2062050240305778787.html",
+          "snippet": "2022年12月4日 · mid、medium和middle的用法区别,这个问题我会，虽然本人英语口语不是很好，但是对英语四六级词汇还是很熟悉的~给大家总结了一个表格可以先粗略看一下：【含义】1、mid 英 …",
+          "score": 0.6,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:brookings.edu middle east regional order 2025"
+        },
+        {
+          "title": "last/first /middle /family/given name有什么区别？_百度知道",
+          "url": "https://zhidao.baidu.com/question/2065222566927065827.html",
+          "snippet": "2024年12月29日 · Middle name，顾名思义，指的是放在中间的名字，也是由人起的名字，但通常并不常用，很多时候可以省略不提。 Last name 则是姓氏，也就是 family name。 Given name 则包含了 …",
+          "score": 0.19999999999999998,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:brookings.edu middle east regional order 2025"
+        },
+        {
+          "title": "Secondary School ,High School , Middle School有什么不同？",
+          "url": "https://zhidao.baidu.com/question/70022933.html",
+          "snippet": "2019年10月7日 · 3、Middle School：意思是“中间，当中，中部”，既可用于空间，又可用于时间。 既可指物体两端或两边相等距离的中央或中间部分，也可指一段时间或行动始末的中间一段。 三、侧重 …",
+          "score": 0.17142857142857143,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:brookings.edu middle east regional order 2025"
+        },
+        {
+          "title": "in the middle of 和at the middle of 区别_百度知道",
+          "url": "https://zhidao.baidu.com/question/1873184139655589667.html",
+          "snippet": "2024年10月8日 · in the middle of 和at the middle of 区别在讨论“in the middle of”与“at the middle of”的区别前，我们先来了解这两个短语的基本含义。“in the middle of”通常用来表示在某个过程或动作进行 …",
+          "score": 0.15,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:brookings.edu middle east regional order 2025"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:ecfr.eu china middle east strategy",
+      "researchGoal": "欧洲研究机构视角",
+      "category": "general",
+      "intentTokens": [
+        "middle",
+        "east",
+        "strategy",
+        "欧洲研究机构视角"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:ecfr.eu china middle east strategy"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:ecfr.eu china middle east strategy",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_empty -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "[PDF] China's great game in the Middle East",
+          "url": "https://ecfr.eu/wp-content/uploads/china_great_game_middle_east.pdf",
+          "snippet": "As a rising power, China engages with MENA in experimental and preliminary ways that are devoid of a clear strategy. The ruling party aims to increase its popularity at home rather than seek a geopolitical rivalry with the US in MENA. It does so by maintaining stable great power relations and expanding its commercial interests across MENA. Thus, China avoids direct contests for control with established powers such as the European Union, Russia, and the US. China and Russia have jointly vetoed seven draft UN Security Council resolutions on the Syrian war, but Beijing has refrained from forging a full alliance with Moscow. Unlike Moscow, Beijing does not establish military bases in conflict zones. Nor does it seek to establish a sphere of influence in MENA. [...] This has pushed them to seek alternative partners, including China, as part of a hedging strategy. [...] The unipolar international order that emerged following the end of the cold war fundamentally shaped China’s approach to the Middle East. The US has been the dominant military power in the Middle East since Operation Desert Storm in 1990. With the US having established a regional security architecture that maintained the status quo it favoured, other foreign powers had to either work within that framework or challenge it. The US security umbrella helped China establish itself as a major economic and political power in the Middle East. Beijing has built its presence there through strategic hedging – steadily increasing in its economic engagement with the region, establishing relationships with all states there, steadfastly alienating no one, and avoiding policies that would challenge",
+          "score": 0.9997198,
+          "source": "tavily",
+          "domain": "ecfr.eu",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:ecfr.eu china middle east strategy"
+        },
+        {
+          "title": "China's great game in the Middle East",
+          "url": "https://ecfr.eu/publication/china_great_game_middle_east/",
+          "snippet": "As a rising power, China engages with MENA in experimental and preliminary ways that are devoid of a clear strategy. The ruling party aims to increase its popularity at home rather than seek a geopolitical rivalry with the US in MENA. It does so by maintaining stable great power relations and expanding its commercial interests across MENA. Thus, China avoids direct contests for control with established powers such as the European Union, Russia, and the US. China and Russia have jointly vetoed seven draft UN Security Council resolutions on the Syrian war, but Beijing has refrained from forging a full alliance with Moscow. Unlike Moscow, Beijing does not establish military bases in conflict zones. Nor does it seek to establish a sphere of influence in MENA. [...] “Vision and Actions” says little about the Middle East specifically but announces five cooperation priorities for developing relations with states that participate in the BRI: political coordination, facilities connectivity, unimpeded trade, financial integration, and people-to-people bonds. The absence of security and military cooperation in “Vision and Actions” supports the Chinese narrative that the BRI is a development-centred initiative rather than part of a geopolitical strategy. Consistent with China’s past approach, these cooperation priorities provide a road map for the development of its relationship with the Middle East in the coming years. [...] This has pushed them to seek alternative partners, including China, as part of a hedging strategy.",
+          "score": 0.99968255,
+          "source": "tavily",
+          "domain": "ecfr.eu",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:ecfr.eu china middle east strategy"
+        },
+        {
+          "title": "China and the Mediterranean: Open for business?",
+          "url": "https://ecfr.eu/publication/china_and_the_mediterranean_open_for_business/",
+          "snippet": "## China’s security strategy towards the Middle East\n\nMoritz Rudolf\n\nChina is rapidly becoming a strategic actor in the Middle East – a region that it has been detached from for several centuries. China’s Belt and Road Initiative (BRI) is accelerating this development, although its key interests in the region remain economic, rather than security-focused. Beijing’s ambition to promote connectivity in Eurasia, and the latent political instability in the Middle East, mean that security considerations are gaining importance, raising the question of how China can balance the economic benefits of expanding into the region, with the security risks such expansion entails.\n\nChina’s interests in the Middle East [...] (#_ftnref62)  Tian Wenlin, “‘The Belt and Road’ Initiative and China’s Middle East Strategy” (“一带一路“与中国的中东战略,“yidai yilu” yu zhongguo de zhongdong zhanlüe), Xiya Feizhou, 2016, No. 2, available at  Tian Wenlin is an associate research fellow at the China Institute of Contemporary International Relations.\n\n(#_ftnref63)  Gao Shantao, “The Arab Stakeholders and China’s Belt and Road Initiatives” (阿拉伯利益相关者与中国“一带一路”建设, alabo liyi xiangguan zhe yu zhongguo “yidai yilu” jianshe), Guoji Guanxi Yanjiu, 2016, No. 6, available at  Gao Shangtao is associate professor at the Institute of International Relations of the China Foreign Affairs University.\n\nA new drive for growth [...] Gao Shantao, an associate professor at the Institute of International Relations of the China Foreign Affairs University, applies stakeholder theory in his comprehensive analysis.(#_ftn63) He concludes that Saudi Arabia is the most promising strategic target, and encourages China to participate in the Saudi economic diversification strategy. After Saudi Arabia comes the United Arab Emirates, where one key area of cooperation is the development of clean energy. Qatar also finds itself high up on the list, with Iraq and Egypt trailing behind it. With regard to Iraq, he urges the Chinese government and Chinese enterprises to take into account the fragility of the Iraqi political order and the risk inherent in investing there, largely stemming from terrorism.",
+          "score": 0.9996259,
+          "source": "tavily",
+          "domain": "ecfr.eu",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:ecfr.eu china middle east strategy"
+        },
+        {
+          "title": "China's silk road to nowhere?",
+          "url": "https://ecfr.eu/article/commentary_chinas_silk_road_to_nowhere3025/",
+          "snippet": "China has multiple reasons to push these initiatives in Asia, the Middle East, Africa, and Europe: geo-strategy, access to raw materials such as oil, and new markets. It also creates jobs: tens of thousands of Chinese workers work on projects in Pakistan – up to 20,000 at Karakoram alone. [...] The “Belt and Road” initiative” includes two elements, a Silk Road Economic Belt and the 21st Century Maritime Silk Road; the aim is to create a northern road corridor and a southern maritime corridor to connect China with Europe. Beginning with Jiang Zemin in 1996, the Silk Road narrative has been long used by Chinese leaders to increase China’s – mainly economic – cooperation with other countries in Central Asia, South Asia and the Middle East, Africa – and in Europe.(#_ftn1) Since 2013, the new Chinese leadership under Xi Jinping has developed this narrative that integrates existing projects in two mega “Belt and Road” initiatives. [...] China has also long invested in railways. The Trans-Siberian Railway, built almost a century ago, connects Moscow with Northeast Asia, via China (Manchuria) to Vladivostok. Today, more and longer railways are being operated and used for transporting goods between China to Russia (via Kazakhstan) and on to Europe. For example, railways connect Chongqing and Duisburg since 2011; Yiwu and Madrid since 2014; and Chengdu and Lodz. Last year, China and Hungary and Serbia announced the construction of a railway line from Belgrade to Budapest as part of the New Silk Road.\n\nChina has multiple reasons to push these initiatives: geo-strategy, access to raw materials such as oil, new markets, and jobs.",
+          "score": 0.99477994,
+          "source": "tavily",
+          "domain": "ecfr.eu",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:ecfr.eu china middle east strategy"
+        },
+        {
+          "title": "East meets middle: China's blossoming relationship with Saudi ...",
+          "url": "https://ecfr.eu/publication/east-meets-middle-chinas-blossoming-relationship-with-saudi-arabia-and-the-uae/",
+          "snippet": "From China’s perspective, the strong energy dependence on the Gulf is de facto changing Beijing’s perspective on the region and forcing it to pay greater attention to stability in the Middle East. This development has triggered debates among Chinese scholars about whether Beijing should devote more diplomatic and military capital to the region. Over the past decade, China attempted to reduce its energy dependency on single countries such as Saudi Arabia by diversifying its suppliers to Iraq, but also Angola, Brazil, and Venezuela. Gulf producers, however, seem set to remain key energy partners for China as their price advantage in producing oil and gas means they will outlast other producers that might be undermined by the green transition. [...] It is neither feasible nor desirable for Europeans to try to counter China’s influence in the Middle East. Given its financial and diplomatic weight, China is an unavoidable partner that European countries may want to engage with on certain issues, including regional stability, non-proliferation, and maritime security. They should, however, remain realistic about the degree of cooperation they can achieve in a context of increasing competition. [...] From private discussions, it appears that the Gulf states see China as an opportunistic and transactional player in the Middle East, and more broadly in international politics.(#_ftn3) They remain worried of Beijing’s close relationship with Iran, and part of the rationale in bringing Beijing to the table of the Saudi-Iranian rapprochement was for Riyadh to hold China more accountable for its ties with Tehran. Beijing’s distant reaction to the conflict in Gaza and the escalation in the Red Sea are stark reminders China’s lack of readiness to engage significantly in Middle Eastern security issues.",
+          "score": 0.99509466,
+          "source": "tavily",
+          "domain": "ecfr.eu",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:ecfr.eu china middle east strategy"
+        },
+        {
+          "title": "Grand Designs: Does China have a 'Grand Strategy'?",
+          "url": "https://ecfr.eu/publication/grands_designs_does_china_have_a_grand_strategy/",
+          "snippet": "### Many strategies or one grand strategy?\n\nChina has yet to formulate a true “grand strategy” and the question is whether it wants to do so at all, or whether it wants to develop more and more concrete individual strategies, such as the indigenisation of its economy, the modernisation of its army, and the build-up of its blue-water navy, just to name a few. Many strategies do not equal one grand strategy but, taken together, they can reveal the broad strategic direction in which China is heading. [...] ### Conclusion\n\nChina’s 2015 defence white paper lays the beginnings of a maritime strategy for China, but the process of defining the strategy – balancing capabilities, actions, and narratives in the East and South China Seas as well as the Indian Ocean – is ongoing.\n\nWhile China seems to be following the tried-and-tested methods of other rising powers and great navies of the past, and especially of the US, there should be no doubt that the Chinese will seek to distinguish themselves from other powers in their maritime strategy as they seek to do in all other domains. [...] influence and overseas interests”: “Mao’s Third World strategy mostly used to seek China’s increased political influence; the Belt and Road strategy not only seeks to expand political and diplomatic influence but has also a clear economic expansion appeal”. In essence, Mao’s idea was to exert restraint on Soviet hegemony by consolidating cooperation among Third World countries − an international relations parallel to the Maoist revolutionary strategy of using the countryside to encircle the urban strongholds. Chen Gang concludes by saying that “the international game around BRI has just begun” but falls short of taking the next step and explicitly enunciating what follows from his historic parallel: as a result of China’s increased cooperation with the developing world through BRI, the",
+          "score": 0.9849274,
+          "source": "tavily",
+          "domain": "ecfr.eu",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:ecfr.eu china middle east strategy"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:chathamhouse.org red sea crisis geopolitics",
+      "researchGoal": "地缘冲突与航运",
+      "category": "general",
+      "intentTokens": [
+        "red",
+        "sea",
+        "crisis",
+        "geopolitics",
+        "地缘冲突与航运"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:chathamhouse.org red sea crisis geopolitics"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:chathamhouse.org red sea crisis geopolitics",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0 -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "The shape-shifting 'axis of resistance' - Chatham House",
+          "url": "https://www.chathamhouse.org/2025/03/shape-shifting-axis-resistance/02-how-axis-was-formed-and-how-it-has-evolved",
+          "snippet": "The Houthis also became the first axis group to use anti-ship ballistic missiles, targeting commercial vessels passing through the Red Sea. They disrupted global trade, forcing freight companies to reroute around Africa, which led to increased costs and delays in the delivery of energy, food and consumer goods. In this way, the Houthis were able to reshape the Iran-led axis using limited means so that it could present a new threat fr om the Red Sea. [...] In this reformed version of the axis, Hassan Nasrallah and Hezbollah rose to become a pivotal broker, frequently providing strategic guidance even to Qaani.29 These changes allowed the axis to recover from the damage and reconfigure itself.30 This shift also allowed Iran to continue to benefit from ‘plausible deniability’ when other constituent groups carrie d out attacks.31 [...] Israel’s invasion of Lebanon in 1982 presented an early test. At that time, Iran’s strategy to export the Islamic revolution and defend itself against Israel in the region was not yet fully crystallized into what would later be known as forward defence.17 However, the 1982 crisis presented an early opportunity, as Iran supported the development of Hezbollah in the wake of the Israeli invasion. Former US ambassador to Lebanon Ryan Crocker notes:\n\n> [I]nvasion and the subsequent Israeli occupation created Hezbollah. And I was in Lebanon as US ambassador when the Israelis decapitated Hezbollah for the first time with the assassination of Abbas Musawi[…] Well, that decapitation didn’t exactly wea ken Hezbollah.18",
+          "score": 0.22746114,
+          "source": "tavily",
+          "domain": "www.chathamhouse.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:chathamhouse.org red sea crisis geopolitics"
+        },
+        {
+          "title": "US and Israel attack Iran, killing Khamenei. Tehran launches ...",
+          "url": "https://www.chathamhouse.org/2026/02/us-and-israel-attack-iran-early-analysis-chatham-house-experts",
+          "snippet": "Previous attacks on Israel and on Red Sea shipping were justified internally through the lens of solidarity with the Palestinian cause – an issue that commands broad sympathy among Yemenis, including among the Houthis’ rivals. That domestic narrative provided political cover. A direct intervention in defence of Tehran would not carry the same unifying legitimacy.\n\nMoreover, the movement is still recovering from significant US strikes last year that degraded parts of its military infrastructure. Entering a new confrontation at a moment of relative fragility would carry serious risks, particularly as the Houthis attempt to consolidate governance over territories under their control and to preserve fragile understandings with regional actors, including Saudi Arabia. [...] Should the Houthis decide to escalate, they possess meaningful leverage. They can threaten shipping through the Bab al-Mandab strait, a critical chokepoint linking the Red Sea to global trade routes. They can resume drone and missile attacks against Israel, as well as target US military facilities or Western-linked infrastructure within range.\n\nSuch actions would not fundamentally alter the balance between Washington and Tehran, but they would expand the theatre of conflict and raise economic and security costs for the US and its partners. [...] First, the regime was ready for this. Plans for succession, delegation of command, and interim leadership were in place both in the military and in the political hierarchies. And second, that this is all about regime survival: indeed, given the way the conflict has been framed by both sides, survival equals victory.\n\n> Iran is seeking the pain points that drive a wedge between Gulf states and the US.\n\nSeen through that lens, lashing out at other regional states as well as Israel makes total sense.",
+          "score": 0.41179726,
+          "source": "tavily",
+          "domain": "www.chathamhouse.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.4,
+          "subQuery": "site:chathamhouse.org red sea crisis geopolitics"
+        },
+        {
+          "title": "Houthi attacks in the Red Sea help China criticize the US",
+          "url": "https://www.chathamhouse.org/2024/01/houthi-attacks-red-sea-help-china-criticize-us-threaten-long-term-policy",
+          "snippet": "The Houthi attacks, therefore, allow Beijing to develop its criticism of US policy as fuelling an unjust war and contributing to regional instability.",
+          "score": 0.3365932,
+          "source": "tavily",
+          "domain": "www.chathamhouse.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.4,
+          "subQuery": "site:chathamhouse.org red sea crisis geopolitics"
+        },
+        {
+          "title": "Despite the Gaza ceasefire, the Israel–Houthi conflict may resume",
+          "url": "https://www.chathamhouse.org/publications/the-world-today/2025-09/despite-gaza-ceasefire-israel-houthi-conflict-may-resume",
+          "snippet": "Since May this year, Israel has repeatedly struck Yemen's three Red Sea ports under Houthi control, Hodeidah, As-Salif and Ras Isa – 70 per cent",
+          "score": 0.26349914,
+          "source": "tavily",
+          "domain": "www.chathamhouse.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.4,
+          "subQuery": "site:chathamhouse.org red sea crisis geopolitics"
+        },
+        {
+          "title": "Gold and the war in Sudan | 04 How Sudan's gold sector connects to ...",
+          "url": "https://www.chathamhouse.org/2025/03/gold-and-war-sudan/04-how-sudans-gold-sector-connects-regional-conflict-ecosystem",
+          "snippet": "For its part, Saudi Arabia is seen as a more neutral player in the war, having hosted two rounds of talks in Jeddah in 2023, which resulted in the Jeddah Declaration.157 Despite subsequent efforts to widen the mediation to include other regional actors, Saudi Arabia continues to be protective over the ceasefire process, seeking to ensure that it hosts and receives credit for any future agreement.158 This position is shaped by Saudi Arabia’s desire to be a regional peacemaker, as well as its rivalry with the UAE. There remains Saudi discomfort at the prospect of a future Emirati foothold on the Red Sea, via a Sudanese port.159 The Saudi leadership is also more inclined to engage state actors, with the suggestion of a leaning towards the SAF, as the perceived de facto state actor, which is [...] The UAE’s power projection in the region\n\nThe UAE’s interests in Sudan are shaped by multiple factors, including gold, Red Sea maritime security, food security and commercial interests. In this context, the UAE has expressed concerns over the Sudan revolution and the civilian political transition from 2019, as well as the revival of political Islam in Sudan since the war began. The UAE’s transactional approach to Sudan is the result of highly centralized, personality-driven and securitized decision-making structures,147 which should be assessed through the lens of growing Emirati assertiveness elsewhere on the continent and emergence as a midd le-order power. [...] The UAE’s foreign policy approach across Africa has evolved over the last decade, following its support for the Saudi-led coalition’s war in Yemen from 2015, in which Sudanese forces from both the RSF and the SAF participated. Security entanglements in Yemen and Libya have sharpened the UAE’s engagement across the Red Sea. The UAE has also sought to sustain its position as a leading logistics hub and maritime power, with the aim of ensuring that Jebel Ali port in Dubai remains a strategic hub connecting Asian, African and global markets, through the Red Sea and Suez Canal, a vital maritime chokepoint handling 12 per cent to 15 per cent of global trade.148",
+          "score": 0.2551886,
+          "source": "tavily",
+          "domain": "www.chathamhouse.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.4,
+          "subQuery": "site:chathamhouse.org red sea crisis geopolitics"
+        },
+        {
+          "title": "Yes, China pressured Iran on Red Sea attacks – but only to protect ...",
+          "url": "https://www.chathamhouse.org/2024/02/yes-china-pressured-iran-red-sea-attacks-only-protect-its-own-ships",
+          "snippet": "Reports that China pushed for a complete end to Houthi attacks are inaccurate: Beijing will not use its limited influence to support the US agenda.",
+          "score": 0.25330693,
+          "source": "tavily",
+          "domain": "www.chathamhouse.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.4,
+          "subQuery": "site:chathamhouse.org red sea crisis geopolitics"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

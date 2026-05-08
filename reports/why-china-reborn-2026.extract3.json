@@ -1,0 +1,80 @@
+{
+  "question": "为什么中国能重生？写在中国两会召开和中东战火交映之际",
+  "mode": "deep",
+  "generatedAt": "2026-03-05T03:01:45.861Z",
+  "stats": {
+    "learningCount": 4,
+    "sourceCount": 1,
+    "coverage": {
+      "price": false,
+      "futures": false,
+      "supply": false,
+      "demand": false,
+      "cost": false,
+      "policy_trade": false
+    }
+  },
+  "learnings": [
+    {
+      "text": "2024年是全国人民代表大会成立70周年。",
+      "source": "http://www.npc.gov.cn/c2/kgfb/202503/t20250314_444299.html",
+      "domain": "www.npc.gov.cn",
+      "score": 0.87
+    },
+    {
+      "text": "新华社北京3月8日电 受十四届全国人大常委会委托,全国人大常委会委员长赵乐际3月8日向十四届全国人大三次会议作《全国人民代表大会常务委员会工作报告》。",
+      "source": "http://www.npc.gov.cn/c2/kgfb/202503/t20250309_443902.html",
+      "domain": "www.npc.gov.cn",
+      "score": 0.87
+    },
+    {
+      "text": "新华社北京3月16日电 全国人民代表大会常务委员会工作报告 全国人民代表大会常务委员会委员长 栗战书 3月7日,十三届全国人大常委会委员长栗战书受十三届全国人大常委会委托,向十四届全国人大一次会议作《全国人民代表大会常务委员会工作报告》。",
+      "source": "http://www.npc.gov.cn/npc/c2/c30834/202303/t20230317_428429.html",
+      "domain": "www.npc.gov.cn",
+      "score": 0.87
+    },
+    {
+      "text": "新华社北京3月7日电 受十三届全国人大常委会委托,全国人大常委会委员长栗战书3月7日向十四届全国人大一次会议作《全国人民代表大会常务委员会工作报告》。",
+      "source": "http://www.npc.gov.cn/npc/c2/kgfb/202303/t20230308_424113.html",
+      "domain": "www.npc.gov.cn",
+      "score": 0.87
+    }
+  ],
+  "followUpQuestions": [
+    "site:gov.cn 政府工作报告 2025 全文 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:worldbank.org china overview 1978 reform poverty site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:imf.org china article iv consultation 2024 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:unctad.org red sea crisis shipping 2024 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:un.org Gaza ceasefire Security Council resolution 2728 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:opec.org annual statistical bulletin 2024 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:iea.org world energy outlook 2024 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:sipri.org trends in world military expenditure 2024 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+  ],
+  "sources": [
+    "http://www.npc.gov.cn/c2/kgfb/202503/t20250314_444299.html",
+    "http://www.npc.gov.cn/c2/kgfb/202503/t20250309_443902.html",
+    "http://www.npc.gov.cn/npc/c2/c30834/202303/t20230317_428429.html",
+    "http://www.npc.gov.cn/npc/c2/kgfb/202303/t20230308_424113.html"
+  ],
+  "reflection": {
+    "is_sufficient": false,
+    "knowledge_gap": [
+      "缺少price维度的有效证据",
+      "缺少futures维度的有效证据",
+      "缺少supply维度的有效证据",
+      "缺少demand维度的有效证据",
+      "缺少cost维度的有效证据",
+      "缺少policy_trade维度的有效证据",
+      "learnings 数量不足（当前4，目标至少12）",
+      "来源多样性不足（当前1，目标至少4）",
+      "必需维度未覆盖：price, futures, supply, demand, policy_trade, cost"
+    ],
+    "follow_up_queries": [
+      "site:gov.cn 政府工作报告 2025 全文 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "site:worldbank.org china overview 1978 reform poverty site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "site:imf.org china article iv consultation 2024 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "site:unctad.org red sea crisis shipping 2024 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "site:un.org Gaza ceasefire Security Council resolution 2728 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+    ]
+  }
+}

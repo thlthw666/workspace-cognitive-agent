@@ -1,0 +1,6 @@
+[FILTER] not_actionable: agent-evolution-ledger 四维档案系统初始化完成。
+[FILTER] not_actionable: 人物视角触发要显式走对应 skill，并在回复中明确体现已触发。
+[SKIP] Already promoted: Dinox 共享库规范升级；CLI 统一用 `--boxes`，正式库禁收 TE
+
+Done. generated=0, skipped=3
+No drafts created (all insights filtered).

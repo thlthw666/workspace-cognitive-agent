@@ -1,0 +1,204 @@
+{
+  "ok": false,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 6,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-27T06:42:55.001Z",
+  "results": [
+    {
+      "query": "Charlie Munger China risk Chinese economy Acquired 2023 transcript",
+      "researchGoal": "定位芒格晚年对中国经济和中国企业的直接评价，用于中国语境部分",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "risk",
+        "economy",
+        "acquired",
+        "transcript",
+        "定位芒格晚年对中国经济和中国企业的直接评价",
+        "用于中国语境部分"
+      ],
+      "engineUsed": [],
+      "subQueries": [
+        "Charlie Munger China risk Chinese economy Acquired 2023 transcript"
+      ],
+      "quality": {
+        "relevanceRatio": 0,
+        "relevantCount": 0,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0,
+        "fallbackReasons": []
+      },
+      "results": [],
+      "subErrors": [
+        {
+          "subQuery": "Charlie Munger China risk Chinese economy Acquired 2023 transcript",
+          "error": "Tavily HTTP 432: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}}"
+        }
+      ]
+    },
+    {
+      "query": "Charlie Munger Confucius Taoism transcript interview",
+      "researchGoal": "检查芒格是否直接提及儒家、道家或东方哲学，识别直接证据缺口",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "confucius",
+        "taoism",
+        "transcript",
+        "interview",
+        "检查芒格是否直接提及儒家、道家或东方哲学",
+        "识别直接证据缺口"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "Charlie Munger Confucius Taoism transcript interview"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Charles Munger: Successful Investing Using Organized Uncommon Sense  The Acquirer's Multiple",
+          "url": "https://acquirersmultiple.com/2020/06/charles-munger-successful-investing-using-organized-uncommon-sense/",
+          "snippet": "In a recent interview titled – Inner Conversations with the Titans , Charlie Munger, Stewart Resnick, and Dick Ridordan sat down with Dr Sabrina Kay to discuss life, wealth, and the future. During the interview Munger was asked how he makes successful investment decisions. Here’s an excerpt from the interview: Q. How do you make those decisions, investment decisions? Munger: I have a very simple system. I call it organized uncommon sense. All I do is take conventional sense and strip the asininity out of it and now I have uncommon sense. Because most people use conventional sense instead of uncommon sense. So my whole method of operation is just to avoid asininity. I don’t succeed a hundred percent but I succeed more than most. You can watch the full discussion here: For all the latest new",
+          "score": null,
+          "source": "bocha",
+          "domain": "acquirersmultiple.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "Charlie Munger Confucius Taoism transcript interview"
+        },
+        {
+          "title": "Charlie Munger: Full Transcript of Caltech Zoom Talk, Dec. 2020 – Latticework Investing",
+          "url": "http://latticeworkinvesting.com/2020/12/16/charlie-munger-full-transcript-of-caltech-zoom-talk-dec-2020/",
+          "snippet": "This month Caltech hosted a Zoom talk with Charlie Munger, its 2020 Distinguished Alumnus. It was heartening to see Charlie full of his trademark wit, wisdom, and energy as he fielded a series of questions for 53 mintech’s YouTube channel . I would like to thank Caltech for hosting such a wonderful talk and to Mr. Munger for once again energetically entertaining all questions and graciously sharing his wisdom, inu will find that I frequently summarized the questions from the moderator, but as for anything that Charlie  said, I translated them as accurately as possible.) Start of Transcript Moderator: What wass, and it does make it very interesting. Look at what’s died. All of the department stores, all the newspapers, US Steel, John D Rockefeller’s Standard Oil is a pale shadow of its form",
+          "score": null,
+          "source": "bocha",
+          "domain": "latticeworkinvesting.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "Charlie Munger Confucius Taoism transcript interview"
+        },
+        {
+          "title": "Psychology of Human Misjudgment (Transcript) by Charlie Munger",
+          "url": "https://fs.blog/great-talks/psychology-human-misjudgment/",
+          "snippet": "In The Psychology of Human Misjudgment, Charlie Munger explains why we behave the way we do. This is a transcript of the fully updated talk.",
+          "score": null,
+          "source": "bocha",
+          "domain": "fs.blog",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "Charlie Munger Confucius Taoism transcript interview"
+        },
+        {
+          "title": "Charlie Munger - csinvesting - 道客巴巴",
+          "url": "https://www.doc88.com/p-9773455470395.html",
+          "snippet": "下载积分: 3000 内容提示: Charlie Munger Photo credit: Value Walk More people would benefit from Charlie if his thoughts were more accessible and if he was as prolific a writer as he is a reader. The best way by far to know Charlie is to read Poor Charlie’s Almanack. “Charlie Munger is truly the broadest thinker I have ever encountered.” – Bill Gates http://www.sanjaybakshi.net/bfbv/ Full course on behavioral value investing and Charlie Munger ACADEMIA: “Warren once said to me, “I’m probably misjudging academia ... 文档格式:DOCX | 页数:114 | 浏览次数:17 | Charlie Munger Photo credit: Value Walk More people would benefit from Charlie if his thoughts were more accessible and if he was as prolific a writer as he is a reader. The best way by far to know Charlie is to read Poor Charlie’s Almanack. “Charlie Munger",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "Charlie Munger Confucius Taoism transcript interview"
+        },
+        {
+          "title": "Lessons from Charlie Munger: Destroy Your Previous Ideas & Reexamine Your Convictions",
+          "url": "https://www.rightattitudes.com/2016/09/09/destroy-your-previous-ideas/",
+          "snippet": "Reexamine your deep-rooted ideas Warren Buffett and Charlie Munger discuss an effective strategy for persuasion and argumentation: Charlie Munger : We try and avoid the worst anchoring effect which is always your previous conclusion. We really try and destroy our previous ideas. Warren Buffett : Charlie says that if you disagree with somebody, you want to be able to state their case better than they can. Charlie Munger : Absolutely. Warren Buffett : And at that point you’ve earned the right to disagree with them. Charlie Munger : Otherwise you should keep quiet. It would do wonders for our politics if everybody followed my system. Actively seek counterarguments to consolidate your arguments Munger’s advice comports with the following wisdom on using critique for reasoned judgments and crit",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.rightattitudes.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "Charlie Munger Confucius Taoism transcript interview"
+        },
+        {
+          "title": "Concept Companion",
+          "url": "https://www.conceptcompanion.com/",
+          "snippet": "a 1994 speech to the USC Business School by the late Charlie Munger",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.conceptcompanion.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "Charlie Munger Confucius Taoism transcript interview"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "Charlie Munger Li Lu China interview transcript 2018",
+      "researchGoal": "定位与李录相关访谈，补充芒格对中国、文明与长期主义的材料",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "interview",
+        "transcript",
+        "定位与李录相关访谈",
+        "补充芒格对中国、文明与长期主义的材料"
+      ],
+      "engineUsed": [],
+      "subQueries": [
+        "Charlie Munger Li Lu China interview transcript 2018"
+      ],
+      "quality": {
+        "relevanceRatio": 0,
+        "relevantCount": 0,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0,
+        "fallbackReasons": []
+      },
+      "results": [],
+      "subErrors": [
+        {
+          "subQuery": "Charlie Munger Li Lu China interview transcript 2018",
+          "error": "Tavily HTTP 432: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}}"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "query": "Charlie Munger China risk Chinese economy Acquired 2023 transcript",
+      "subQuery": "Charlie Munger China risk Chinese economy Acquired 2023 transcript",
+      "error": "Tavily HTTP 432: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}}"
+    },
+    {
+      "query": "Charlie Munger Li Lu China interview transcript 2018",
+      "subQuery": "Charlie Munger Li Lu China interview transcript 2018",
+      "error": "Tavily HTTP 432: {\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}}"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "question": "人类心智模型与人工智能涌现智慧：机制、比较、协作与普通人行动指南",
+  "mode": "deep",
+  "generatedAt": "2026-03-06T02:56:54.354Z",
+  "stats": {
+    "learningCount": 21,
+    "sourceCount": 16,
+    "coverage": {
+      "price": false,
+      "futures": false,
+      "supply": false,
+      "demand": false,
+      "cost": false,
+      "policy_trade": false
+    }
+  },
+  "learnings": [
+    {
+      "text": "This review by Karl Friston explores computational psychiatry through predictive processing and active inference, explaining psych…",
+      "source": "https://www.nature.com/articles/s41380-022-01743-z",
+      "domain": "www.nature.com",
+      "score": 1
+    },
+    {
+      "text": "Predictive coding and neurocomputational psychiatry: a mechanistic framework for understanding mental disorders。",
+      "source": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1713833/full",
+      "domain": "www.frontiersin.org",
+      "score": 1
+    },
+    {
+      "text": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness。",
+      "source": "https://www.nature.com/articles/s41586-025-08888-1",
+      "domain": "www.nature.com",
+      "score": 1
+    },
+    {
+      "text": "Human characteristics result from gene–culture coevolution, an evolutionary process where genes and culture interact over long tim…",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3048999",
+      "domain": "pmc.ncbi.nlm.nih.gov",
+      "score": 1
+    },
+    {
+      "text": "Cultural evolutionary theory: How culture evolves and why it matters。",
+      "source": "https://www.pnas.org/doi/10.1073/pnas.1620732114",
+      "domain": "www.pnas.org",
+      "score": 1
+    },
+    {
+      "text": "This culture–gene coevolutionary framework explains human social psychology, focusing on large-scale cooperation, norms, and ethni…",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S1364661311000386",
+      "domain": "www.sciencedirect.com",
+      "score": 1
+    },
+    {
+      "text": "Long-term gene–culture coevolution and the human evolutionary transition。",
+      "source": "https://royalsocietypublishing.org/rspb/article/288/1952/20210538/79148/Long-term-gene-culture-coevolution-and-the-human",
+      "domain": "royalsocietypublishing.org",
+      "score": 1
+    },
+    {
+      "text": "What is 4E cognitive science?",
+      "source": "https://link.springer.com/article/10.1007/s11097-025-10055-w",
+      "domain": "link.springer.com",
+      "score": 1
+    },
+    {
+      "text": "The science of effective learning: Spacing, Retrieval Practice, and Metacognition of Strategy Use。",
+      "source": "https://www.researchgate.net/publication/362093173_The_science_of_effective_learning_with_a_focus_on_spacing_and_retrieval_practice",
+      "domain": "www.researchgate.net",
+      "score": 1
+    },
+    {
+      "text": "Bayesian Reinforcement Learning With Limited Cognitive Load。",
+      "source": "https://direct.mit.edu/opmi/article/doi/10.1162/opmi_a_00132/120612/Bayesian-Reinforcement-Learning-With-Limited",
+      "domain": "direct.mit.edu",
+      "score": 1
+    },
+    {
+      "text": "The article discusses how Bayesian cognitive models explain structured learning in categorization similar to reinforcement learnin…",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S1364661319300361",
+      "domain": "www.sciencedirect.com",
+      "score": 1
+    },
+    {
+      "text": "Emergent Ability ​ Emergent Abilities of Large Language Models ​ 2。",
+      "source": "https://f0jb1v8xcai.feishu.cn/wiki/JPJgwf74ginUjkk0lChcUpRKnGf",
+      "domain": "f0jb1v8xcai.feishu.cn",
+      "score": 1
+    },
+    {
+      "text": "Bridging integrated information theory and the free-energy principle in living neuronal networks。",
+      "source": "https://arxiv.org/abs/2510.04084",
+      "domain": "arxiv.org",
+      "score": 1
+    },
+    {
+      "text": "Phi fluctuates with surprisal: An empirical pre-study for the synthesis of the free energy principle and integrated information th…",
+      "source": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011346",
+      "domain": "journals.plos.org",
+      "score": 1
+    },
+    {
+      "text": "The free-energy principle: a unified brain theory?",
+      "source": "https://www.nature.com/articles/nrn2787",
+      "domain": "www.nature.com",
+      "score": 1
+    },
+    {
+      "text": "Integrated Information Theory (IIT) 4。",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10581496",
+      "domain": "pmc.ncbi.nlm.nih.gov",
+      "score": 1
+    },
+    {
+      "text": "Ashby's seminal 1956 book introduces cybernetics principles: feedback, stability, regulation, ultrastability, and the Law of Requi…",
+      "source": "https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf",
+      "domain": "ashby.info",
+      "score": 1
+    },
+    {
+      "text": "Applying Ashby's Law to modern machine learning: algorithms must possess response complexity proportional to real-world data varie…",
+      "source": "https://medium.com/the-modern-scientist/the-law-of-requisite-variety-in-machine-learning-navigating-complexity-through-adaptive-systems-b8af15b1bfc8",
+      "domain": "medium.com",
+      "score": 1
+    },
+    {
+      "text": "Anthropic outlines its approach to AI safety, emphasizing multi-faceted methods including scaling supervision, mechanistic interpr…",
+      "source": "https://www.anthropic.com/news/core-views-on-ai-safety",
+      "domain": "www.anthropic.com",
+      "score": 1
+    },
+    {
+      "text": "This paper advocates treating mechanistic interpretability as a core design principle for alignment, providing causal insights int…",
+      "source": "https://arxiv.org/html/2509.08592v1",
+      "domain": "arxiv.org",
+      "score": 1
+    },
+    {
+      "text": "It provides a comprehensive overview of methods and findings in trust calibration within human-computer interaction for AI and aut…",
+      "source": "https://dl.acm.org/doi/full/10.1145/3544548.3581197",
+      "domain": "dl.acm.org",
+      "score": 1
+    }
+  ],
+  "followUpQuestions": [
+    "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "computational psychiatry predictive processing depression anxiety active inference review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "neuroscience global neuronal workspace integrated information theory consciousness comparison site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "evolutionary psychology cultural evolution gene-culture coevolution human cognition site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "cognitive science embodied cognition enactivism extended mind evidence site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "educational science metacognition self-regulated learning retrieval practice effect sizes site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+  ],
+  "sources": [
+    "https://www.nature.com/articles/s41380-022-01743-z",
+    "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1713833/full",
+    "https://www.nature.com/articles/s41586-025-08888-1",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3048999",
+    "https://www.pnas.org/doi/10.1073/pnas.1620732114",
+    "https://www.sciencedirect.com/science/article/abs/pii/S1364661311000386",
+    "https://royalsocietypublishing.org/rspb/article/288/1952/20210538/79148/Long-term-gene-culture-coevolution-and-the-human",
+    "https://link.springer.com/article/10.1007/s11097-025-10055-w",
+    "https://www.researchgate.net/publication/362093173_The_science_of_effective_learning_with_a_focus_on_spacing_and_retrieval_practice",
+    "https://direct.mit.edu/opmi/article/doi/10.1162/opmi_a_00132/120612/Bayesian-Reinforcement-Learning-With-Limited",
+    "https://www.sciencedirect.com/science/article/abs/pii/S1364661319300361",
+    "https://f0jb1v8xcai.feishu.cn/wiki/JPJgwf74ginUjkk0lChcUpRKnGf",
+    "https://arxiv.org/abs/2510.04084",
+    "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011346",
+    "https://www.nature.com/articles/nrn2787",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10581496",
+    "https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf",
+    "https://medium.com/the-modern-scientist/the-law-of-requisite-variety-in-machine-learning-navigating-complexity-through-adaptive-systems-b8af15b1bfc8",
+    "https://www.anthropic.com/news/core-views-on-ai-safety",
+    "https://arxiv.org/html/2509.08592v1",
+    "https://dl.acm.org/doi/full/10.1145/3544548.3581197"
+  ],
+  "reflection": {
+    "is_sufficient": false,
+    "knowledge_gap": [
+      "缺少price维度的有效证据",
+      "缺少futures维度的有效证据",
+      "缺少supply维度的有效证据",
+      "缺少demand维度的有效证据",
+      "缺少cost维度的有效证据",
+      "缺少policy_trade维度的有效证据",
+      "必需维度未覆盖：price, futures, supply, demand, policy_trade, cost"
+    ],
+    "follow_up_queries": [
+      "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "computational psychiatry predictive processing depression anxiety active inference review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "neuroscience global neuronal workspace integrated information theory consciousness comparison site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "evolutionary psychology cultural evolution gene-culture coevolution human cognition site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+    ]
+  }
+}

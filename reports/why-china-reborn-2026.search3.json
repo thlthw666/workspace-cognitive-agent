@@ -1,0 +1,1159 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 6,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-05T02:59:59.005Z",
+  "results": [
+    {
+      "query": "site:gov.cn 政府工作报告 2025 全文",
+      "researchGoal": "中央政策文本",
+      "category": "general",
+      "intentTokens": [
+        "政府工作报告",
+        "全文",
+        "中央政策文本"
+      ],
+      "engineUsed": [
+        "searxng"
+      ],
+      "subQueries": [
+        "site:gov.cn 政府工作报告 2025 全文"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.3333,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:gov.cn 政府工作报告 2025 全文",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0.25"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "政府工作报告（全文）",
+          "url": "https://m.bjnews.com.cn/detail/1741768177129136.html",
+          "snippet": "据新华社北京3月12日电 政府工作报告 ——2025年3月5日在第十四届全国人民代表大会第三次会议上 国务院总理 李强 各位代表： 现在，我代表国务院，向大会报告政府工作，请予审议，并请全国政协委 …",
+          "score": 1.2,
+          "source": "searxng",
+          "domain": "m.bjnews.com.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:gov.cn 政府工作报告 2025 全文"
+        },
+        {
+          "title": "《政府工作报告》全文",
+          "url": "https://www.sogou.com/link?url=DSOYnZeCC_o4oGtgHPKgq3F_igoYT_f_3o0u2505uE3f0ifQQfxnQRNmMBvngp7P0GyLo_qTpTKXn0ZuY3zAzZJvd6d6s2mHpn5jsk1Ua6E.",
+          "snippet": "政府工作报告——2025年3月5日在第十四届全国人民代表大会第三次会议上国务院总理 李强3月5日，李强总理代表国务院在十四届全国人大三次会议上作...",
+          "score": 1,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:gov.cn 政府工作报告 2025 全文"
+        },
+        {
+          "title": "李强总理所作政府工作报告，全文来了_中国江苏网",
+          "url": "https://news.jschina.com.cn/zt2025/2025qglh/yaowen/202503/t20250312_s67d1504fe4b05777c1787c21.shtml",
+          "snippet": "政府工作报告 ——2025年3月5日在第十四届全国人民代表大会第三次会议上 国务院总理 李强 各位代表： 现在，我代表国务院，向大会报告政府工作 ...",
+          "score": 0.6,
+          "source": "searxng",
+          "domain": "news.jschina.com.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:gov.cn 政府工作报告 2025 全文"
+        },
+        {
+          "title": "2025年全国两会 - 求是网",
+          "url": "https://www.qstheory.cn/zt2025/2025qglh/index.htm",
+          "snippet": "《政府工作报告》全文 全国人民代表大会常务委员会工作报告 关于2024年国民经济和社会发展计划执行情况与2025年计划 草案的报告 关于2024年中央和地方预算执行情况与2025年中央和地方预算 草案 …",
+          "score": 0.39999999999999997,
+          "source": "searxng",
+          "domain": "www.qstheory.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:gov.cn 政府工作报告 2025 全文"
+        },
+        {
+          "title": "新华社受权播发《政府工作报告》_中证网",
+          "url": "https://www.cs.com.cn/xwzx/hg/202503/t20250312_6478980.html",
+          "snippet": "新华社受权播发《政府工作报告》 新华社北京3月12日电 新华社受权于12日全文播发李强总理代表国务院在十四届全国人大三次会议上所作的《政府 ...",
+          "score": 0.24,
+          "source": "searxng",
+          "domain": "www.cs.com.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:gov.cn 政府工作报告 2025 全文"
+        },
+        {
+          "title": "政府工作报告__中国政府网",
+          "url": "https://www.sogou.com/link?url=hedJjaC291NDxZ6Wyr6RThkMKTVPb5ABa8b0VgwxJYmom_8XJpF-df9jSFLMKeH7e3pkNuTNnpEUPPbFs5d2IA..",
+          "snippet": "政府工作报告 国务院总理 李强 3月5日，李强总理代表国务院在十四届全国... 2025年经济社会发展总体要求和政策取向 今年是“十四五”规划收官之年。...",
+          "score": 0.5,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:gov.cn 政府工作报告 2025 全文"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:npc.gov.cn 全国人民代表大会 常务委员会 工作报告",
+      "researchGoal": "人大制度与两会来源",
+      "category": "general",
+      "intentTokens": [
+        "全国人民代表大会",
+        "常务委员会",
+        "工作报告",
+        "人大制度与两会来源"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:npc.gov.cn 全国人民代表大会 常务委员会 工作报告"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 1,
+        "maxDomainRatio": 1,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "全国人民代表大会常务委员会工作报告",
+          "url": "http://www.npc.gov.cn/c2/kgfb/202503/t20250314_444299.html",
+          "snippet": "新华社北京3月14日电 \n全国人民代表大会常务委员会工作报告\n——2025年3月8日在第十四届全国人民代表大会第三次会议上\n全国人民代表大会常务委员会委员长 赵乐际\n3月8日,全国人大常委会委员长赵乐际受全国人大常委会委托,向十四届全国人大三次会议作《全国人民代表大会常务委员会工作报告》。新华社记者 丁海涛 摄\n各位代表:\n  我受全国人大常委会委托,向大会报告工作,请予审议。\n过去一年的工作\n  2024年是中华人民共和国成立75周年。以习近平同志为核心的党中央团结带领全国各族人民,砥砺奋进、攻坚克难,经济运行总体平稳、稳中有进,高质量发展扎实推进,改革开放持续深化,民生保障扎实有力,社会大局保持稳定,中国式现代化迈出新的坚实步伐。经过75年不懈奋斗,中国发生沧海桑田的巨大变化,中华民族伟大复兴进入不可逆转的历史进程,充分彰显中国共产党领导和我国社会主义制度的显著优势。\n  2024年是全国人民代表大会成立70周年。习近平总书记在庆祝大会上发表重要讲话,深刻阐述人民代表大会制度的光辉历程、显著优势、宝贵经验和实践要求,为坚持好、完善好、运行好人民代表大会制度提供了根本遵循。70年实践告诉我们,人民代表大会制度是符合我国国情和实际、体现社会主义国家性质、保证人民当家作主的好制度,是能够有效凝聚全体人民力量一道推进中国式现代化的好制度,具有强大生命力和显著优越性。70年实践激励我们,进一步坚定道路自信、理论自信、制度自信、文化自信,坚定不移走中国特色社会主义政治发展道路,更充分地发挥人民代表大会制度的政治优势,为实现新时代新征程党和人民的奋斗目标提供坚实制度保障。\n  一年来,在以习近平同志为核心的党中央坚强领导下,全国人大常委会坚持以习近平新时代中国特色社会主义思想为指导,全面贯彻落实党的二十大和二十届二中、三中全会精神,学习贯彻习近平法治思想、习近平总书记关于坚持和完",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.npc.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:npc.gov.cn 全国人民代表大会 常务委员会 工作报告"
+        },
+        {
+          "title": "全国人民代表大会常务委员会工作报告（摘要）",
+          "url": "http://www.npc.gov.cn/c2/kgfb/202503/t20250309_443902.html",
+          "snippet": "新华社北京3月8日电 受十四届全国人大常委会委托,全国人大常委会委员长赵乐际3月8日向十四届全国人大三次会议作《全国人民代表大会常务委员会工作报告》。\n  报告摘要如下:  \n过去一年的工作\n  2024年是中华人民共和国成立75周年。以习近平同志为核心的党中央团结带领全国各族人民,砥砺奋进、攻坚克难,经济运行总体平稳、稳中有进,高质量发展扎实推进,改革开放持续深化,民生保障扎实有力,社会大局保持稳定,中国式现代化迈出新的坚实步伐。经过75年不懈奋斗,中国发生沧海桑田的巨大变化,中华民族伟大复兴进入不可逆转的历史进程,充分彰显中国共产党领导和我国社会主义制度的显著优势。\n  2024年是全国人民代表大会成立70周年。习近平总书记在庆祝大会上发表重要讲话,深刻阐述人民代表大会制度的光辉历程、显著优势、宝贵经验和实践要求,为坚持好、完善好、运行好人民代表大会制度提供了根本遵循。70年实践告诉我们,人民代表大会制度是符合我国国情和实际、体现社会主义国家性质、保证人民当家作主的好制度,是能够有效凝聚全体人民力量一道推进中国式现代化的好制度,具有强大生命力和显著优越性。70年实践激励我们,进一步坚定道路自信、理论自信、制度自信、文化自信,坚定不移走中国特色社会主义政治发展道路,更充分地发挥人民代表大会制度的政治优势,为实现新时代新征程党和人民的奋斗目标提供坚实制度保障。\n  一年来,在以习近平同志为核心的党中央坚强领导下,全国人大常委会坚持以习近平新时代中国特色社会主义思想为指导,全面贯彻落实党的二十大和二十届二中、三中全会精神,学习贯彻习近平法治思想、习近平总书记关于坚持和完善人民代表大会制度的重要思想,坚持党的领导、人民当家作主、依法治国有机统一,践行全过程人民民主,依法履职、担当尽责,各项工作取得新的进展和成效。\n一、加强宪法实施和监督,维护宪法权威和尊严\n  全面贯彻宪法",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.npc.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:npc.gov.cn 全国人民代表大会 常务委员会 工作报告"
+        },
+        {
+          "title": "全国人民代表大会常务委员会工作报告_中国人大网",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202303/t20230317_428429.html",
+          "snippet": "新华社北京3月16日电 全国人民代表大会常务委员会工作报告 全国人民代表大会常务委员会委员长 栗战书 3月7日,十三届全国人大常委会委员长栗战书受十三届全国人大常委会委托,向十四届全国人大一次会议作《全国人民代表大会常务委员会工作报告》。新华社记者 李涛 摄 各位代表: 现在,我受十三届全国人民代表大会常务委员会委托,向大会报告工作,请予审议。 过去一年及五年的主要工作 党的十八大以来,面对严峻复杂的国际形势和接踵而至的风险挑战,以习近平同志为核心的党中央团结带领全党全军全国各族人民,采取一系列战略性举措,推进一系列变革性实践,实现一系列突破性进展,取得一系列标志性成果,推动我国迈上全面建设社会主义现下,全国人大常委会认真贯彻党的十九大、二十大精神,坚持高质量做好立法工作,制定法律5件,修改法律9件,通过有关法律问题和重大问题的决定4件,作出法律解释1件;坚持高质量做好监督工作,检查5件法律的实施情况,听取审议23个监督工作报告,开展专题询问,进行8项专题调研;坚持高质量做好代表工作,办理代表议案487件、建议9349件,共有100多人次代表参与常委会、专门委员会、工作委员会的工作;坚持高质量正案,制定法律47件,修改法律111件次,作出法律解释、有关法律问题和重大问题的决定决议53件,已经审议尚未通过的法律案、决定案19件;听取审议182个监督工作报告和其他报告,检查30件法律和决定实施情况,开展11次专题询问、33项专题调研;2282件代表议案、43750件代表建议已全部办理完毕,代表对议案建议办理工作满意度达到98%;决定批准或者加入条约和重要协定36项,组派、接待出来访团组26区维护国家安全的法律制度和执行机制的决定,常委会根据大会授权制定香港特别行政区维护国家安全法,并决定将其列入香港基本法附件三,明确由香港特别行政区在当地公布实施,扭转香港在国家安全领域长期不设",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.npc.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:npc.gov.cn 全国人民代表大会 常务委员会 工作报告"
+        },
+        {
+          "title": "全国人民代表大会常务委员会工作报告(摘要)_中国人大网",
+          "url": "http://www.npc.gov.cn/npc/c2/kgfb/202303/t20230308_424113.html",
+          "snippet": "新华社北京3月7日电 受十三届全国人大常委会委托,全国人大常委会委员长栗战书3月7日向十四届全国人大一次会议作《全国人民代表大会常务委员会工作报告》。报告摘要如下: 过去一年及五年的主要工作 党的十八大以来,面对严峻复杂的国际形势和接踵而至的风险挑战,以习近平同志为核心的党中央团结带领全党全军全国各族人民,推动我国迈上全面建设社会主义现代化国家新征程。我们党胜利召开举世瞩目的第二十次全国代表大会,深刻回答新时代新征程坚持和发展中国特色社会主义一系列重大理论和实践问题,以其在政治上、理论上、实践上的一系列重大成果载入史册,也为新时代做好人大工作进一步指明了方向,提供了遵循。 过去一年,在以习近平同志为核心的党中央坚强领导下,全国人大常委会认真贯彻党的十九大、二十大精神,坚持高质量做好立法工作,制定法律5件,修改法律9件,通过有关法律问题和重大问题的决定4件,作出法律解释1件;坚持高质量做好监督工作,检查5件法律的实施情况,听取审议23个监督工作报告,开展专题询问,进行8项专题调研;坚持高质量做好代表工作,办理代表议案487件、建议9349件,共有100多人次代表参与常委会、专门委员会、工作委员会的工作;坚持高质量做好外事工作,决定批准或者加入条约和重要协定14项,举行双边视频活动、线上出席国际会议116场,开展线下外事活动38场,外交信函往来近600件;依法任免国家机关工作人员393人次,圆满完成十三届全国人大五次会议确定的任务。 十三届全国人大常委会的五年任期,正逢党和国家事业蓬勃发展的伟大历史变革时期。常委会深刻领悟“两个确立”的决定性意义,增强“四个意识”、坚定“四个自信”、做到“两个维护”,始终坚定维护党中央权威和集中统一领导,坚决贯彻党的理论和路线方针政策,牢牢以习近平同志为核心的党中央指导推动人大制度理论和人大工作实践取得了重要进展:习近平总书记提出的全过程人民民",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.npc.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:npc.gov.cn 全国人民代表大会 常务委员会 工作报告"
+        },
+        {
+          "title": "全国人民代表大会常务委员会工作报告_中国人大网",
+          "url": "http://www.npc.gov.cn/c2/kgfb/202403/t20240314_436015.html",
+          "snippet": "新华社北京3月14日电 全国人民代表大会常务委员会工作报告 全国人民代表大会常务委员会委员长 赵乐际    3月8日,全国人大常委会委员长赵乐际受全国人大常委会委托,向十四届全国人大二次会议作《全国人民代表大会常务委员会工作报告》。 新华社记者 王晔 摄 各位代表: 我受全国人大常委会委托,向大会报告工作,请予审议。 过去一年的工作 2023年是全面贯彻党的二十大精神的开局之年。面对异常复杂的国际环境和艰巨繁重的改革发展稳定任务,以习近平同志为核心的党中央团结带领全国各族人民,坚持稳中求进工作总基调,顶住外部压力、克服内部困难,顽强拼搏、勇毅前行,新冠疫情防控实现平稳转段,经济持续回升向好,社会大局保持稳定,高质量发展扎实推进,全面建设社会主义现代化国家迈出坚实步伐。 过去一年,是十四彻落实十四届全国人大一次会议精神,坚持党的领导、人民当家作主、依法治国有机统一,认真履行宪法法律赋予的职责,推动人大工作取得新进展新成效,实现良好开局。 一、弘扬宪法精神、履行宪法使命,提高宪法实施和监督水平 宪法是国家的根本法,是党和人民意志的集中体现,具有最高的法律地位、法律权威、法律效力。常委会认真履行保证宪法实施、加强宪法监督的法定职责,把宪法实施和监督、宪法宣传教育贯穿到立法、监督、决定、任免、代表等各方面工作中,坚定维护宪法权威和尊严,维护国家法治统一。 健全保证宪法实施的法律制度。宪法的生命在于实施,宪法的权威也在于实施,全面贯彻实施宪法是全面依法治国、建设社会主义法治国家的首要任务和基础性工作。常委会坚持依宪立法,全面发挥宪法在立法中的核心地位功能,每一个立法环节都把好宪法关,努力使每一项立法都符合宪法精神、体现宪法权威、保证宪法实施。完善宪法相关法律制度,制定爱国主义教育法,坚持爱国济。 加强民生领域立法。制定无障碍环境建设法,建立健全无障碍设施建设、信息交流、社会服务等方面",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.npc.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:npc.gov.cn 全国人民代表大会 常务委员会 工作报告"
+        },
+        {
+          "title": "全国人民代表大会常务委员会工作报告_中国人大网",
+          "url": "http://www.npc.gov.cn/npc/c2/kgfb/202403/t20240314_436015.html",
+          "snippet": "3月8日,全国人大常委会委员长赵乐际受全国人大常委会委托,向十四届全国人大二次会议作《全国人民代表大会常务委员会工作报告》。 新华社记者 王晔 摄 各位代表: 我受全国人大常委会委托,向大会报告工作,请予审议。 过去一年的工作 2023年是全面贯彻党的二十大精神的开局之年。面对异常复杂的国际环境和艰巨繁重的改革发展稳定任务,以习近平同志为核心的党中央团结带领全国各族人民,坚持稳中求进工作总基调,顶住外部压力、克服内部困难,顽强拼搏、勇毅前行,新冠疫情防控实现平稳转段,经济持续回升向好,社会大局保持稳定,高质量发展扎实推进,全面建设社会主义现代化国家迈出坚实步伐。 过去一年,是十四一领导,保证党的理论、路线、方针政策和决策部署在人大工作中得到全面贯彻执行;二是自觉用习近平新时代中国特色社会主义思想武装头脑、指导实践、推动工作,把学习贯彻习近平法治思想、习近平总书记关于坚持和完善人民代表大会制度的重要思想作为依法履职的基本功;三是坚定不移走中国特色社会主义政治发展道路,坚持好、完善好、运行好人民代表大会制度;四是践行和发展全过程人民民主,保证人大各项工作体现人民意志、保障人民权益、与人民同心同向;五是坚持全面依法治国,弘扬社会主义法治精神,全面推进国家各方面工作法治化;六是稳中求进推动人大工作高质量发展,为以中国式现代化全面推进强国建设、民族复兴伟业提供法治保障。 一年来,在以习近平同志为核心的党中央坚强领导下,常委会深入贯彻落实中央人大工作会议精神,认真贯彻落实十四届全国人大一次会议精神,坚持党的领导、人民当家作主、依法治国有机统一,认真履行宪法法律赋予的职责,推动人大工作取得新进展新成效,实现良好开局。 一、弘扬宪法精神、履行宪法使命,提高宪法实施和监督水平 宪法是国家的根本法,是党和人民意志的集中体现,具有最高的法律地位、法律权威、法律效力。常委会认真履行保证宪法实施、加",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.npc.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.87,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.87,
+          "subQuery": "site:npc.gov.cn 全国人民代表大会 常务委员会 工作报告"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:stats.gov.cn 国民经济和社会发展统计公报 2024",
+      "researchGoal": "宏观数据",
+      "category": "general",
+      "intentTokens": [
+        "国民经济和社会发展统计公报",
+        "宏观数据"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:stats.gov.cn 国民经济和社会发展统计公报 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 1,
+        "maxDomainRatio": 1,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "中华人民共和国2024年国民经济和社会发展统计公报",
+          "url": "https://www.stats.gov.cn/WZWSREL3NqL3p4ZmIvMjAyNTAyL3QyMDI1MDIyOF8xOTU4ODE3Lmh0bWw=?wzwschallenge=V1pXU19DT05GSVJNX1BSRUZJWF9MQUJFTDE5NDg2OTU=&wzwsinfos=eyJob3N0bmFtZSI6Ind3dy5zdGF0cy5nb3YuY24iLCJzY2hlbWUiOiJodHRwcyIsInZlcmlmeSI6IjMwYjJlMDA5NDc0Yzg4OTUwZmNkM2NjZDAyOWI0OGI2NWE2Zjk2MDc1NTk0ZDEyZTNiYmUxMjBmNTIwOThiZGY4ZjY4OThkNWE4YjNmYzgzZDQ0OGExNzEyODc1ZGRkMjFmNjEifQ==",
+          "snippet": "中华人民共和国 2024 年国民经济和社会发展统计公报 [1]\n国家统计局\n2025年2月28日\n2024 年是中华人民共和国成立 75 周年,是实现“十四五”规划目标任务的关键一年。面对外部压力加大、内部困难增多的复杂严峻形势,在以习近平同志为核心的党中央坚强领导下,各地区各部门坚持以习近平新时代中国特色社会主义思想为指导,全面贯彻落实党的二十大和二十届二中、三中全会精神,按照党中央、国务院决策部署,坚持稳中求进工作总基调,完整准确全面贯彻新发展理念,加快构建新发展格局,着力推动高质量发展,全面深化改革开放,加大宏观调控力度,经济运行总体平稳、稳中有进,高质量发展扎实推进,新质生产力稳步发展,改革开放持续深化,重点领域风险化解有序有效,民生保障扎实有力,中国式现代化迈出新的坚实步伐。\n  一、综合\n  初步核算,全年国内生产总值 [2] 1349084 亿元,比上年增长 5.0% 。其中,第一产业增加值 91414 亿元,比上年增长 3.5% ;第二产业增加值 492087 亿元,增长 5.3% ;第三产业增加值 765583 亿元,增长 5.0% 。第一产业增加值占国内生产总值比重为 6.8% ,第二产业增加值比重为 36.5% ,第三产业增加值比重为 56.7% 。最终消费支出拉动国内生产总值增长 2.2 个百分点,资本形成总额拉动国内生产总值增长 1.3 个百分点,货物和服务净出口拉动国内生产总值增长 1.5 个百分点。分季度看,一季度国内生产总值同比增长 5.3% ,二季度增长 4.7% ,三季度增长 4.6% ,四季度增长 5.4% 。全年人均国内生产总值 95749 元,比上年增长 5.1% 。国民总收入 [3] 1339672 亿元,比上年增长 5.1% 。全员劳动生产率 [4] 为 173898 元 / 人,比上年提高 4.9% 。\n  年末全国人口 [5",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.stats.gov.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:stats.gov.cn 国民经济和社会发展统计公报 2024"
+        },
+        {
+          "title": "中华人民共和国2024年国民经济和社会发展统计公报",
+          "url": "https://www.stats.gov.cn/zwfwck/sjfb/202502/t20250228_1958817.html",
+          "snippet": "发布时间:2025-02-28 09:30 中华人民共和国 2024 年国民经济和社会发展统计公报 [1] 国家统计局 2025年2月28日 2024 年是中华人民共和国成立 75 周年,是实现“十四五”规划目标任务的关键一年。面对外部压力加大、内部困难增多的复杂严峻形势,在以习近平同志为核心的党中央坚强领导下,各地区各部门坚持以习近平新时代中国特色社会主义思想为指导,全面贯彻落实党的二十大和二十届二中、三中全会精神,按照党中央、国务院决策部署,坚持稳中求进工作总基调,完整准确全面贯彻新发展理念,加快构建新发展格局,着力推动高质量发展,全面深化改革开放,加大宏观调控力度,经济运行总体平稳、稳中有进,高质量发展扎实推进,新质生产力稳步发展,改革开放持续深化,重点领域风险化解有序有效,民生保障扎实有力,中国式现代化迈出新的坚实步伐。 一、综合 初步核算,全年国内生产总值 [2] 1349084 亿元,比上年增长 5.0% 。其中,第一产业增加值 91414 亿元,比上年增长 3.5% ;第二产业增加值 492087 亿元,增长 5.3% ;第三产业增加值 765583 亿元,增长 5.0% 。第一产业增加值占国内生产总值比重为 6.8% ,第二产业增加值比重为 36.5% ,第三产业增加值比重为 56.7% 。最终消费支出拉动国内生产总值增长 2.2 个百分点,资本形成总额拉动国内生产总值增长 1.3 个百分点,货物和服务净出口拉动国内生产总值增长 1.5 个百分点。分季度看,一季度国内生产总值同比增长 5.3% ,二季度增长 4.7% ,三季度增长 4.6% ,四季度增长 5.4% 。全年人均国内生产总值 95749 元,比上年增长 5.1% 。国民总收入 [3] 1339672 亿元,比上年增长 5.1% 。全员劳动生产率 [4] 为 173898 元 / 人,比上年提",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.stats.gov.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:stats.gov.cn 国民经济和社会发展统计公报 2024"
+        },
+        {
+          "title": "中华人民共和国2023年国民经济和社会发展统计公报",
+          "url": "https://www.stats.gov.cn/WZWSREL3NqL3p4ZmIvMjAyNDAyL3QyMDI0MDIyOF8xOTQ3OTE1Lmh0bWw=?wzwschallenge=V1pXU19DT05GSVJNX1BSRUZJWF9MQUJFTDIwMzc2ODE=&wzwsinfos=eyJob3N0bmFtZSI6Ind3dy5zdGF0cy5nb3YuY24iLCJzY2hlbWUiOiJodHRwcyIsInZlcmlmeSI6IjEwMjNhNjVjZjM2NGQ0MjllYThjYzJiOThjNmIyMWZiOThkOTkyNWQyYTFmODU1OGJiMThkNzgwYjExODdmM2Y4NDE0ZWZhNWYzNDhkNzNhMTI0M2EzODhhMGEzOTMwOGE2In0=",
+          "snippet": "中华人民共和国 2023 年国民经济和社会发展统计公报 [1]\n国家统计局\n2024 年 2 月 29 日\n2023 年是全面贯彻党的二十大精神的开局之年,是三年新冠疫情防控转段后经济恢复发展的一年。面对复杂严峻的国际环境和艰巨繁重的国内改革发展稳定任务,在以习近平同志为核心的党中央坚强领导下,各地区各部门坚持以习近平新时代中国特色社会主义思想为指导,全面贯彻落实党的二十大和二十届二中全会精神,按照党中央、国务院决策部署,坚持稳中求进工作总基调,完整、准确、全面贯彻新发展理念,加快构建新发展格局,着力推动高质量发展,全面深化改革开放,加大宏观调控力度,着力扩大内需、优化结构、提振信心、防范化解风险,国民经济回升向好,高质量发展扎实推进,现代化产业体系建设取得重要进展,科技创新实现新的突破,改革开放向纵深推进,安全发展基础巩固夯实,民生保障有力有效,社会大局和谐稳定,全面建设社会主义现代化国家迈出坚实步伐。\n  一、综合\n  初步核算,全年国内生产总值 [2] 1260582 亿元,比上年增长 5.2% 。其中,第一产业增加值 89755 亿元,比上年增长 4.1% ;第二产业增加值 482589 亿元,增长 4.7% ;第三产业增加值 688238 亿元,增长 5.8% 。第一产业增加值占国内生产总值比重为 7.1% ,第二产业增加值比重为 38.3% ,第三产业增加值比重为 54.6% 。最终消费支出拉动国内生产总值增长 4.3 个百分点,资本形成总额拉动国内生产总值增长 1.5 个百分点,货物和服务净出口向下拉动国内生产总值 0.6 个百分点。分季度看,一季度国内生产总值同比增长 4.5% ,二季度增长 6.3% ,三季度增长 4.9% ,四季度增长 5.2% 。全年人均国内生产总值 89358 元,比上年增长 5.4% 。国民总收入 [3] 1251297 亿元,比上",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.stats.gov.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:stats.gov.cn 国民经济和社会发展统计公报 2024"
+        },
+        {
+          "title": "中华人民共和国2024年国民经济和社会发展统计公报",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html",
+          "snippet": "2024年是中华人民共和国成立75周年,是实现“十四五”规划目标任务的关键一年。面对复杂严峻的国内外形势,中国经济运行总体平稳、稳中有进,高质量发展扎实推进,新质生产力稳步发展,城乡融合和区域协调发展持续推进,绿色低碳转型深入实施。具体经济数据包括国内生产总值增长5.0%,三次产业增加值占比分别为6.8%、36.5%、56.7%,全年社会消费品零售总额增长3.5%,固定资产投资增长3.1%,房地产开发投资下降10.6%,货物进出口总额增长5.0%,服务进出口总额增长14.4%,全国居民人均可支配收入增长5.3%,城乡居民人均可支配收入比值为2.34。此外,还涉及就业、人口、能源、交通运输等多个领域的详细统计数据。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.stats.gov.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:stats.gov.cn 国民经济和社会发展统计公报 2024"
+        },
+        {
+          "title": "2024年国家统计局主要统计信息发布日程表",
+          "url": "https://www.stats.gov.cn/sj/fbrc/ljxxfb/202312/t20231226_1945787.html",
+          "snippet": "序号\n内容\n1 月\n2 月\n3 月\n4 月\n5 月\n6 月\n7 月\n8 月\n9 月\n10 月\n11 月\n12 月\n1\n国民经济运行情况新闻发布会\n17/ 三\n……\n18/ 一\n16/ 二\n17/ 五\n17/ 一\n15/ 一\n15/ 四\n14/ 六\n18/ 五\n15/ 五\n16/ 一\n10:00\n10:00\n10:00\n10:00\n10:00\n10:00\n网络\n发布\n10:00\n10:00\n10:00\n10:00\n10:00\n2\n2023 年国民经济和社会发展统计公报\n……\n29/ 四\n……\n……\n……\n……\n……\n……\n……\n……\n……\n……\n9:30\n3\n季度主要行业增加值初步核算报告\n18/ 四\n……\n……\n17/ 三\n……\n……\n16/ 二\n……\n……\n19/ 六\n……\n……\n9:30\n9:30\n9:30\n9:30\n4\n采购经理指数月度报告\n31/ 三\n……\n 1/ 五 注4\n            31/日\n30/ 二\n31/ 五\n30/ 日\n31/ 三\n31/ 六\n30/ 一\n31/ 四\n30/ 六\n31/ 二\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n5\n居民消费价格指数月度报告\n12/ 五\n8/ 四\n9/ 六\n11/ 四\n11/ 六\n12/ 三\n10/ 三\n9/ 五\n9/ 一\n13/ 日\n9/ 六\n9/ 一\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n6\n工业生产者价格指数月度报告\n12/ 五\n8/ 四\n9/ 六\n11/ 四\n11/ 六\n12/ 三\n10/ 三\n9/ 五\n9/ 一\n13/ 日\n9/ 六\n9/ 一\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30\n9:30",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.stats.gov.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:stats.gov.cn 国民经济和社会发展统计公报 2024"
+        },
+        {
+          "title": "国家统计局信息公开",
+          "url": "http://www.stats.gov.cn/xxgk/sjfb/tjgb2020/202402/t20240229_1947923.html",
+          "snippet": "中华人民共和国 2023 年国民经济和社会发展统计公报 [1] 2024 年 2 月 29 日 2023 年是全面贯彻党的二十大精神的开局之年,是三年新冠疫情防控转段后经济恢复发展的一年。面对复杂严峻的国际环境和艰巨繁重的国内改革发展稳定任务,在以习近平同志为核心的党中央坚强领导下,各地区各部门坚持以习近平新时代中国特色社会主义思想为指导,全面贯彻落实党的二十大和二十届二中全会精神,按照党中央、国务院决策部署,坚持稳中求进工作总基调,完整、准确、全面贯彻新发展理念,加快构建新发展格局,着力推动高质量发展,全面深化改革开放,加大宏观调控力度,着力扩大内需、优化结构、提振信心、防范化解风险,国民经济回升向好,高质量发展扎实推进,现代化产业体系建设取得重要进展,科技创新实现新的突破,改革开放向纵深推进,安全发展基础巩固夯实,民生保障有力有效,社会大局和谐稳定,全面建设社会主义现代化国家迈出坚实步伐。 一、综合 初步核算,全年国内生产总值 [2] 1260582 亿元,比上年增长 5.2% 。其中,第一产业增加值 89755 亿元,比上年增长 4.1% ;第二产业增加值 482589 亿元,增长 4.7% ;第三产业增加值 688238 亿元,增长 5.8% 。第一产业增加值占国内生产总值比重为 7.1% ,第二产业增加值比重为 38.3% ,第三产业增加值比重为 54.6% 。最终消费支出拉动国内生产总值增长 4.3 个百分点,资本形成总额拉动国内生产总值增长 1.5 个百分点,货物和服务净出口向下拉动国内生产总值 0.6 个百分点。分季度看,一季度国内生产总值同比增长 4.5% ,二季度增长 6.3% ,三季度增长 4.9% ,四季度增长 5.2% 。全年人均国内生产总值 89358 元,比上年增长 5.4% 。国民总收入 [3] 1251297 亿元,比上年增长 5.6% 。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.stats.gov.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "site:stats.gov.cn 国民经济和社会发展统计公报 2024"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:worldbank.org china overview 1978 reform poverty",
+      "researchGoal": "世界银行对中国转型评估",
+      "category": "general",
+      "intentTokens": [
+        "overview",
+        "reform",
+        "poverty",
+        "世界银行对中国转型评估"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:worldbank.org china overview 1978 reform poverty"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.8333,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Poverty, Inequality, and Social Disparities During China's Economic Reform",
+          "url": "https://openknowledge.worldbank.org/handle/10986/7404",
+          "snippet": "China has been the most rapidly growing economy in the world over the past 25 years. This growth has fueled a remarkable increase in per capita income and a decline in the poverty rate from 64",
+          "score": null,
+          "source": "bocha",
+          "domain": "openknowledge.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:worldbank.org china overview 1978 reform poverty"
+        },
+        {
+          "title": "The World Bank In China",
+          "url": "https://www.worldbank.org/en/where-we-work/china",
+          "snippet": "Since China began to open up and reform its economy in 1978, GDP growth has averaged over 9 percent a year, and more than 800 million people have lifted themselves out of poverty. There have also been significant improvements in access to health, education, and other services over the same period.\nFeatured\nNew Report\nChina Economic Update - December 2024\nChina’s growth is estimated at 4.9 percent in 2024 and projected at 4.5 percent in 2025. \nChina Economic Update - December 2024\nPress Release\nNew World Bank Loan Supports Low-Carbon Transition of Urban Mobility in Yichang, China\nThe World Bank supports Yichang City in Hubei Province in shifting to a city-wide environmentally cleaner transportation system. \nNew World Bank Loan Supports Low-Carbon Transition of Urban Mobility in Yichang, Chi",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:worldbank.org china overview 1978 reform poverty"
+        },
+        {
+          "title": "Sources of China's Economic Growth, 1952-99 : Incorporating Human Capital Accumulation",
+          "url": "https://openknowledge.worldbank.org/handle/10986/19587",
+          "snippet": "China's performance in economic growth, and poverty reduction has been remarkable. There is an ongoing debate about whether this growth is mainly driven by productivity, or factor accumulation. But few past studies have incorporated information on China's human capital stock, and thus contained an omission bias. The authors construct a measure of China's human capital stock from 1952 to 1999, and, using a simple growth accounting exercise, incorporate it in their analysis of the sources of growth, during the pre-reform (1952-77), and the reform period (1978-99). They find that the accumulation of human capital in China (as measured by the average years of schooling for the population aged 15 to 64) was quite rapid, and contributed significantly to growth, and welfare. After incorporating h",
+          "score": null,
+          "source": "bocha",
+          "domain": "openknowledge.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:worldbank.org china overview 1978 reform poverty"
+        },
+        {
+          "title": "Are There Lessons for Africa from China's Success against Poverty?",
+          "url": "https://openknowledge.worldbank.org/handle/10986/4864",
+          "snippet": "Journal Article Published Author(s) Abstract At the outset of China's reform period, the country had a far higher poverty rate than Africa as a whole. Within five years that was no longer true. This paper tries to explain how China escaped from a situation in which extreme poverty persisted due to failed and unpopular policies. While acknowledging that Africa faces constraints that China did not, two lessons for Africa stand out. The first is the initial importance of productivity growth in smallholder agriculture, which will require both market-based incentives and public support. The second is the role played by strong leadership and a capable public administration at all levels of government. Collection(s) This item appears in the following Collection(s) http://search.ebscohost.com/logi",
+          "score": null,
+          "source": "bocha",
+          "domain": "openknowledge.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:worldbank.org china overview 1978 reform poverty"
+        },
+        {
+          "title": "China's Accession to the World Trade Organization, Policy Reform, and Poverty Reduction : An Introduction",
+          "url": "https://openknowledge.worldbank.org/handle/10986/17156?show=full",
+          "snippet": "collection.link.102 https://openknowledge.worldbank.org/handle/10986/2211 collection.name.102 A. World Bank Economic Review dc.contributor.author Bhattasali, Deepak dc.contributor.author Shantong, Li dc.contributor.author Martin, Will dc.date.accessioned dc.date.available dc.date.issued dc.date.lastModified dc.description.abstract China's accession to the World Trade Organization (WTO) was a watershed event for both China and the WTO. After 30 years of effective isolation from the world economy, and close to a quarter century of autonomous reforms, China joined the legal framework of the world trading system. In doing so China made an extraordinarily wide-ranging set of commitments to reform of its own legal and administrative system and to thorough-going liberalization of trade in goods a",
+          "score": null,
+          "source": "bocha",
+          "domain": "openknowledge.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "site:worldbank.org china overview 1978 reform poverty"
+        },
+        {
+          "title": "China - National Development and Sub-National Finance : A Review of Provincial Expenditures",
+          "url": "https://openknowledge.worldbank.org/handle/10986/15423",
+          "snippet": "Abstract In China, the highly decentralized fiscal system undermines improvements in policy outcomes and contributes to increasing disparities among its regions. However, rather than re-centralizing, China would benefit from pursuing reforms to: improve expenditure and revenue assignments for the various levels of government; distribute fiscal resources more equally; and improve the use of these resources through better budget management at all levels of government. This report recommends a comprehensive reform effort that covers all the components of the inter-governmental fiscal system, arguing that selective interventions to address specific local financial problems such as defaults on pension and unemployment stipends, and payment arrears on teachers' salaries, have created some pervas",
+          "score": null,
+          "source": "bocha",
+          "domain": "openknowledge.worldbank.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:worldbank.org china overview 1978 reform poverty"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:imf.org china article iv consultation 2024",
+      "researchGoal": "IMF评估",
+      "category": "general",
+      "intentTokens": [
+        "article",
+        "consultation",
+        "imf评估"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:imf.org china article iv consultation 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.5,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:imf.org china article iv consultation 2024",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_domain_concentration:1 -> searx_low_relevance:0.4167"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Press Briefing Transcript: China Article IV Consultation",
+          "url": "https://www.sogou.com/link?url=hedJjaC291OOgcnNrSONfhrFPu95_h3OQx1J6JIbPsiNdcrHqNQDFT2okI4zwyBSRWWfK_bcwPQ_XVeXIOwlYUBFG2xf04qTupCHEz9tZozjjOHksBfHlMplttC85CYGcEauDNfCOhDK4Fsr1KehGxI9y2NJeEsC",
+          "snippet": "2025年12月12日-Article IV Consultation Report. We have done that every year. It's our annual ... we concluded that the external position of China in 2024 was assessed to be ...",
+          "score": 1,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:imf.org china article iv consultation 2024"
+        },
+        {
+          "title": "Press Briefing Transcript: China Article IV Consultation",
+          "url": "https://www.imf.org/en/news/articles/2025/12/12/tr-12-11-25-press-briefing-on-china-article-iv-consultation-transcript",
+          "snippet": "In the latest External Sector Report, we concluded that the external position of China in 2024 was assessed to be moderately stronger than the",
+          "score": 0.9999981,
+          "source": "tavily",
+          "domain": "www.imf.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:imf.org china article iv consultation 2024"
+        },
+        {
+          "title": "[PDF] People's Republic of China: 2024 Article IV consultation-Press ...",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2024/258/002.2024.issue-258-en.pdf",
+          "snippet": "Source: IMF staff calculations. [...] Core CPI Headline CPI Sources: Haver Analytics; and IMF staff calculations. [...] 1/ Includes asset-backed securities, loan write-offs, and other components.",
+          "score": 0.99999225,
+          "source": "tavily",
+          "domain": "www.elibrary.imf.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:imf.org china article iv consultation 2024"
+        },
+        {
+          "title": "[PDF] People's Republic of China: 2024 Article IV consultation-Press ...",
+          "url": "https://www.elibrary.imf.org/downloadpdf/view/journals/002/2024/258/article-A001-en.pdf",
+          "snippet": "Source: IMF staff calculations. [...] Core CPI Headline CPI Sources: Haver Analytics; and IMF staff calculations. [...] 1/ Includes asset-backed securities, loan write-offs, and other components.",
+          "score": 0.99999225,
+          "source": "tavily",
+          "domain": "www.elibrary.imf.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:imf.org china article iv consultation 2024"
+        },
+        {
+          "title": "2024 Article IV Consultation-Press Release; Staff Report",
+          "url": "https://www.imf.org/en/publications/cr/issues/2024/08/01/peoples-republic-of-china-2024-article-iv-consultation-press-release-staff-report-and-552803",
+          "snippet": "The 2024 Article IV Consultation explains that China's economy has remained resilient despite the continued weakness in the property sector,",
+          "score": 0.9999839,
+          "source": "tavily",
+          "domain": "www.imf.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:imf.org china article iv consultation 2024"
+        },
+        {
+          "title": "2024 Article IV Consultation Discussions-Press Release; and Staff ...",
+          "url": "https://www.imf.org/en/publications/cr/issues/2025/01/22/peoples-republic-of-china-hong-kong-special-administrative-region-2024-article-iv-561165",
+          "snippet": "The 2024 Article IV Consultation discusses that Hong Kong Special Administrative Region (SAR)'s economy is on a path of gradual but uneven",
+          "score": 0.99995697,
+          "source": "tavily",
+          "domain": "www.imf.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:imf.org china article iv consultation 2024"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:unctad.org red sea crisis shipping 2024",
+      "researchGoal": "红海航运影响",
+      "category": "general",
+      "intentTokens": [
+        "red",
+        "sea",
+        "crisis",
+        "shipping",
+        "红海航运影响"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:unctad.org red sea crisis shipping 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:unctad.org red sea crisis shipping 2024",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0.0833 -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Red Sea Crisis and implications for trade facilitation in Africa",
+          "url": "https://unctad.org/news/red-sea-crisis-and-implications-trade-facilitation-africa",
+          "snippet": "of Aden fell by more than 70% between the first half of December 2023 and the first half of February 2024. Meanwhile, by the first week of March 2024, the gross tonnage of vessels arriving at the Cape of Good Hope has increased by 85% (7-day moving average) compared to the first half of December 2023). The Capes’ containership arrivals by gross tonnage increased by a striking 328% as shown in the figure 1.(#_ftn13) [...] The current crisis in the Red Sea has made global maritime transport more dependent on African ports. While the disruption of shipping through the Suez Canal since last November has led to delays in maritime transport in the East African economies, it has also increased sharply the vessel arrivals in African ports, particularly containerships at the Cape of Good Hope in South Africa. By early March 2024, containership arrivals at South African ports increased by 328% since early December 2023, leading to port congestion in Durban and Cape Town. Port authorities and governments in the region are currently focused on reducing congestion. However, and to fully take advantage of the maritime business and trade growth opportunities arising from additional vessel arrivals, African countries [...] The end of 2023 and the first quarter of 2024 are marked by major disruptions to global maritime trade flows as ships entering the Gulf of Aden and sailing through the Red Sea and the Suez Canal continue to face attacks by Yemen-based Houthis.(#_ftn1)  This new wave of disruption follows the unprecedented global logistics crunch caused by the COVID-19 pandemic and its fallout in 2020-2022 and the war in Ukraine since 2022. It also compounds the challenges caused by the reduced ship transits in the Panama Canals resulting from the impact of drought on water levels.",
+          "score": 0.9999145,
+          "source": "tavily",
+          "domain": "unctad.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:unctad.org red sea crisis shipping 2024"
+        },
+        {
+          "title": "[PDF] Impact to global trade of disruption of shipping routes in the Red Sea ...",
+          "url": "https://unctad.org/system/files/official-document/osginf2024d2_en.pdf",
+          "snippet": "Nov 2023 Dec Jan 2024 Feb 14.4 14.6 14.8 15.0 15.2 15.4 15.6 15.8 16.0 16.2 16.4 16.6 14 Troubled waters: Red Sea, Black Sea and canal disruptions Shipping costs and rates impacted Impacts on freight rates varied by market segments with the container shipping market handling consumer and manufactured goods being affected the most. In February 2024, the impact on bulk freight rates was mixed, with tanker rates rising sharply over the second half of January, while dry bulk, liquified natural gas and liquified petroleum gas freight rates being less affected. Container rates on Asia–Pacific to Europe routes increased significantly since November 2023. In the last week of December 2023, average container spot freight rates surged by $500. This was the highest ever weekly increase. Average [...] January 2024, it was reported that there were still many players in the sector willing to provide coverage Inflationary pressure, due to soaring food and energy prices There are dangers posed by a prolonged interruption to the Suez gateway, particularly in container shipping. These pose a direct threat to global supply chains, potentially leading to delayed deliveries, heightened costs and inflation. While current container freight rates are approximately half the peak recorded during the Covid crisis, sustained increases in shipping costs can drive up inflation (consumer prices) as shown during the 2021–2022 logistics logjam. The crisis is also reverberating in global food prices, with longer distances and higher freight rates potentially cascading into increased costs. Disruptions in [...] 3 Troubled waters: Red Sea, Black Sea and canal disruptions Impact of disruption in key global waterways 1 Disruptions that affect international shipping have the potential to reshape global maritime networks and reconfigure the world trading map. Two months into 2024, the Red Sea and Suez Canal disruption that began in November 2023 continues to unfold, putting at risk the free movement of goods and interwoven global supply chains. The Red Sea disruption comes on top of disruptions that are already constraining vessel crossing in the Panama Canal and the war in Ukraine affecting activity in the Black Sea. If sustained, these disruptions of key international maritime waterways could cause greater upheaval in global supply chains. The drop in monthly transits underscores the magnitude of",
+          "score": 0.9995345,
+          "source": "tavily",
+          "domain": "unctad.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:unctad.org red sea crisis shipping 2024"
+        },
+        {
+          "title": "Maritime trade under pressure – growth set to stall in 2025 - UNCTAD",
+          "url": "https://unctad.org/news/maritime-trade-under-pressure-growth-set-stall-2025",
+          "snippet": "Ships that once passed through the Red Sea in days now sail for weeks around the Cape of Good Hope. Freight rates are high and volatile, supply chains are fragile and port disruption is becoming chronic.\n\nVessel rerouting pushed up ton-miles (the distance each ton of cargo travels) to a record 6% in 2024, nearly three times faster than trade volume growth. By May 2025, tonnage through the Suez Canal was still 70% below 2023 levels, while the Strait of Hormuz – through which 11% of global trade and a third of seaborne oil pass – also faced disruption risks.\n\nImage 25: Maritime cargo rerouted: Distances grow faster than volumes [...] Dry bulk freight rates surged in 2024 on strong coal, grain and fertilizer demand, Red Sea rerouting and limited fleet growth, before softening in 2025 as new capacity entered service. Tanker markets spiked in June 2025 amid increased risks in the Strait of Hormuz.\n\nImage 31: Tanker market turbulence: Freight rates swing sharply in 2024 and 2025\n\nPersistent high transport costs risk hitting developing countries hardest, especially small island developing states and least developed countries.\n\n#### Emissions rise as routes lengthen\n\nLonger routes also mean higher emissions. Shipping’s greenhouse gas emissions rose by 5% in 2024. Only 8% of the world fleet’s tonnage is equipped to use alternative fuels, and ship recycling rates remain low. [...] #### A new normal of volatile freight rates\n\nFreight rate volatility has become the new normal. Container, bulk and tanker freight rates remained elevated and volatile in 2024 and 2025, swinging sharply amid geopolitical tensions, trade policy shifts and supply–demand imbalances.\n\nContainer shipping was hit hard. Spot and charter rates neared COVID-19 peaks by mid-2024 before easing – but stayed far above pre-crisis levels. The Shanghai Containerized Freight Index averaged 2,496 points in 2024, up 149% from 2023, with July spot rates reaching $3,600 per container.\n\nImage 29: Volatile seas: Container freight rates surge and fluctuate amid disruptions",
+          "score": 0.99632156,
+          "source": "tavily",
+          "domain": "unctad.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:unctad.org red sea crisis shipping 2024"
+        },
+        {
+          "title": "Red Sea, Black Sea and Panama Canal: UNCTAD raises alarm on ...",
+          "url": "https://unctad.org/news/red-sea-black-sea-and-panama-canal-unctad-raises-alarm-global-trade-disruptions",
+          "snippet": "Meanwhile, the Panama Canal, another key artery for global trade, is grappling with a severe drought that has diminished water levels, resulting in a staggering 36% reduction in total transits over the past month compared to a year ago.\n\nThe long-term implications of climate change on the canal's capacity are raising concerns about enduring impacts on global supply chains. The crisis in the Red Sea, marked by Houthi-led attacks disrupting shipping routes, has added another layer of complexity.\n\n#### Container ship transits plummet as freight rates and emissions surge\n\nIn response to the Red Sea crisis, major players in the shipping industry have temporarily suspended Suez transits. [...] Additionally, ships rerouted from the Suez and Panama Canal routes are compelled to travel faster to compensate for detours, burning more fuel per mile and emitting more CO2, further exacerbating environmental concerns.\n\n“Here we see the global impact of the crisis, as ships are seeking alternative routes,” Mr. Hoffmann said.\n\n#### Global implications: Increases in energy and food prices.\n\nUNCTAD underscored the far-reaching economic implications of these disruptions.\n\nProlonged interruptions, particularly in container shipping, pose a direct threat to global supply chains, raising the risk of delayed deliveries and higher costs. [...] Default image copyright and description\n\n© Shutterstock/byvalet | A large container ship passes through the Suez canal.\n\n© Shutterstock/byvalet | A large container ship passes through the Suez canal.\n\nThe UN’s trade and development body, UNCTAD, has raised profound concerns over escalating disruptions to global trade.\n\nIt says that recent attacks on ships in the Red Sea, combined with geopolitical tensions affecting shipping in the Black Sea and the impacts of climate change on the Panama Canal, have given rise to a complex crisis affecting key trade routes.",
+          "score": 0.9961456,
+          "source": "tavily",
+          "domain": "unctad.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:unctad.org red sea crisis shipping 2024"
+        },
+        {
+          "title": "Suez and Panama Canal disruptions threaten global trade and ...",
+          "url": "https://unctad.org/news/suez-and-panama-canal-disruptions-threaten-global-trade-and-development",
+          "snippet": "If the increase in container freight rates observed between October 2023 and June 2024 – driven by the Red Sea crisis and Panama Canal disruptions – continues through the end of 2025, global consumer prices could rise by 0.6% by late 2025.\n\nSIDS would be the hardest hit, potentially facing a 0.9% increase, with processed food prices rising by 1.3%. These vulnerable economies, which rely heavily on shipping for essential imports, have seen their maritime connectivity decline by 9% over the past decade, leaving them ten times less connected to global shipping networks compared to non-SIDS countries.\n\nEnergy supplies are also at risk, as disruptions in key maritime routes affect the transportation of oil, gas and other critical energy commodities. [...] #### Longer routes, higher costs\n\nLonger routes have led to increased port congestion, fuel consumption, crew wages, insurance premiums and piracy risks, all while raising overall costs and greenhouse gas emissions.\n\nGlobal ton-miles rose by 4.2% in 2023, further straining supply chains. By mid-2024, rerouting away from the Red Sea and Panama Canal increased global vessel demand by 3% and container ship demand by 12%.\n\nPort hubs like Singapore and major Mediterranean ports are struggling with rising demand for transshipment services, adding to global congestion and delays.\n\n#### Vulnerable economies hit hardest\n\nSmall island developing States (SIDS) and least developed countries (LDCs) are bearing the brunt of these disruptions.",
+          "score": 0.9957353,
+          "source": "tavily",
+          "domain": "unctad.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:unctad.org red sea crisis shipping 2024"
+        },
+        {
+          "title": "High freight rates strain global supply chains, threaten vulnerable ...",
+          "url": "https://unctad.org/news/high-freight-rates-strain-global-supply-chains-threaten-vulnerable-economies",
+          "snippet": "Similarly, the organization’s calculations indicate that the Red Sea crisis and Suez Canal disruptions contributed 148 percentage points to the cumulative 120% increase in the China Containerized Freight Index from October 2023 to June 2024.\n\nOvercapacity in container shipping has mitigated rate volatility, enabling the industry to accommodate increased demand. However, any further disruptions or spikes in demand could expose risks and increase freight rates, underlining the need for effective supply management to balance supply and demand.\n\n#### The impact on trade and economies\n\nThe sharp rise in freight rates is having profound ripple effects on global trade and economic stability. [...] Calendar\n\nSearch for a meeting\n\n## Meeting series in focus\n\n#### Our technical cooperation helps developing countries better integrate into the global economy by transforming their economies, tackling vulnerabilities, improving competitiveness and empowering people.\n\n## Featured programmes\n\nSearch for a project\n\n## In focus\n\n## For registered journalists\n\n## Latest\n\n## User account menu\n\n# High freight rates strain global supply chains, threaten vulnerable economies\n\nShare\nFacebook\nX\nWhatsApp\nLinkedIn\n\nDisruptions in the Red Sea, Suez Canal, and Panama Canal have driven up shipping costs, sending shockwaves through the global economy.\n\nGlobal shipping costs surged in the first half of 2024, driven by unprecedented disruptions in major maritime routes and rising operational costs. [...] During the same period, the SCFI Shanghai–South Africa route saw its average rate almost triple to $5,426 per TEU (the highest since July 2022), while the SCFI Shanghai–West Africa average rate jumped 137% to $5,563 per TEU (the highest since August 2022).\n\nDisruptions in key routes through the Red Sea, Suez Canal and Panama Canal have significantly increased freight rate volatility. Factors like increased shipping distances, heightened fuel consumption and rising insurance premiums have all contributed to a “perfect storm” of cost pressures.\n\nUN Trade and Development (UNCTAD) estimates show that disruptions due to climate-induced low water levels in the Panama Canal contributed 49 percentage points to the overall 45% rise in the Baltic Dry Index between October 2023 and January 2024.",
+          "score": 0.99549675,
+          "source": "tavily",
+          "domain": "unctad.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:unctad.org red sea crisis shipping 2024"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:un.org Gaza ceasefire Security Council resolution 2728",
+      "researchGoal": "加沙关键决议",
+      "category": "general",
+      "intentTokens": [
+        "gaza",
+        "ceasefire",
+        "security",
+        "council",
+        "resolution",
+        "加沙关键决议"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:un.org Gaza ceasefire Security Council resolution 2728"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.3333,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:un.org Gaza ceasefire Security Council resolution 2728",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0.4167 -> searx_low_relevance:0.4167"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Gaza: Security Council passes resolution demanding 'an immediate ...",
+          "url": "https://www.sogou.com/link?url=hedJjaC291MHnRZ5SZDqssBrHBJrtbG_Nrn_ei5QYXA_LWxNX_k1IjtzMkDEf2co",
+          "snippet": "Global perspective Human stories The UN Security Council on Monday passed a resolution demanding an immediate ceasefire for the month of Ramadan, ...",
+          "score": 1,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:un.org Gaza ceasefire Security Council resolution 2728"
+        },
+        {
+          "title": "Gaza: Security Council passes resolution demanding 'an immediate ...",
+          "url": "https://news.un.org/en/story/2024/03/1147931",
+          "snippet": "The UN Security Council adopts a resolution tabled by its 10 non-permanent members (E-10) demanding a ceasefire in Gaza during Ramadan, by a vote of 14 in favour to none against, with one abstention (United States)\n Resolution 2728 also calls for the immediate release of hostages and for ensuring humanitarian access to Gaza\n The Council rejected a Russia-proposed amendment that would have called for a permanent ceasefire\n The US ambassador said her delegation “fully supports” the critical objectives of the draft\n Algeria’s ambassador says the ceasefire will end “the bloodbath”\n “This must be a turning point,” says the ambassador for the observer State of Palestine\n The draft’s lack of condemnation of Hamas is “a disgrace”, says Israel’s ambassador [...] The Council would demand “an immediate ceasefire for the month of Ramadan respected by all parties leading to a lasting sustainable ceasefire”\n It would also demand “the immediate and unconditional release of all hostages, as well as ensuring humanitarian access to address their medical and other humanitarian needs” and “that the parties comply with their obligations under international law in relation to all persons they detain”\n Other provisions would have the Council emphasize “the urgent need to expand the flow of humanitarian assistance to and reinforce the protection of civilians in the entire Gaza Strip. [...] ## Three main demands: Ceasefire, return hostages, let aid into Gaza\n\nThe resolution is a bare-bones call for a ceasefire during the month of Ramadan, which began on 11 March. It also demands the return of about 130 hostages seized in Israel and still held in Gaza and emphasizes the urgent need to allow ample lifesaving aid to reach a starving population in the besieged enclave.\n\nThe demand to end hostilities has so far eluded the Council following the Israeli forces’ invasion of Gaza in October after Hamas attacks left almost 1,200 dead and 240 taken hostage.",
+          "score": 0.99978,
+          "source": "tavily",
+          "domain": "news.un.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:un.org Gaza ceasefire Security Council resolution 2728"
+        },
+        {
+          "title": "Security Council Demands Immediate Ceasefire in Gaza for Month ...",
+          "url": "https://press.un.org/en/2024/sc15641.doc.htm",
+          "snippet": "By a vote of 3 in favour (Algeria, China, Russian Federation) to 1 against (United States), with 11 abstentions, the Council rejected the amendment, owing to the failure to obtain the required number of votes.\n\nThe Council then adopted the resolution 2728 (2024) (to be issued as document S/RES/2728(2024))) by a vote of 14 in favour to none against, with one abstention (United States).  By its terms, it demanded an immediate ceasefire for the month of Ramadan respected by all parties, leading to a lasting sustainable ceasefire.  It also demanded the immediate and unconditional release of all hostages, as well as ensuring humanitarian access to address their medical and other humanitarian needs. [...] “Finally, the Security Council is shouldering its responsibility,” said Algeria’s delegate, welcoming the adoption of this long-awaited resolution.  “This bloodbath has continued for far too long,” he observed, adding that the adoption of today’s resolution is only the beginning of meeting the aspirations of the Palestinian people.  “The international community […] did not abandon you, it feels your suffering,” he said, stressing that it is the Council’s responsibility to ensure the implementation of the text’s provisions. [...] In the same vein, Guyana’s delegate welcomed that the Council has “finally” been able to adopt a resolution demanding an immediate ceasefire — albeit for the month of Ramadan.  The reality faced by the population of Gaza has worsened daily since 7 October as the occupying Power continues its atrocities and, today, the Council has chosen to stand in solidarity with the Palestinian people. “It is long overdue, but it is still the right thing to have done,” she observed.  However, this is just the beginning and “the task before us now” is to secure full compliance with the texts and preceding resolutions 2712 (2023) and 2720 (2023).  Adding that Ramadan will end in 15 days, she called on the Council — and those with influence over the parties — to immediately redouble efforts to effect a",
+          "score": 0.99968255,
+          "source": "tavily",
+          "domain": "press.un.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:un.org Gaza ceasefire Security Council resolution 2728"
+        },
+        {
+          "title": "UN Security Council demands 'immediate ceasefire' in Gaza, ending ...",
+          "url": "https://news.un.org/en/story/2024/03/1147951",
+          "snippet": "## Security Council’s demands\n\nResolution 2728 (2024), adopted with 14 votes in favour and one abstention (United States), “demands” an immediate ceasefire for the remainder of Ramadan, respected by all parties and “leading to a lasting sustainable ceasefire”.\n\nIt also demands the immediate and unconditional release of all hostages and calls for ensuring humanitarian access to address their medical and other humanitarian needs.\n\nThe Council further demands that the parties comply with their obligations under international law in relation to all persons they detain.\n\n## Protection of civilians [...] ## Language\n\n العربية\n 中文\n English\n Français\n Русский\n Español\n Português\n Kiswahili\n + Hindi हिंदी\n  + Urdu اردو\n  + Global\n\n## Search\n\n## Audio and Subscription\n\n Audio Hub\n Subscribe\n\n# UN Security Council demands ‘immediate ceasefire’ in Gaza, ending months-long deadlock\n\nA view of Security Council members voting in favour of the resolution.\n\nUN Photo/Loey Felipe\n\nA view of Security Council members voting in favour of the resolution.\n\nFacebook Twitter Print Email\n\n# UN Security Council demands ‘immediate ceasefire’ in Gaza, ending months-long deadlock\n\nPeace and Security\n\nThe UN Security Council on Monday adopted a resolution demanding an immediate ceasefire in war-ravaged Gaza during Ramadan and calling for the immediate and unconditional release of all hostages. [...] The 15-member Security Council has failed in its four previous attempts to adopt a resolution on the Gaza crisis, most recently this past Friday, when permanent members China and Russia vetoed a proposal led by the Unted States (another permanent member, along with France and the UK rounding out the so-called ‘P-5’).\n\nTweet URL\n\nThe US, which vetoed three earlier Council texts, abstained today, allowing the measure to pass. Washington’s change in position reportedly came after intense weekend negotiations among Council members.\n\nFind out more about what happens when the Security Council is deadlocked",
+          "score": 0.99963737,
+          "source": "tavily",
+          "domain": "news.un.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:un.org Gaza ceasefire Security Council resolution 2728"
+        },
+        {
+          "title": "Security Council resolution 2728 (2024) [on ceasefire in the Gaza ...",
+          "url": "https://digitallibrary.un.org/record/4042188",
+          "snippet": "Security Council resolution 2728 (2024) [on ceasefire in the Gaza Strip during Ramadan] ; TextMARC. View. Download ; MARC, View. Download ; DublinCore. View.",
+          "score": 0.99962294,
+          "source": "tavily",
+          "domain": "digitallibrary.un.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:un.org Gaza ceasefire Security Council resolution 2728"
+        },
+        {
+          "title": "UN Security Council demands Ramadan ceasefire, lifting of barriers ...",
+          "url": "https://www.un.org/unispal/document/sc-adopted-resolution-2728-2024-demanding-for-an-immediate-ceasefire-during-the-month-of-ramadan-25mar24/",
+          "snippet": "Question of Palestine Logo\nQuestion of Palestine Logo\n\n### \n\n# UN Security Council demands Ramadan ceasefire, lifting of barriers to humanitarian assistance – Security Council Resolution 2728 (2024)\n\n|  |\n\n| 25 March 2024Security Council |\n\n### Security Council\n\n### Resolution 2728 (2024)\n\n#### Adopted by the Security Council at its 9586th meeting, on 25 March 2024\n\nThe Security Council,\n\nGuided by the purposes and principles of the Charter of the United Nations,\n\nRecalling all of its relevant resolutions on the situation in the Middle East, including the Palestinian question, [...] Reiterating its demand that all parties comply with their obligations under international law, including international humanitarian law and international human rights law, and in this regard deploring all attacks against civilians and civilian objects, as well as all violence and hostilities against civilians, and all acts of terrorism, and recalling that the taking of hostages is prohibited under international law,\n\nExpressing deep concern about the catastrophic humanitarian situation in the Gaza Strip,\n\nAcknowledging the ongoing diplomatic efforts by Egypt, Qatar and the United States, aimed at reaching a cessation of hostilities, releasing the hostages and increasing the provision and distribution of humanitarian aid,\n\n\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ [...] \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n#### Share This Page, Choose Your Platform!\n\n#### Resolutions on Palestine\n\n#### Publications\n\n#### Explore the UN\n\n#### In Focus\n\n## Subscribe to our mailing list",
+          "score": 0.99657035,
+          "source": "tavily",
+          "domain": "www.un.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "site:un.org Gaza ceasefire Security Council resolution 2728"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:opec.org annual statistical bulletin 2024",
+      "researchGoal": "能源统计",
+      "category": "general",
+      "intentTokens": [
+        "annual",
+        "statistical",
+        "bulletin",
+        "能源统计"
+      ],
+      "engineUsed": [
+        "searxng"
+      ],
+      "subQueries": [
+        "site:opec.org annual statistical bulletin 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.3333,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:opec.org annual statistical bulletin 2024",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "\"annual\" 和 \"yearly\" 和有什么不一样？ | HiNative",
+          "url": "https://zh.hinative.com/questions/4282528",
+          "snippet": "2017年8月11日 · annualAnnual is more formal and is used more often|They mean the same \"My birthday is annual\" \"My birthday is yearly\" However, \"yearly\" is not a real word|The annual performance review …",
+          "score": 1.2,
+          "source": "searxng",
+          "domain": "zh.hinative.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:opec.org annual statistical bulletin 2024"
+        },
+        {
+          "title": "\"annual\" 和 \"yearly\" 的差別在哪裡？ | HiNative",
+          "url": "https://tw.hinative.com/questions/4282528",
+          "snippet": "annual的同義字Annual is more formal and is used more often|They mean the same \"My birthday is annual\" \"My birthday is yearly\" However, \"yearly\" is not a real word|The annual performance review is …",
+          "score": 0.6,
+          "source": "searxng",
+          "domain": "tw.hinative.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:opec.org annual statistical bulletin 2024"
+        },
+        {
+          "title": "A/L [annual leave] | WordReference Forums",
+          "url": "https://forum.wordreference.com/threads/a-l-annual-leave.4049368/",
+          "snippet": "2023年9月12日 · Hi! I've been wondering about this for a good chunk of my day. Why is there a slash in \"A/L\" (annual leave, used quite frequently by people at work)? A search on google returned nothing, …",
+          "score": 0.39999999999999997,
+          "source": "searxng",
+          "domain": "forum.wordreference.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:opec.org annual statistical bulletin 2024"
+        },
+        {
+          "title": "Yearly vs. Annual - WordReference Forums",
+          "url": "https://forum.wordreference.com/threads/yearly-vs-annual.109257/",
+          "snippet": "2006年3月3日 · Hello! Yearly vs. Annual Is there any difference between yearly and annual, in the way those words are used. Thanks in advance!",
+          "score": 0.24,
+          "source": "searxng",
+          "domain": "forum.wordreference.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:opec.org annual statistical bulletin 2024"
+        },
+        {
+          "title": "\"annual, annually, yearly\" 和 \"per annum\" 和有什么不一样？",
+          "url": "https://zh.hinative.com/questions/18877097",
+          "snippet": "2021年4月22日 · annual, annually, yearlyIn my experience in law and dealing with accountants, used interchangeably. Latin always has a more sophisticated tone, but it can seem pompous.的同义词",
+          "score": 0.19999999999999998,
+          "source": "searxng",
+          "domain": "zh.hinative.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:opec.org annual statistical bulletin 2024"
+        },
+        {
+          "title": "\"on a yearly basis\" 和 \"on an annual basis\" 的差別在哪裡 ...",
+          "url": "https://tw.hinative.com/questions/27009184",
+          "snippet": "on a yearly basis的同義字@Luka_Kim There is no difference in meaning between on a yearly basis and on an annual basis. Both phrases mean \"once per year.\" \"On an annual basis\" sounds slightly more …",
+          "score": 0.17142857142857143,
+          "source": "searxng",
+          "domain": "tw.hinative.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.25,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.25,
+          "subQuery": "site:opec.org annual statistical bulletin 2024"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:iea.org world energy outlook 2024",
+      "researchGoal": "能源结构",
+      "category": "general",
+      "intentTokens": [
+        "world",
+        "energy",
+        "outlook",
+        "能源结构"
+      ],
+      "engineUsed": [
+        "searxng"
+      ],
+      "subQueries": [
+        "site:iea.org world energy outlook 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.5,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:iea.org world energy outlook 2024",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_domain_concentration:1"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "World Energy Outlook 2024 – Analysis - IEA",
+          "url": "https://www.iea.org/reports/world-energy-outlook-2024",
+          "snippet": "3 天之前 · The IEA's flagship World Energy Outlook, published every year, is the most authoritative global source of energy analysis and projections. It identifies and explores the biggest trends in …",
+          "score": 1.2,
+          "source": "searxng",
+          "domain": "www.iea.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:iea.org world energy outlook 2024"
+        },
+        {
+          "title": "Executive Summary – World Energy Outlook 2024 – Analysis - IEA",
+          "url": "https://www.sogou.com/link?url=hedJjaC291Nfhb6-1WqUxUflxkNaFNVg7KkeL-rRlTGVVBvWRwUTjirxVXI88JXpF8t_SDHDLs-R3F7aVoe3d7lKrPKjvF_K",
+          "snippet": "2026年3月2日-Download full report Cite report IEA (2024), World Energy Outlook 2024 , IEA, Paris https://www.iea.org/reports/world-energy-outlook-2024, Licence: CC BY 4.0 (...",
+          "score": 1,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:iea.org world energy outlook 2024"
+        },
+        {
+          "title": "World Energy Outlook 2024 - Event - IEA",
+          "url": "https://www.iea.org/events/world-energy-outlook-2024",
+          "snippet": "2024年10月16日 · The World Energy Outlook covers the whole energy system, using a scenario-based approach to highlight the central choices, consequences and contingencies that lie ahead. It also …",
+          "score": 0.6,
+          "source": "searxng",
+          "domain": "www.iea.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:iea.org world energy outlook 2024"
+        },
+        {
+          "title": "World Energy Outlook 2025 - Event - IEA",
+          "url": "https://www.sogou.com/link?url=hedJjaC291Nfhb6-1WqUxSNF7ZcfJgs4NX1xGscQroqlk--vPGI_7J-ljE5H4XHGcTu3Ky2azF0.",
+          "snippet": "2025年11月12日-The IEA's flagship World Energy Outlook ( WEO ) is the world's most authoritative source of global energy analysis and projections. Updated each year to ...",
+          "score": 0.5,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:iea.org world energy outlook 2024"
+        },
+        {
+          "title": "World Energy Outlook 2024 Extended Dataset - IEA",
+          "url": "https://www.iea.org/data-and-statistics/data-product/world-energy-outlook-2024-extended-dataset",
+          "snippet": "2026年2月23日 · World Energy Outlook 2024 Extended Dataset Includes more detailed information at regional and country-level for APS, STEPS across projected years (2030, 2035, 2040, 2045, 2050) …",
+          "score": 0.39999999999999997,
+          "source": "searxng",
+          "domain": "www.iea.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:iea.org world energy outlook 2024"
+        },
+        {
+          "title": "Southeast Asia Energy Outlook 2024 – Analysis - IEA",
+          "url": "https://www.sogou.com/link?url=hedJjaC291Nfhb6-1WqUxUflxkNaFNVgcc0gnxzLH-BhUhpKo2OcRCRhGJ4CYabqNGBKR9Loah81WUvYRKsF9Q..",
+          "snippet": "2024年10月21日- Download PDF About this report The Southeast Asia Energy Outlook 2024 is the sixth edition of this World Energy Outlook Special Report, making ...",
+          "score": 0.3333333333333333,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "site:iea.org world energy outlook 2024"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:sipri.org trends in world military expenditure 2024",
+      "researchGoal": "军费趋势",
+      "category": "financial",
+      "intentTokens": [
+        "trends",
+        "world",
+        "military",
+        "expenditure",
+        "军费趋势"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:sipri.org trends in world military expenditure 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:sipri.org trends in world military expenditure 2024",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_domain_concentration:1 -> searx_domain_concentration:1"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "[PDF] Trends in World Military Expenditure, 2024 - SIPRI",
+          "url": "https://www.sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf",
+          "snippet": "Source: SIPRI Military Expenditure Database, Apr. 2025. trends in world military expenditure, 2024 11 The Middle East Military expenditure in the Middle East reached an estimated $243 billion in 2024, an increase of 15 per cent from 2023 and of 19 per cent from 2015. With estimated spending of $80.3 billion in 2024, Saudi Arabia remained the biggest military spender in the Middle East and seventh largest globally. Its spending was 1.5 per cent higher than in 2023 but 20 per cent lower than in 2015 when its oil revenues peaked. Israel’s military expenditure grew by 65 per cent in 2024 to reach $46.5 billion, the largest year-on-year increase in Israeli spending since the Six-Day War in 1967. Israel’s military expenditure went up by 135 per cent over the decade 2015–24. Military spending as [...] 2015–24, the 28 countries that were part of NATO in 2015 increased their military expenditure by 107 per cent on average, ranging from +19 per cent for the United States to +272 per cent for Lithuania. [...] SIPRI Fact Sheet KEY FACTS ș World military expenditure rose by 9.4 per cent in real terms to $2718 billion in 2024, the highest global total ever recorded by SIPRI and the 10th year of consecutive increases. ș Total military expenditure accounted for 2.5 per cent of the global gross domestic product (GDP) in 2024. ș The five biggest spenders in 2024 were the United States, China, Russia, Germany and India, which together accounted for 60 per cent of world military spending. ș The USA’s military spending was $997 billion in 2024, while China’s was an estimated $314 billion. ș Russia’s military spending grew by 38 per cent in 2024 to an estimated $149 billion, equivalent to 7.1 per cent of Russia’s GDP. ș Ukraine was the eighth largest military spender in 2024, with spending increasing by",
+          "score": 0.99999225,
+          "source": "tavily",
+          "domain": "www.sipri.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:sipri.org trends in world military expenditure 2024"
+        },
+        {
+          "title": "Trends in World Military Expenditure, 2024 - SIPRI",
+          "url": "https://www.sipri.org/publications/2025/sipri-fact-sheets/trends-world-military-expenditure-2024",
+          "snippet": "For the second year in a row, military expenditure increased in all five of the world’s geographical regions, reflecting heightened geopolitical tensions across the globe. The decade-long growth in global spending can be partly attributed to spending increases in Europe, largely driven by the ongoing Russia–Ukraine war, and in the Middle East, driven by the war in Gaza and wider regional conflicts. Many countries have also committed to raising military spending, which will lead to further global increases in the coming years. [...] Home\n\n## Breadcrumb\n\n# Trends in World Military Expenditure, 2024\n\nTrends in World Military Expenditure, 2024\n\nWorld military expenditure rose to $2718 billion in 2024, meaning that spending has increased every year for a full decade, going up by 37 per cent between 2015 and 2024. The 9.4 per cent increase in 2024 was the steepest year-on-year rise since at least 1988. The global military burden—the share of the world’s gross domestic product (GDP) devoted to military expenditure—increased to 2.5 per cent in 2024. Average military expenditure as a share of government expenditure rose to 7.1 per cent in 2024 and world military spending per person was the highest since 1990, at $334. [...] This SIPRI Fact Sheet examines the regional and national military expenditure data for 2024 and trends over the decade 2015–24. The data, which replaces all military spending data previously published by SIPRI, comes from the updated SIPRI Military Expenditure Database.\n\n### ABOUT THE AUTHOR(S)/EDITORS\n\nXiao LIANG\nNan Tian\nDr Diego Lopes da Silva\nLorenzo Scarazzato\nZubaida A. Karim\nJade Guiberteau Ricard\n\nWhen peace is under threat, accurate information is more important than ever.\n\n### Invest in the facts\n\nSupport SIPRI\n\n## Related\n\n## SECTIONS\n\n## SIPRI\n\nSIPRI logo\n\nSTOCKHOLM INTERNATIONAL  \nPEACE RESEARCH INSTITUTE",
+          "score": 0.9999914,
+          "source": "tavily",
+          "domain": "www.sipri.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:sipri.org trends in world military expenditure 2024"
+        },
+        {
+          "title": "New world military expenditure data, Russian military spending ...",
+          "url": "https://www.sipri.org/media/newsletter/2025-april",
+          "snippet": "Katongo Seyuba, Giulia Jacovella, Maria Kero and Catherine Wong, published by the United Nations Development Programme on 13 April 2025. | |  | Publications | | |  |  |  | | Trends in World Military Expenditure, 2024 World military expenditure rose to $2718 billion in 2024, meaning that spending has increased every year for a full decade. The 9.4 per cent increase in 2024 was the steepest year-on-year rise since at least 1988. For the second year in a row, military expenditure increased in all five of the world’s geographical regions, reflecting heightened geopolitical tensions across the globe, including in relation to the ongoing Russia–Ukraine war, the war in Gaza and other conflicts. This SIPRI Fact Sheet examines the regional and national military expenditure data for 2024 and trends [...] # Trends in World Military Expenditure, 2024\n\nWorld military expenditure rose to $2718 billion in 2024, meaning that spending has increased every year for a full decade. The 9.4 per cent increase in 2024 was the steepest year-on-year rise since at least 1988. For the second year in a row, military expenditure increased in all five of the world’s geographical regions, reflecting heightened geopolitical tensions across the globe, including in relation to the ongoing Russia–Ukraine war, the war in Gaza and other conflicts. This SIPRI Fact Sheet examines the regional and national military expenditure data for 2024 and trends over the decade 2015–24.\n\nRead the SIPRI Fact Sheet\n\n|  | [...] future can deliver peace, security and climate resilience’, Katongo Seyuba, Giulia Jacovella, Maria Kero and Catherine Wong, published by the United Nations Development Programme on 13 April 2025. | |  | Publications | | |  |  |  | | Trends in World Military Expenditure, 2024 World military expenditure rose to $2718 billion in 2024, meaning that spending has increased every year for a full decade. The 9.4 per cent increase in 2024 was the steepest year-on-year rise since at least 1988. For the second year in a row, military expenditure increased in all five of the world’s geographical regions, reflecting heightened geopolitical tensions across the globe, including in relation to the ongoing Russia–Ukraine war, the war in Gaza and other conflicts. This SIPRI Fact Sheet examines the",
+          "score": 0.9999465,
+          "source": "tavily",
+          "domain": "www.sipri.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:sipri.org trends in world military expenditure 2024"
+        },
+        {
+          "title": "SIPRI Fact Sheets",
+          "url": "https://www.sipri.org/taxonomy/term/297",
+          "snippet": "## Trends in World Military Expenditure, 2024\n\nThis SIPRI Fact Sheet examines the regional and national military expenditure data for 2024 and trends over the decade 2015–24. The data, which replaces all military spending data previously published by SIPRI, comes from the updated SIPRI Military Expenditure Database.\n\n## Trends in International Arms Transfers, 2024\n\nFrom 10 March 2025 the freely available SIPRI Arms Transfers Database includes updated data on transfers of major arms for 1950–2024. Based on the new data, this fact sheet presents global trends in arms exports and arms imports, and highlights selected issues related to transfers of major arms.\n\n## The SIPRI Top 100 Arms-producing and Military Services Companies, 2023 [...] Home\n\n# SIPRI Fact Sheets\n\n## The SIPRI Top 100 Arms-producing and Military Services Companies, 2024\n\nThe combined arms revenues of the world’s largest arms-producing and military services companies (the SIPRI Top 100) increased by 5.9 per cent in 2024 to reach $679 billion, the highest level ever recorded by SIPRI. The total arms revenues of the Top 100 went up by 26 per cent over the decade 2015–24.\n\n## Developments and Trends in Multilateral Peace Operations, 2024\n\nThis SIPRI Fact Sheet examines recent developments and 10-year trends in multilateral peace operations, including data for 2024. The data replaces all multilateral peace operations data previously published by SIPRI.\n\n## Trends in World Military Expenditure, 2024 [...] The combined arms revenues of the world’s largest arms-producing and military services companies (the SIPRI Top 100) increased by 4.2 per cent in 2023 to reach $632 billion. The total arms revenues of the Top 100 grew by 19 per cent between 2015 and 2023.\n\n## Mapping the Spread of NewSpace Companies Developing, Testing, Producing or Marketing Missile-related Technology: A Pilot Study\n\nThis SIPRI Fact Sheet provides a summary of the results of a pilot study mapping the spread of NewSpace companies developing, testing, producing or marketing missile-related technology.\n\n## Trends in World Military Expenditure, 2023\n\nThis SIPRI Fact Sheet highlights trends in military expenditure for 2023 and over the decade 2014–23.\n\n## Trends in International Arms Transfers, 2023",
+          "score": 0.99963164,
+          "source": "tavily",
+          "domain": "www.sipri.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:sipri.org trends in world military expenditure 2024"
+        },
+        {
+          "title": "Rebalancing Military Spending Towards Achieving Sustainable ...",
+          "url": "https://www.sipri.org/publications/2025/policy-reports/rebalancing-military-spending-towards-achieving-sustainable-development",
+          "snippet": "# Rebalancing Military Spending Towards Achieving Sustainable Development\n\nDr Nan Tian  and Xiao Liang\n\nNovember 2025\n\nStockholm\n\nSIPRI\n\nDOWNLOAD FULL PUBLICATION\n\nAmid a deteriorating global security environment, world military expenditure reached US$2.7 trillion in 2024. This surge coincided with faltering progress on reaching the United Nations' Sustainable Development Goals. A state’s spending on the military can have substantial adverse impacts on its sustainable development—such as diverting resources from social expenditure, slowing economic growth, increasing inequality and contributing to climate change through greenhouse gas emissions. [...] To address these diverging trends and their consequences, the UN needs to revitalize its disarmament machinery to debate military spending’s impact on development. States should adopt a human-centred approach to security; that is, states must balance the security of the state with upholding their commitments to domestic and overseas development. In addition, civil society should mobilize public debate to advocate for a human-centred security that prioritizes sustainable development.\n\nTable of contents\n\nI. Rising global military expenditure and the lagging progress towards the Sustainable Development Goals: A path to a development crisis\n\nII. Military expenditure at the expense of sustainable development\n\nIII. Supporting sustainable development through a human-centred approach to security [...] Home\n Research\n  + Armament and disarmament\n    - Arms and military expenditure\n    - Dual–use and arms trade control\n    - Emerging military and security technologies\n    - EU Non-Proliferation and Disarmament Consortium\n    - Weapons of mass destruction\n  + Conflict, peace and security\n    - Africa\n    - Asia\n    - Europe\n    - Middle East and North Africa\n    - Peace operations and conflict management\n  + Peace and development\n    - Climate change and risk\n    - Environment of Peace\n    - Food, peace and security\n    - Governance and society\n    - Peacebuilding and resilience\n Databases\n Publications\n SIPRI Yearbook\n  + Yearbook 2025\n  + Yearbook 2024\n  + Yearbook archive\n  + Yearbook translations\n  + Yearbook summaries\n News and Events\n  + Past News and Events",
+          "score": 0.997285,
+          "source": "tavily",
+          "domain": "www.sipri.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:sipri.org trends in world military expenditure 2024"
+        },
+        {
+          "title": "Military expenditure | SIPRI",
+          "url": "https://www.sipri.org/research/armament-and-disarmament/arms-and-military-expenditure/military-expenditure",
+          "snippet": "Photo: Shutterstock\n\n### Unprecedented rise in global military expenditure as European and Middle East spending surges\n\n## Related commentary\n\nMilitary funding compromises could cast a long shadow over Syria’s future\n\n### Military funding compromises could cast a long shadow over Syria’s future\n\nPress conference by NATO Secretary General Mark Rutte following the 2025 NATO Summit in The Hague. Photo: NATO.\n\n### NATO’s new spending target: challenges and risks associated with a political signal\n\nImage: Shutterstock\n\n### NATO’s direct funding arrangements: Who decides and who pays?\n\n## Related publications\n\nRPP 2025 11 Milex SDGs_cover\nPreparing for a Fourth Year of War: Military Spending in Russia's Budget\nTrends in World Military Expenditure, 2024\n\n## Research staff [...] Home\n\n## Breadcrumb\n\n# Military expenditure\n\nPhoto: Shutterstock\n\nThe core work of the military expenditure project is to collect, analyse, process and publish data on military expenditure worldwide, and to monitor and analyse trends in military expenditure over time, looking at their economic, political and security drivers and their implications for global peace, security and development.\n\nThe military expenditure project is fundamentally data driven. At the heart of the project is SIPRI’s unique, freely available, Military Expenditure Database. The database is updated annually, both with new data for the most recent year and with revisions to past data to take account of new information and ensure consistency over time. [...] A second key aspect of the work of the military expenditure project is to study issues relating to transparency and accountability in military budgeting, spending and procurement. Such transparency is often quite weak, which can affect the reliability of data, but which more seriously can lead to wasteful and excessive spending, often unconnected to genuine security needs, and to widespread corruption.\n\n## Related news and events\n\nThe Security We Need: Rebalancing Military Spending for a Sustainable and Peaceful Future. Image: United Nations, 2025. \n\n### SIPRI contributes to global UN report on military expenditure\n\nThis year’s programme welcomed 23 participants from 19 countries.\n\n### SIPRI co-hosts 2025 Armament and Disarmament Summer School\n\nPhoto: Shutterstock",
+          "score": 0.9940428,
+          "source": "tavily",
+          "domain": "www.sipri.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:sipri.org trends in world military expenditure 2024"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

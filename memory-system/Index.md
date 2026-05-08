@@ -28,3 +28,14 @@ _Workspace-specific "Where-is" mappings._
 - **Audit Report**: `/root/.openclaw/workspace-cognitive-agent/reports/memory-mece/memory-mece-audit-2026-04-08.md`
 - **Fragment Archive Root**: `/root/.openclaw/workspace-cognitive-agent/memory/archive/merged-fragments`
 - **Shared Rollup**: `/root/.openclaw/shared-memory/memory-mece-rollup-2026-04-08.md`
+
+## I-LOCAL-2026-04-09-01 Auto-Dream v2 Closeout (cognitive-agent)
+- **Workspace**: `/root/.openclaw/workspace-cognitive-agent`
+- **Runner**: `python3 scripts/dream_v2.py`
+- **Script result**: `No logs found for today.`
+- **Source tier used**: `tier3-task-progression+tier4-task-graph`
+- **Closed-loop evidence**: `2026-04-09 01:31 CST | heartbeat | dinox-shared-knowledge-base | action=archived-report`
+- **Source report**: `/root/.openclaw/workspace-cognitive-agent/reports/memory-mece/memory-mece-audit-2026-04-08.md`
+- **Archived note_id**: `019d6e2a-49ca-7590-ad30-de9ea7b8d143`
+- **Local completion proof**: `/root/.openclaw/workspace-cognitive-agent/memory/dream-log.md`
+- **Shared write targets**: `/root/.openclaw/shared-memory/Procedural.md`；`/root/.openclaw/shared-memory/Index.md`

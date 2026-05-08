@@ -43,33 +43,36 @@ Add whatever helps you do your job. This is your cheat sheet.
 
 ## 微信文章阅读工具配置
 
-### 工具链
-- **Playwright** + Chromium（浏览器自动化）
-- **抓取脚本**: `wechat-scraper.js`
-- **工作流**: `workflows/wechat-reader-workflow.md`
+### 当前主入口
+- **全局技能**：`~/.openclaw/skills/wechat-reader/main.js`
+- **兼容入口 1**：`skills/wechat-reader/main.js`（已在当前 workspace 建软链）
+- **兼容入口 2**：`wechat-scraper.js`（当前 workspace 根目录包装器）
+- **工作流说明**：`workflows/wechat-reader-workflow.md`
 
 ### 快速使用
 ```bash
-# 抓取单篇文章
-node wechat-scraper.js "https://mp.weixin.qq.com/s/xxx"
+# 推荐：直接调用全局技能
+node ~/.openclaw/skills/wechat-reader/main.js read "https://mp.weixin.qq.com/s/xxx"
 
-# 完整分析（自动执行1234框架）
-# 发送链接给我即可
+# 兼容：旧路径仍可用
+node skills/wechat-reader/main.js read "https://mp.weixin.qq.com/s/xxx"
+node wechat-scraper.js read "https://mp.weixin.qq.com/s/xxx"
 ```
 
-### 安装状态
-- ✅ Playwright: 已安装
-- ✅ Chromium: 已安装 (v1208)
-- ✅ 依赖库: 已安装
-- ✅ 抓取脚本: 已配置
+### 当前策略
+- 主链路：`wechat-reader` 技能用 MicroMessenger UA 直取正文
+- `browser` / Playwright 仅作为排障兜底，不再是默认路径
+- 抓取内容默认落到 `~/.openclaw/skills/wechat-reader/wechat-extractor/output/`
 
-### 工作流步骤
-1. 链接识别 → 2. API尝试 → 3. 浏览器配置 → 4. 内容抓取 → 5. 1234分析 → 6. 结果输出
+### 已修复问题
+- ✅ `node skills/wechat-reader/main.js ...` 在当前 workspace 之前会报 `MODULE_NOT_FOUND`
+- ✅ 当前已补 `skills/wechat-reader -> ~/.openclaw/skills/wechat-reader` 软链
+- ✅ 当前已补 `wechat-scraper.js` 兼容包装器
 
 ### 注意事项
-- 微信有反爬机制，API方式常失败，浏览器自动化是可靠方案
-- 首次配置耗时约5分钟，后续抓取秒级响应
-- 抓取内容自动保存到 memory/ 目录
+- 优先走技能本体，不要默认走旧浏览器脚本方案
+- 若只需读正文，不要先尝试 browser 自动化
+- 若后续仍报路径错，先检查 `skills/wechat-reader` 软链是否存在
 
 ---
 

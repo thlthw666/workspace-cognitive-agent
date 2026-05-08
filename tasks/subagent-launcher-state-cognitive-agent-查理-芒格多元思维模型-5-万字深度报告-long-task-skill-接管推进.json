@@ -1,0 +1,414 @@
+{
+  "ok": true,
+  "launcher_version": "subagent-handoff-runner-v1",
+  "source": "queue",
+  "selected_title": "@cognitive-agent: 查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）",
+  "queue_path": "/root/.openclaw/workspace-cognitive-agent/tasks/QUEUE.md",
+  "runtime": "subagent",
+  "agent_id": "cognitive-agent",
+  "owner": {
+    "label": "@cognitive-agent",
+    "agent_id": "cognitive-agent",
+    "session_key": "agent:cognitive-agent:main",
+    "source": "queue_meta",
+    "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758"
+  },
+  "parent_session_key": "agent:cognitive-agent:main",
+  "parent_session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+  "launch_method": "chat.send",
+  "launch_requested": true,
+  "deliver": false,
+  "handoff_packet": {
+    "title": "@cognitive-agent: 查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）",
+    "runtime": "subagent",
+    "agent_id": "cognitive-agent",
+    "owner": {
+      "label": "@cognitive-agent",
+      "agent_id": "cognitive-agent",
+      "session_key": "agent:cognitive-agent:main",
+      "source": "queue_meta",
+      "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758"
+    },
+    "parent_session_key_hint": "agent:cognitive-agent:main",
+    "goal": "基于查理·芒格的关键讲话、书籍、访谈、股东会发言与高可信材料，完成一篇不少于 5 万字的深度报告，系统回答其多元思维模型的本质、形成路径、投资中的践行方式、本人如何阐述、普通人如何学习，以及如何与中国人特点和东方哲学结合以指导人生。",
+    "done": "主报告与来源清单完成并持续同步到飞书；正文达到 5 万字级别；关键论断尽量对应原始讲话/书籍/访谈或高可信交叉验证来源。",
+    "blocked": "若部分原始讲话全文或完整转录难以获得，则用多源交叉验证补齐，并明确标注证据等级与边界。",
+    "reply": "已通过长任务技能接管并开始推进；主报告与来源清单已创建固定飞书链接，后续在同一文档持续追加，不重复新建。主报告：https://www.feishu.cn/docx/VkRad9j70oXvbQxk1brczEEpnee 来源清单：https://www.feishu.cn/docx/LKt6dFVjgoYWGxxpTbDc5YmVnbg",
+    "handoff": "优先调用 deep-research 技能；第一阶段先建立讲话/书籍/访谈原始语料索引，再分四层推进：本质、形成、投资实践、东方哲学嵌入。写作采用先可读版后完整版 append 的飞书长文 SOP。",
+    "checkpoint": "下一检查点：形成研究问题树、首轮原始资料池、目录骨架，并向主文档写入可读版摘要。",
+    "delivery_template": "feishu_long_report_v1",
+    "return_to_main": "完成阶段性里程碑后，回主会话汇报新增证据、证据缺口、目录推进状态与飞书同步状态。",
+    "task_text": "目标：\n- 基于查理·芒格的关键讲话、书籍、访谈、股东会发言与高可信材料，完成一篇不少于 5 万字的深度报告，系统回答其多元思维模型的本质、形成路径、投资中的践行方式、本人如何阐述、普通人如何学习，以及如何与中国人特点和东方哲学结合以指导人生。\n\n约束：\n- 若部分原始讲话全文或完整转录难以获得，则用多源交叉验证补齐，并明确标注证据等级与边界。\n- 优先调用 deep-research 技能；第一阶段先建立讲话/书籍/访谈原始语料索引，再分四层推进：本质、形成、投资实践、东方哲学嵌入。写作采用先可读版后完整版 append 的飞书长文 SOP。\n\n交付模板：\n- 使用 `feishu_long_report_v1` 作为最终文档骨架，保持标题层级、章节顺序与 clean/audit 边界一致\n\n前台归属：\n- Owner: @cognitive-agent\n- Owner-Session: agent:cognitive-agent:main\n\n完成定义：\n- 主报告与来源清单完成并持续同步到飞书；正文达到 5 万字级别；关键论断尽量对应原始讲话/书籍/访谈或高可信交叉验证来源。\n\n输出要求：\n- 完成阶段性里程碑后，回主会话汇报新增证据、证据缺口、目录推进状态与飞书同步状态。\n\n检查点：\n- 下一检查点：形成研究问题树、首轮原始资料池、目录骨架，并向主文档写入可读版摘要。\n\n默认交付：\n- 该任务命中 report-doc-first；若结果是报告 / 盘点 / 复盘 / 长文，请优先写入飞书云文档并先回 doc_url\n- 可调用交付 runner：python3 skills/orchestration-frontdoor/scripts/subagent_delivery_plan.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --body-file '<result-markdown-path>' --summary '<summary>' --write-json '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-delivery-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'\n- 若已生成 doc_url，回主会话时先给链接，再补一句 1-3 行结果摘要\n\n里程碑播报：\n- 每次阶段切换时，立刻执行：python3 skills/orchestration-frontdoor/scripts/subagent_progress_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --milestone '<milestone>' --status in_progress --note '<note>' --write --progress-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --session-state 'SESSION-STATE.md'\n- 让 launcher-state.progress / progress-state / SESSION-STATE 明确反映当前里程碑\n- 若长时间停留在同一 milestone，heartbeat bridge 会在静默超过 900s 后继续同步当前阶段（不追加新 history）\n- progress 只负责播报阶段状态，不替代最终 closeout\n\n自动收口：\n- 当完成定义满足时，先执行：python3 skills/orchestration-frontdoor/scripts/subagent_closeout_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --write --closeout-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'\n- 让 queue 从 In Progress 自动收口到 Done，并把 child 最终结果写回 closeout state\n- 收口命令完成后，再回主会话汇报最终结果\n",
+    "delivery": {
+      "ok": true,
+      "delivery_version": "subagent-delivery-plan-v1",
+      "task_title": "@cognitive-agent: 查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）",
+      "goal": "基于查理·芒格的关键讲话、书籍、访谈、股东会发言与高可信材料，完成一篇不少于 5 万字的深度报告，系统回答其多元思维模型的本质、形成路径、投资中的践行方式、本人如何阐述、普通人如何学习，以及如何与中国人特点和东方哲学结合以指导人生。",
+      "delivery_kind": "feishu_doc_first",
+      "report_like": true,
+      "reason": "matched keyword: 报告",
+      "doc_title": "交付｜查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）",
+      "reply_contract": {
+        "prefer": "doc_url_first",
+        "fallback": "chat_excerpt"
+      },
+      "delivery_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-delivery-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+      "runner_command_template": "python3 skills/orchestration-frontdoor/scripts/subagent_delivery_plan.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --body-file '<result-markdown-path>' --summary '<summary>' --write-json '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-delivery-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'",
+      "chunk_size": 6000,
+      "chunk_count": 0,
+      "markdown": null,
+      "feishu_plan": null
+    },
+    "progress": {
+      "progress_version": "subagent-progress-runner-v1",
+      "progress_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+      "session_state_path": "SESSION-STATE.md",
+      "runner_command_template": "python3 skills/orchestration-frontdoor/scripts/subagent_progress_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --milestone '<milestone>' --status in_progress --note '<note>' --write --progress-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --session-state 'SESSION-STATE.md'",
+      "intra_milestone_broadcast": {
+        "policy_version": "subagent-intra-milestone-progress-v1",
+        "enabled": true,
+        "replay_via": "heartbeat_bridge",
+        "stale_after_seconds": 900,
+        "allowed_statuses": [
+          "in_progress"
+        ],
+        "history_mutation": "none"
+      }
+    },
+    "closeout": {
+      "launcher_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+      "closeout_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+      "session_state_path": "SESSION-STATE.md",
+      "runner_command": "python3 skills/orchestration-frontdoor/scripts/subagent_closeout_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --write --closeout-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'"
+    }
+  },
+  "launcher_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+  "delivery": {
+    "ok": true,
+    "delivery_version": "subagent-delivery-plan-v1",
+    "task_title": "@cognitive-agent: 查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）",
+    "goal": "基于查理·芒格的关键讲话、书籍、访谈、股东会发言与高可信材料，完成一篇不少于 5 万字的深度报告，系统回答其多元思维模型的本质、形成路径、投资中的践行方式、本人如何阐述、普通人如何学习，以及如何与中国人特点和东方哲学结合以指导人生。",
+    "delivery_kind": "feishu_doc_first",
+    "report_like": true,
+    "reason": "matched keyword: 报告",
+    "doc_title": "交付｜查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）",
+    "reply_contract": {
+      "prefer": "doc_url_first",
+      "fallback": "chat_excerpt"
+    },
+    "delivery_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-delivery-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "runner_command_template": "python3 skills/orchestration-frontdoor/scripts/subagent_delivery_plan.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --body-file '<result-markdown-path>' --summary '<summary>' --write-json '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-delivery-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'",
+    "chunk_size": 6000,
+    "chunk_count": 0,
+    "markdown": null,
+    "feishu_plan": null
+  },
+  "progress": {
+    "progress_version": "subagent-progress-runner-v1",
+    "progress_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "session_state_path": "/root/.openclaw/workspace-cognitive-agent/SESSION-STATE.md",
+    "runner_command_template": "python3 skills/orchestration-frontdoor/scripts/subagent_progress_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --milestone '<milestone>' --status in_progress --note '<note>' --write --progress-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --session-state '/root/.openclaw/workspace-cognitive-agent/SESSION-STATE.md'",
+    "updated_at": "2026-04-03T07:10:48.777155+08:00",
+    "current_milestone": "证据审计附录与来源映射回填",
+    "current_status": "completed",
+    "current_note": "已完成什么：在主报告追加第十一章“证据审计附录——核心命题、原始材料与写作边界”，把 clean 主线 / audit 扩展线、8 条核心命题与证据缺口集中落盘；同时在来源清单追加 v0.2“章节—来源映射与证据边界回填”，让主报告与来源索引重新对齐。正在做什么：下一轮应处理正文污染段并继续把总字数从约 4.69 万字推向 5 万字完成线。下一步是什么：优先清理主文档中的 Cursor 污染段，再补“中国直接语料分卷”或正文扩写。",
+    "history_count": 12,
+    "latest_event": {
+      "event_index": 12,
+      "milestone": "证据审计附录与来源映射回填",
+      "status": "completed",
+      "note": "已完成什么：在主报告追加第十一章“证据审计附录——核心命题、原始材料与写作边界”，把 clean 主线 / audit 扩展线、8 条核心命题与证据缺口集中落盘；同时在来源清单追加 v0.2“章节—来源映射与证据边界回填”，让主报告与来源索引重新对齐。正在做什么：下一轮应处理正文污染段并继续把总字数从约 4.69 万字推向 5 万字完成线。下一步是什么：优先清理主文档中的 Cursor 污染段，再补“中国直接语料分卷”或正文扩写。",
+      "updated_at": "2026-04-03T07:10:48.777155+08:00"
+    },
+    "history": [
+      {
+        "event_index": 1,
+        "milestone": "研究问题树与原始资料池",
+        "status": "in_progress",
+        "note": "已启动 deep-research 工作流，开始构建问题树、首轮原始语料索引与目录骨架。",
+        "updated_at": "2026-03-27T14:36:08.859245+08:00"
+      },
+      {
+        "event_index": 2,
+        "milestone": "正文扩写：本质篇与形成篇",
+        "status": "in_progress",
+        "note": "已完成问题树、首轮原始资料池、目录骨架，并将可读版摘要同步到主文档与来源索引文档；下一阶段进入本质篇和形成篇扩写。",
+        "updated_at": "2026-03-27T14:47:59.972914+08:00"
+      },
+      {
+        "event_index": 3,
+        "milestone": "正文扩写：本质篇与形成篇",
+        "status": "in_progress",
+        "note": "新 child session 接力，开始深度研究并撰写正文",
+        "updated_at": "2026-03-27T15:18:30.533620+08:00"
+      },
+      {
+        "event_index": 4,
+        "milestone": "本质篇：定义与三层结构",
+        "status": "in_progress",
+        "note": "已完成前言章节写入飞书，正在推进本质篇第一节：多元思维模型的定义与三层结构",
+        "updated_at": "2026-03-27T15:50:19.783240+08:00"
+      },
+      {
+        "event_index": 5,
+        "milestone": "形成篇：生平/教育/阅读/法律训练",
+        "status": "in_progress",
+        "note": "本质篇（定义+三层结构+关键模型+小结）已写入飞书，切换到形成篇：生平、教育、自学与法律训练",
+        "updated_at": "2026-03-27T15:54:31.126741+08:00"
+      },
+      {
+        "event_index": 6,
+        "milestone": "建立研究框架与原始资料池",
+        "status": "in_progress",
+        "note": "已进入深度研究阶段，先建立问题树、原始资料池与文档骨架，并准备同步首版可读摘要到飞书。",
+        "updated_at": "2026-03-27T15:55:09.073450+08:00"
+      },
+      {
+        "event_index": 7,
+        "milestone": "形成篇：与巴菲特合作后的方法跃迁",
+        "status": "in_progress",
+        "note": "形成篇（生平/教育/法律训练/律师生涯/奥马哈基因）已写入飞书，切换到：与巴菲特合作后的方法跃迁+投资实践篇",
+        "updated_at": "2026-03-27T15:57:06.992838+08:00"
+      },
+      {
+        "event_index": 8,
+        "milestone": "东方哲学映射：证据边界与双轨结构",
+        "status": "in_progress",
+        "note": "投资实践篇（护城河/逆向/集中/三大案例/晚年思想）已写入飞书，切换到：东方哲学映射与普通人学习路径",
+        "updated_at": "2026-03-27T16:00:55.378529+08:00"
+      },
+      {
+        "event_index": 9,
+        "milestone": "东方哲学映射：证据边界与双轨结构",
+        "status": "in_progress",
+        "note": "已清理第五章残留污染段，当前继续推进：东方哲学映射、普通人学习路径与现实意义收束",
+        "updated_at": "2026-03-27T16:15:37.142828+08:00"
+      },
+      {
+        "event_index": 10,
+        "milestone": "关键文档修复：第五章重复结构",
+        "status": "completed",
+        "note": "已删除第五章中部重复章标题与重复展开段，保留案例分析入口，结构更干净。已完成什么：修掉第五章一处明显重复结构；正在做什么：重写第八章后半段，建立芒格原意主线/东方哲学扩展线双轨结构；下一步是什么：补普通人训练路径与现实意义收束。",
+        "updated_at": "2026-03-27T16:21:07.965893+08:00"
+      },
+      {
+        "event_index": 11,
+        "milestone": "东方哲学映射：证据边界与双轨结构",
+        "status": "completed",
+        "note": "已完成什么：第八章后半段已整体重写，明确区分“芒格原意主线”与“东方哲学比较扩展线”，并补了儒、道、佛三组映射及误读边界；正在做什么：核对尾部新结构是否落稳，并确认第九章训练路径衔接自然；下一步是什么：继续回写普通人学习路径与避坑清单的完成态。",
+        "updated_at": "2026-03-27T16:24:24.436168+08:00"
+      },
+      {
+        "event_index": 12,
+        "milestone": "证据审计附录与来源映射回填",
+        "status": "completed",
+        "note": "已完成什么：在主报告追加第十一章“证据审计附录——核心命题、原始材料与写作边界”，把 clean 主线 / audit 扩展线、8 条核心命题与证据缺口集中落盘；同时在来源清单追加 v0.2“章节—来源映射与证据边界回填”，让主报告与来源索引重新对齐。正在做什么：下一轮应处理正文污染段并继续把总字数从约 4.69 万字推向 5 万字完成线。下一步是什么：优先清理主文档中的 Cursor 污染段，再补“中国直接语料分卷”或正文扩写。",
+        "updated_at": "2026-04-03T07:10:48.777155+08:00"
+      }
+    ],
+    "intra_milestone_broadcast": {
+      "policy_version": "subagent-intra-milestone-progress-v1",
+      "enabled": true,
+      "replay_via": "heartbeat_bridge",
+      "stale_after_seconds": 900,
+      "allowed_statuses": [
+        "in_progress"
+      ],
+      "history_mutation": "none"
+    }
+  },
+  "closeout": {
+    "launcher_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "closeout_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "session_state_path": "SESSION-STATE.md",
+    "runner_command": "python3 skills/orchestration-frontdoor/scripts/subagent_closeout_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --write --closeout-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'"
+  },
+  "spawn_message_preview": "/subagents spawn cognitive-agent 目标：\n- 基于查理·芒格的关键讲话、书籍、访谈、股东会发言与高可信材料，完成一篇不少于 5 万字的深度报告，系统回答其多元思维模型的本质、形成路径、投资中的践行方式、本人如何阐述、普通人如何学习，以及如何与中国人特点和东方哲学结合以指导人生。\n\n约束：\n- 若部分原始讲话全文或完整转录难以获得，则用多源交叉验证补齐，并明确标注证据等级与边界。\n- 优先调用 deep-research 技能；第一阶段先建立讲话/书籍/访谈原始语料索引，再分四层推进：本质、形成、投资实践、东方哲学嵌入。写作采用先可读版后完整版 append 的飞书长文 SOP。\n\n交付模板：\n- 使用 `feishu_long_report_v1` 作为最终文档骨架，保持标题层级、章节顺序与 clean/audit 边界一致\n\n前台归属：\n- Owner: @cognitive-agent\n- Owner-Session: agent:cognitive-agent:main\n\n完成定义：\n- 主报告与来源清单完成并持续同步到飞书；正文达到 5 万字级别；关键论断尽量对应原始讲话/书籍/访谈或高可信交叉验证来源。\n\n输出要求：\n- 完成阶段性里程碑后，回主会话汇报新增证据、证据缺口、目录推进状态与飞书同步状态。\n\n检查点：\n- 下一检查点：形成研究问题树、首轮原始资料池、目录骨架，并向主文档写入可读版摘要。\n\n默认交付：\n- 该任务命中 report-doc-first；若结果是报告 / 盘点 / 复盘 / 长文，请优先写入飞书云文档并先回 doc_url\n- 可调用交付 runner：python3 skills/orchestration-frontdoor/scripts/subagent_delivery_plan.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --body-file '<result-markdown-path>' --summary '<summary>' --write-json '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-delivery-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'\n- 若已生成 doc_url，回主会话时先给链接，再补一句 1-3 行结果摘要\n\n里程碑播报：\n- 每次阶段切换时，立刻执行：python3 skills/orchestration-frontdoor/scripts/subagent_progress_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --milestone '<milestone>' --status in_progress --note '<note>' --write --progress-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --session-state 'SESSION-STATE.md'\n- 让 launcher-state.progress / progress-state / SESSION-STATE 明确反映当前里程碑\n- 若长时间停留在同一 milestone，heartbeat bridge 会在静默超过 900s 后继续同步当前阶段（不追加新 history）\n- progress 只负责播报阶段状态，不替代最终 closeout\n\n自动收口：\n- 当完成定义满足时，先执行：python3 skills/orchestration-frontdoor/scripts/subagent_closeout_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --write --closeout-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'\n- 让 queue 从 In Progress 自动收口到 Done，并把 child 最终结果写回 closeout state\n- 收口命令完成后，再回主会话汇报最终结果\n",
+  "send_result": {
+    "runId": "5fe40909-127c-4f8a-aadb-946705ee05fc",
+    "status": "started"
+  },
+  "child_session_key": "agent:cognitive-agent:subagent:015bf9c2-3cd8-4e3d-9b9e-644ec54026c7",
+  "child_session_id": "5a6cd2fe-71a4-4332-b9e0-8b735715eb6b",
+  "child_visible": true,
+  "effects": {
+    "queue_updated": false,
+    "queue_transition": "In Progress -> In Progress",
+    "session_state_written": true,
+    "launcher_state_written": true
+  },
+  "task_ledger": {
+    "task_ledger_version": "task-ledger-v1",
+    "task_ledger_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-task-ledger-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "updated_at": "2026-04-03T07:10:51.369468+08:00",
+    "lifecycle_state": "in_progress",
+    "queue_state": "In Progress",
+    "current_milestone": "证据审计附录与来源映射回填",
+    "closeout_closed_out": false,
+    "visible_closeout_sent": false
+  },
+  "visible_broadcast": {
+    "broadcast_version": "subagent-visible-broadcast-v2",
+    "progress": {
+      "last_announced_event_index": 12,
+      "last_announced_at": "2026-04-03T07:10:51.369441+08:00",
+      "last_pending_count": 1,
+      "last_reply_mode": "assistant_note_only",
+      "last_owner_delivery_plan": {
+        "strategy": "owner_primary_with_reply_contract_fallback",
+        "owner_primary": true,
+        "owner": {
+          "label": "@cognitive-agent",
+          "agent_id": "cognitive-agent",
+          "session_key": "agent:cognitive-agent:main",
+          "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+          "source": "queue_meta"
+        },
+        "session_note_target": {
+          "session_key": "agent:cognitive-agent:main",
+          "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+          "source": "launcher-state"
+        },
+        "fallback_reply_target": {
+          "kind": null,
+          "session_event_id": null,
+          "external_message_id": null,
+          "source_kind": null,
+          "requires_external_relay": null
+        },
+        "reply_contract_mode": "assistant_note_only",
+        "requires_external_relay": false
+      },
+      "last_replay_mode": null,
+      "last_replay_reason": null,
+      "last_replay_elapsed_seconds": 0,
+      "last_replay_policy": null,
+      "last_signature": "progress:12:2026-04-03T07:10:48.777155+08:00",
+      "last_attempted_at": "2026-04-03T07:10:51.369468+08:00",
+      "last_mode": "chat-inject",
+      "last_message": "【进展同步】@cognitive-agent: 查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）\n- 前台 Owner：@cognitive-agent\n- 播报策略：Owner first（优先沿触发代理前台会话播报，必要时再做安全 relay）\n- 当前阶段：证据审计附录与来源映射回填\n- 阶段状态：completed\n- 本轮产出：已完成什么：在主报告追加第十一章“证据审计附录——核心命题、原始材料与写作边界”，把 clean 主线 / audit 扩展线、8 条核心命题与证据缺口集中落盘；同时在来源清单追加 v0.2“章节—来源映射与证据边界回填”，让主报告与来源索引重新对齐。正在做什么：下一轮应处理正文污染段并继续把总字数从约 4.69 万字推向 5 万字完成线。下一步是什么：优先清理主文档中的 Cursor 污染段，再补“中国直接语料分卷”或正文扩写。\n- 最终交付：默认优先写入飞书云文档，并先回 doc_url\n- 下一步：继续推进下一里程碑，完成后自动回执",
+      "last_sent": true,
+      "last_send_result": {
+        "ok": true,
+        "messageId": "7b08e9d2",
+        "delivery_scope": "session_note_only",
+        "reply_contract": {
+          "status": "error",
+          "mode": "assistant_note_only",
+          "reply_to_current": false,
+          "requires_external_relay": false,
+          "error": "[Errno 2] No such file or directory: '/root/.openclaw/agents/cognitive-agent/sessions/977f1b22-3e48-456a-9e87-2dc4c03e9758.jsonl'",
+          "instructions": [
+            "mixed-source reply contract 计算失败，已回退到 assistant note-only。"
+          ],
+          "owner_agent_id": "cognitive-agent",
+          "owner_label": "@cognitive-agent",
+          "visible_delivery_plan": {
+            "strategy": "owner_primary_with_reply_contract_fallback",
+            "owner_primary": true,
+            "owner": {
+              "label": "@cognitive-agent",
+              "agent_id": "cognitive-agent",
+              "session_key": "agent:cognitive-agent:main",
+              "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+              "source": "queue_meta"
+            },
+            "session_note_target": {
+              "session_key": "agent:cognitive-agent:main",
+              "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+              "source": "launcher-state"
+            },
+            "fallback_reply_target": {
+              "kind": null,
+              "session_event_id": null,
+              "external_message_id": null,
+              "source_kind": null,
+              "requires_external_relay": null
+            },
+            "reply_contract_mode": "assistant_note_only",
+            "requires_external_relay": false
+          }
+        },
+        "external_delivery": {
+          "ok": true,
+          "sent": false,
+          "reason": "no supported external target resolved from reply_contract",
+          "reply_contract_mode": "assistant_note_only",
+          "reply_contract_version": null,
+          "delivery_plan_strategy": "owner_primary_with_reply_contract_fallback",
+          "owner_primary": true
+        }
+      },
+      "last_error": null
+    },
+    "supervisor": {}
+  },
+  "supervisor": {
+    "supervisor_version": "subagent-orphan-supervisor-v1",
+    "updated_at": "2026-03-27T15:53:32.851441+08:00",
+    "decision": "resume",
+    "reason": "detected orphaned In Progress state: queue=In Progress, active_subagents=0, milestone incomplete",
+    "queue_path": "/root/.openclaw/workspace-cognitive-agent/tasks/QUEUE.md",
+    "queue_section": "In Progress",
+    "progress_source": "progress-state",
+    "progress_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "current_milestone": "本质篇：定义与三层结构",
+    "current_status": "in_progress",
+    "current_note": "已完成前言章节写入飞书，正在推进本质篇第一节：多元思维模型的定义与三层结构",
+    "current_run_id": "92fe09db-d9fd-4ada-b11d-28b519e531c3",
+    "current_child_session_key": "agent:cognitive-agent:subagent:f8ee011f-57a0-470a-b69d-7411c75eec0d",
+    "active_subagents": 0,
+    "orphaned": true,
+    "resume_count": 2,
+    "history": [
+      {
+        "checked_at": "2026-03-27T15:16:14.611972+08:00",
+        "decision": "resume",
+        "reason": "detected orphaned In Progress state: queue=In Progress, active_subagents=0, milestone incomplete",
+        "active_subagents": 0,
+        "current_milestone": "正文扩写：本质篇与形成篇",
+        "current_status": "in_progress",
+        "queue_section": "In Progress",
+        "resume_safety": "no obvious external side effects detected",
+        "resumed": {
+          "mode": "chat-send",
+          "send_result": {
+            "runId": "4501f3bb-7f0b-497a-8ebb-3a3a80246e7a",
+            "status": "started"
+          },
+          "child_session_key": "agent:cognitive-agent:subagent:f8ee011f-57a0-470a-b69d-7411c75eec0d",
+          "child_session_id": "2eed5998-361c-4069-9a69-57c761d69cb0",
+          "child_visible": true,
+          "parent_session_key": "agent:cognitive-agent:main",
+          "parent_session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+          "spawn_message_preview": "/subagents spawn cognitive-agent 目标：\n- 基于查理·芒格的关键讲话、书籍、访谈、股东会发言与高可信材料，完成一篇不少于 5 万字的深度报告，系统回答其多元思维模型的本质、形成路径、投资中的践行方式、本人如何阐述、普通人如何学习，以及如何与中国人特点和东方哲学结合以指导人生。\n\n约束：\n- 若部分原始讲话全文或完整转录难以获得，则用多源交叉验证补齐，并明确标注证据等级与边界。\n- 优先调用 deep-research 技能；第一阶段先建立讲话/书籍/访谈原始语料索引，再分四层推进：本质、形成、投资实践、东方哲学嵌入。写作采用先可读版后完整版 append 的飞书长文 SOP。\n\n交付模板：\n- 使用 `feishu_long_report_v1` 作为最终文档骨架，保持标题层级、章节顺序与 clean/audit 边界一致\n\n前台归属：\n- Owner: @cognitive-agent\n- Owner-Session: agent:cognitive-agent:main\n\n完成定义：\n- 主报告与来源清单完成并持续同步到飞书；正文达到 5 万字级别；关键论断尽量对应原始讲话/书籍/访谈或高可信交叉验证来源。\n\n输出要求：\n- 完成阶段性里程碑后，回主会话汇报新增证据、证据缺口、目录推进状态与飞书同步状态。\n\n检查点：\n- 下一检查点：形成研究问题树、首轮原始资料池、目录骨架，并向主文档写入可读版摘要。\n\n默认交付：\n- 该任务命中 report-doc-first；若结果是报告 / 盘点 / 复盘 / 长文，请优先写入飞书云文档并先回 doc_url\n- 可调用交付 runner：python3 skills/orchestration-frontdoor/scripts/subagent_delivery_plan.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --body-file '<result-markdown-path>' --summary '<summary>' --write-json '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-delivery-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'\n- 若已生成 doc_url，回主会话时先给链接，再补一句 1-3 行结果摘要\n\n里程碑播报：\n- 每次阶段切换时，立刻执行：python3 skills/orchestration-frontdoor/scripts/subagent_progress_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --milestone '<milestone>' --status in_progress --note '<note>' --write --progress-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --session-state 'SESSION-STATE.md'\n- 让 launcher-state.progress / progress-state / SESSION-STATE 明确反映当前里程碑\n- 若长时间停留在同一 milestone，heartbeat bridge 会在静默超过 900s 后继续同步当前阶段（不追加新 history）\n- progress 只负责播报阶段状态，不替代最终 closeout\n\n自动收口：\n- 当完成定义满足时，先执行：python3 skills/orchestration-frontdoor/scripts/subagent_closeout_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --write --closeout-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'\n- 让 queue 从 In Progress 自动收口到 Done，并把 child 最终结果写回 closeout state\n- 收口命令完成后，再回主会话汇报最终结果\n"
+        }
+      },
+      {
+        "checked_at": "2026-03-27T15:53:32.851441+08:00",
+        "decision": "resume",
+        "reason": "detected orphaned In Progress state: queue=In Progress, active_subagents=0, milestone incomplete",
+        "active_subagents": 0,
+        "current_milestone": "本质篇：定义与三层结构",
+        "current_status": "in_progress",
+        "queue_section": "In Progress",
+        "resume_safety": "no obvious external side effects detected",
+        "resumed": {
+          "mode": "chat-send",
+          "send_result": {
+            "runId": "5fe40909-127c-4f8a-aadb-946705ee05fc",
+            "status": "started"
+          },
+          "child_session_key": "agent:cognitive-agent:subagent:015bf9c2-3cd8-4e3d-9b9e-644ec54026c7",
+          "child_session_id": "5a6cd2fe-71a4-4332-b9e0-8b735715eb6b",
+          "child_visible": true,
+          "parent_session_key": "agent:cognitive-agent:main",
+          "parent_session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+          "spawn_message_preview": "/subagents spawn cognitive-agent 目标：\n- 基于查理·芒格的关键讲话、书籍、访谈、股东会发言与高可信材料，完成一篇不少于 5 万字的深度报告，系统回答其多元思维模型的本质、形成路径、投资中的践行方式、本人如何阐述、普通人如何学习，以及如何与中国人特点和东方哲学结合以指导人生。\n\n约束：\n- 若部分原始讲话全文或完整转录难以获得，则用多源交叉验证补齐，并明确标注证据等级与边界。\n- 优先调用 deep-research 技能；第一阶段先建立讲话/书籍/访谈原始语料索引，再分四层推进：本质、形成、投资实践、东方哲学嵌入。写作采用先可读版后完整版 append 的飞书长文 SOP。\n\n交付模板：\n- 使用 `feishu_long_report_v1` 作为最终文档骨架，保持标题层级、章节顺序与 clean/audit 边界一致\n\n前台归属：\n- Owner: @cognitive-agent\n- Owner-Session: agent:cognitive-agent:main\n\n完成定义：\n- 主报告与来源清单完成并持续同步到飞书；正文达到 5 万字级别；关键论断尽量对应原始讲话/书籍/访谈或高可信交叉验证来源。\n\n输出要求：\n- 完成阶段性里程碑后，回主会话汇报新增证据、证据缺口、目录推进状态与飞书同步状态。\n\n检查点：\n- 下一检查点：形成研究问题树、首轮原始资料池、目录骨架，并向主文档写入可读版摘要。\n\n默认交付：\n- 该任务命中 report-doc-first；若结果是报告 / 盘点 / 复盘 / 长文，请优先写入飞书云文档并先回 doc_url\n- 可调用交付 runner：python3 skills/orchestration-frontdoor/scripts/subagent_delivery_plan.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --body-file '<result-markdown-path>' --summary '<summary>' --write-json '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-delivery-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'\n- 若已生成 doc_url，回主会话时先给链接，再补一句 1-3 行结果摘要\n\n里程碑播报：\n- 每次阶段切换时，立刻执行：python3 skills/orchestration-frontdoor/scripts/subagent_progress_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --milestone '<milestone>' --status in_progress --note '<note>' --write --progress-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --session-state 'SESSION-STATE.md'\n- 让 launcher-state.progress / progress-state / SESSION-STATE 明确反映当前里程碑\n- 若长时间停留在同一 milestone，heartbeat bridge 会在静默超过 900s 后继续同步当前阶段（不追加新 history）\n- progress 只负责播报阶段状态，不替代最终 closeout\n\n自动收口：\n- 当完成定义满足时，先执行：python3 skills/orchestration-frontdoor/scripts/subagent_closeout_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --write --closeout-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json'\n- 让 queue 从 In Progress 自动收口到 Done，并把 child 最终结果写回 closeout state\n- 收口命令完成后，再回主会话汇报最终结果\n"
+        }
+      }
+    ]
+  },
+  "previous_child_session_key": "agent:cognitive-agent:subagent:f8ee011f-57a0-470a-b69d-7411c75eec0d",
+  "previous_child_session_id": "2eed5998-361c-4069-9a69-57c761d69cb0"
+}

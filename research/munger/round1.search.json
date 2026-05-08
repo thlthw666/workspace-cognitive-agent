@@ -1,0 +1,605 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 6,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-27T06:38:16.241Z",
+  "results": [
+    {
+      "query": "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf",
+      "researchGoal": "定位芒格关于多元思维模型的代表性演讲全文或高可信转录",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "lesson",
+        "elementary",
+        "worldly",
+        "wisdom",
+        "relates",
+        "investment",
+        "management",
+        "business",
+        "transcript",
+        "pdf"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.3333,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "A Lesson on Elementary Worldly Wisdom As It Relates To Investment Management & Business",
+          "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/",
+          "snippet": "A lesson in elementary worldly wisdom is a lecture by Charlie Munger on the art of business as a subdivision of the art of worldly wisdom. Full Transcript.",
+          "score": null,
+          "source": "bocha",
+          "domain": "fs.blog",
+          "matchedTokens": 11,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf"
+        },
+        {
+          "title": "Charles-Munger----A-Lesson-on-Elementary,-Worldly-Wisdom-As-It-Relates-To-Investment-Management- - 道客巴巴",
+          "url": "https://www.doc88.com/p-458271602265.html",
+          "snippet": "粉丝量:120 该文档贡献者很忙,什么也没留下。 下载此文档 相关 目录 笔记 书签 相关文档 暂无目录 点击鼠标右键菜单,创建目录 暂无笔记 选择文本,点击鼠标右键菜单,添加笔记 暂无书签 在左侧文档中,点击鼠标右键,添加书签 下载积分: 200 内容提示: 5/11/10 3:33 AMY Combinator: Elementary Worldly WisdomPage 1 of 33http://ycombinator.com/munger.htmlY Combinator: Elementary Worldly WisdomA Lesson on Elementary,Worldly Wisdom As ItRelates To InvestmentManagement & Business Charles Munger, USCBusiness School, 1994I'm going to play a minor trick on you today because the subject of my talk is the art of stockpicking as a subdivision of the art of worldly wisdom. That enables me to start talking aboutworldly wisdom—a much broader topic that interests me bec... 文档格式:PDF | 页数:33 | 浏览次数:11 | 5/11/10 3:33 AMY Combinator: Elementary Worldly WisdomPage 1 of 33http://ycombinator.com/munger.htmlY Combinator: Elementary W",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 10,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf"
+        },
+        {
+          "title": "A Lesson on Elementary, Worldly Wisdom – Making Memories Out Of Meaning",
+          "url": "https://www.42rulesforlife.com/a-lesson-on-elementary-worldly-wisdom/",
+          "snippet": "This speech was originally given by Charlie Munger at USC Business School in 1994. The full title of the talk is “”A Lesson on Elementary, Worldly Wisdom As It Relates To Investment Management & Business”. Speech Transcript I’m going to play a minor trick on you today because the subject of my talk is the art of stock picking as a subdivision of the art of worldly wisdom. That enables me to start talking about worldly wisdom—a much broader topic that interests me because I think all too little of it is delivered by modern educational systems, at least in an effective way. And therefore, the talk is sort of along the lines that some",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.42rulesforlife.com",
+          "matchedTokens": 11,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf"
+        },
+        {
+          "title": "Charles-Munger----A-Lesson-on-Elementary,-Worldly-Wisdom-As-It-Relates-To-Investment-Management- - 豆丁网",
+          "url": "https://www.docin.com/p-220102819.html",
+          "snippet": "5/11/103:33AMCombinator:ElementaryWorldlyWisdomPage33http://ycombinator.com/munger.",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.docin.com",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf"
+        },
+        {
+          "title": "MungersWorldlyWisdom - 道客巴巴",
+          "url": "https://www.doc88.com/p-989340862701.html",
+          "snippet": "下载积分: 800 内容提示: MungersWorldlyWisdom “A Lesson on Elementary, Worldly Wisdom As It Relates To Investment Management & Business”. Charles Munger USC Business School 1994 I'm going to play a minor trick on you today - because the subject of my talk is the art of stock picking as a subdivision of the art of worldly wisdom. That enables me to start talking about worldly wisdom - a much broader topic that interests me because I think all too little of it is delivered by modern educational systems, at least in an effecti... 文档格式:PDF | 页数:75 | 浏览次数:2 | MungersWorldlyWisdom “A Lesson on Elementary, Worldly Wisdom As It Relates To Investment Management & Business”. Charles Munger USC Business School 1994 I'm going to play a minor trick on you today - because the subject of my talk is the art of sto",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 10,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf"
+        },
+        {
+          "title": "芒格在南加州大学马歇尔商学院的演讲 - 豆丁网",
+          "url": "https://www.docin.com/p-97102922.html",
+          "snippet": "芒格在南加州大学马歇尔商学院的演讲: Mungers Worldly Wisdom “A Lesson on Elementary, Worldly Wisdom As It Relates To Investment Management & Business”. Charles Munger USC Business School 1994 I ́m going to play a minor trick on you today ?",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.docin.com",
+          "matchedTokens": 9,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "Charlie Munger \"The Psychology of Human Misjudgment\" transcript",
+      "researchGoal": "定位误判心理学演讲全文，用于理解其多学科框架与人性分析",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "the",
+        "psychology",
+        "human",
+        "misjudgment",
+        "transcript",
+        "定位误判心理学演讲全文",
+        "用于理解其多学科框架与人性分析"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "Charlie Munger \"The Psychology of Human Misjudgment\" transcript"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.3333,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Psychology of Human Misjudgment (Transcript) by Charlie Munger",
+          "url": "https://fs.blog/great-talks/psychology-human-misjudgment/",
+          "snippet": "In The Psychology of Human Misjudgment, Charlie Munger explains why we behave the way we do. This is a transcript of the fully updated talk.",
+          "score": null,
+          "source": "bocha",
+          "domain": "fs.blog",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"The Psychology of Human Misjudgment\" transcript"
+        },
+        {
+          "title": "Charlie Munger- The psychology of human misjudgment - 道客巴巴",
+          "url": "https://www.doc88.com/p-304514682032.html",
+          "snippet": "下载积分: 400 内容提示: CHARLIE MUNGER ON THE PSYCHOLOGY OF HUMAN MISJUDGMENT Speech at Harvard Law School (date unknown) For an article about this speech, see Munger on Human Misjudgments Click here if you wish to hear the 80-minute speech. Moderator: ...and they discovered extreme, obvious irrationality in many areas of the economy that they looked at. And they were a little bit troubled because nothing that they had learned in graduate school explained these patterns. Now I would hope that Mr. Munger spends a little bit more t... 文档格式:PDF | 页数:21 | 浏览次数:16 | CHARLIE MUNGER ON THE PSYCHOLOGY OF HUMAN MISJUDGMENT Speech at Harvard Law School (date unknown) For an article about this speech, see Munger on Human Misjudgments Click here if you wish to hear the 80-minute speech. Moderator: ...and they",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"The Psychology of Human Misjudgment\" transcript"
+        },
+        {
+          "title": "在科研中有哪些常见的错误思想?_知乎",
+          "url": "https://www.zhihu.com/question/388024497/answer/2808531622",
+          "snippet": "无意中拜读了 Charlie Munger 名为“人类误判心理学” (The Psychology of Human Misjudgment) 的著名演讲,给我很大冲击。演讲中,他列出了“人类误判的 24 个标准原因”。作为一个日常处理稿件的专业人士,我本能地开始思考 Munger 演讲中涉及的概念是否可以用在科研上。于是就有了现在这篇文章,我将简述搞科研时研究人员应该避免的三个错误。 首先简单介绍一下 Charlie Munger。他是一位美国商人、慈善家,目前在投资公司 Berkshire Hathaway 担任副董一职。因其发表的“人类误判心理学”演讲为人熟知。 我看的这段演讲中,Munger 列出了一些容易产生错误结论的逻辑思维漏洞,也就是他所说的误判。他用误判理论来解释我们生活中的诸多现象,比如,飞机为什么坠机、是什么让人们留在一段糟糕的婚姻中等。他甚至还拿心理学家 B.F. Skinner 举例,称其为“手握锤子的人”,尽管 B.F. Skinner 在学术上展露出过人智慧,但在处事上却不懂变通,只会用同一种方法处理问题。 在看这段演讲稿时,不禁会把这些误判和个人生活、身边的人联系起来。比如你暑假回家时,家里每个人都觉得你胖了或者瘦了,你自己却没感觉,这就是典型的对比效应。如果真像 Munger 所说,B.F. Skinner 这样的研究人员也会产生误判,那如今各领域的研究人员很可能也面临的同样的问题,造成各种失误。 事实上,过去十年中许多已发表的研究都出现了不可重复的问题。撇开刻意的道德违规不谈,问题到底出在哪?我带着这个问题再次回顾 Munger 的演讲,希望把误判和科研联系起来。 经过观察和思考,我还真的找到一些相似之处,能把误判理论运用到研究人员身上。衷心希望以下论点能让你在进行研究时更加谨慎,避免一些不必要的错误,同时对你的个人生活和职业生涯都能有点帮",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.zhihu.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": true,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"The Psychology of Human Misjudgment\" transcript"
+        },
+        {
+          "title": "The Psychology of Human Misjudgement – Classic Charlie Munger Full Speech (08/09/2018)  WallStreetWindow.com",
+          "url": "https://wallstreetwindow.com/2018/08/the-psychology-of-human-misjudgement-classic-charlie-munger-full-speech-08-09-2018/",
+          "snippet": "The Psychology of Human Misjudgement – Classic Charlie Munger Full Speech (08/09/2018) Audio of the often referred to speech by Charlie Munger on the psychology of human misjudgement given to an",
+          "score": null,
+          "source": "bocha",
+          "domain": "wallstreetwindow.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "Charlie Munger \"The Psychology of Human Misjudgment\" transcript"
+        },
+        {
+          "title": "Human Misjudgment Revisited  MOI Global",
+          "url": "https://moiglobal.com/human-misjudgment/",
+          "snippet": "This series on human misjudgment is authored by Philip Ordway. Phil originally shared his insights in a talk at The Zurich Project . Preface: Phil Ordway on “Human Misjudgment Revisited” “I’ve been wrimated it. And never a year passes but I get some surprise that pushes my limit a little farther.” –Charlie Munger Incentive-Caused Bias and Agency Costs “Human nature causes this terrible abuse. Many of the  you would be glad to have marry into your family compared to what you’re otherwise going to get.” –Charlie Munger Consistency and Commitment Tendency “The human mind is a lot like the human egg, and the huma, it shuts down so the next one can’t get in. The human mind has a big tendency of the same sort.” –Charlie Munger Simple Psychological Denial “The reality is too painful to bear, so y",
+          "score": null,
+          "source": "bocha",
+          "domain": "moiglobal.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "Charlie Munger \"The Psychology of Human Misjudgment\" transcript"
+        },
+        {
+          "title": " The Psychology of Human Misjudgment - 道客巴巴 ",
+          "url": "https://www.doc88.com/p-11661341198510.html",
+          "snippet": "粉丝量:0 该文档贡献者很忙,什么也没留下。 下载此文档 相关 目录 笔记 书签 暂无目录 点击鼠标右键菜单,创建目录 暂无笔记 选择文本,点击鼠标右键菜单,添加笔记 暂无书签 在左侧文档中,点击鼠标右键,添加书签 下载积分: 500 内容提示: The RevisedPsychology ofHumanMisjudgment, byCharlie MungerThe Psychology of",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "Charlie Munger \"The Psychology of Human Misjudgment\" transcript"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf",
+      "researchGoal": "定位《穷查理宝典》相关目录、演讲、文章与引用来源",
+      "category": "general",
+      "intentTokens": [
+        "poor",
+        "charlie",
+        "almanack",
+        "munger",
+        "speeches",
+        "essays",
+        "pdf",
+        "定位《穷查理宝典》相关目录、演讲、文章与引用来源"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.3333,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Review of Poor Charlie’s Almanack– Abridged Version - 道客巴巴",
+          "url": "https://www.doc88.com/p-9495293733306.html",
+          "snippet": "下载积分: 3000 内容提示: Review of Poor Charlie’s Almanack– Abridged Version I was given a gift of Poor Charlie’s Almanack in late 2005. The book is a compilation of speeches that were given by Charlie Munger– long-time investment partner of Warren Buffett. I provide this review of the ideas that I learned from the book. This book was written in the spirit of Poor Richard’s Almanack Benjamin Franklin’s timeless advice. If you desire to learn from one of the most successful investors of all-time, there are some insigh... 文档格式:PDF | 页数:1 | 浏览次数:7 | Review of Poor Charlie’s Almanack– Abridged Version I was given a gift of Poor Charlie’s Almanack in late 2005. The book is a compilation of speeches that were given by Charlie Munger– long-time investment partner of Warren Buffett. I provide this review",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf"
+        },
+        {
+          "title": "Poor Charlie's Almanack Book Summary by Charles T. Munger",
+          "url": "https://www.allencheng.com/poor-charlies-almanack-charlie-munger-book-summary-pdf/",
+          "snippet": "1-Page Summary 1-Page Book Summary of Poor Charlie's Almanack Charlie Munger is Warren Buffett’s long-time partner at Berkshire Hathaway. Content to being the lesser known of the two, Munger is no less impressive. Bill Gates says that Charlie Munger “is truly the broadest thinker I have ever encountered,” and Buffett calls him the ideal partner who is “both smarter and wiser.” Poor Charlie’s Almanack is a collection of Charlie Munger’s best advice given over 30 years, in the form of 11 speeches given as commencement addresses and roundtable talks. He covers a wide range of topics, including rationality and decision making, investing, and how to live a good life. Rationality and Decision Making When asked to describe himself in one word, Charlie Munger chose “rational.” He knows he’s subjec",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.allencheng.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf"
+        },
+        {
+          "title": "穷查理宝典  Poor Charlie's Almanack by Charles T. Munger mobi epub azw3 pdf 英文电子书下载  力哥爱英语",
+          "url": "https://ienglish521.com/2484.html",
+          "snippet": "https://ienglish521.com/2484.html Poor Charlie's Almanack contains the wit and wisdom of Charlie Munger: his talks, lectures and public commentary. And, it has been written and compiled with both Charlie Munger and Warren Buffett's encouragement and cooperation. So pull up your favorite reading chair and enjoy the unique humor, wit and insight that Charlie Munger brings to the world of business, investing and life itself. With Charlie himself as your guide, you are about to embark on an extraordinary journey toward better investment, decision making, and thinking about the world and life in general. Charlie's unique worldview, what he calls a 'multidisciplinary' approach, is a self-developed model for clear and simple thinking while being far from simplistic itself. Throughout the book, Ch",
+          "score": null,
+          "source": "bocha",
+          "domain": "ienglish521.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf"
+        },
+        {
+          "title": "Poor Charlie's Almanack-0002_知乎",
+          "url": "https://zhuanlan.zhihu.com/p/348415808",
+          "snippet": "We open with a \"portrait\" biography that chronicles Charlie's progress from a modest Omaha childhood to prodigious financial success. New to the second edition, Charlie then offers us his reflections on aging, inspired by Cicero's Discourse of Old Age. Next, we summarize the Munger approach to life, learning, decision making, and investing. This section details both Charlie's unconventional way of thinking and his extraordinary work ethic —the twin fonts of his amazing success. Our \"Mungerism: Charlie Unscripted \" section presents a collection of the trenchant remarks he has made at past Berkshire Hathaway and Wesco Financial annual meeting. In the balance of the book, Charlie speaks to his audience via speeches and talks he gave over a twenty-year period. In this expanded third edition of",
+          "score": null,
+          "source": "bocha",
+          "domain": "zhuanlan.zhihu.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": true,
+          "finalScore": 0.8333,
+          "subQuery": "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf"
+        },
+        {
+          "title": "Poor Charlie's Almanack-0001_知乎",
+          "url": "https://zhuanlan.zhihu.com/p/347792633",
+          "snippet": "Introduction You are about to embark on an extraordinary journey toward better investing and decision making. You may also arrive at a better understanding of life as well, all thanks to the wit, wisdom, speeches, and writings of Charlie Munger—this generation's answer to Benjamin Franklin. Charlie's unique worldview, what he calls his \"multidisplinary\" approach, is a self-developed model for clear and simple thinking—yet this concepts and model are anything but simplistic. Notice how well Charlie's thinking stands the test of time: The earliest talk in this collection is almost twenty years old, yet it is as relevant today as the day he first delivered it. As you will soon discover, Charlie's observations and conclusions are based on fundamental human nature, basic truths, and core princi",
+          "score": null,
+          "source": "bocha",
+          "domain": "zhuanlan.zhihu.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": true,
+          "finalScore": 0.8333,
+          "subQuery": "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf"
+        },
+        {
+          "title": "英文原版 穷查理宝典 查理芒格智慧箴言 巴菲特导师 电子书 PDF-Taobao",
+          "url": "https://www.taobao.com/list/item/732416140095.htm",
+          "snippet": "|    评价 数量 加入购物车 查看详情并购买 店铺信息 ISBN编号 : 20230715 书名 : Poor Charlie's Almanack 作者 : CHARLES T MUNGER 出版社名称 : TT 更多 好评率 淘宝商品的好评率及分布是由用户真实购买后的历史评价数据计算得到。 好评 累计评价 视频/图片 ( 0 ) 追评 ( 0 ) 好评 ( 2 ) 差评 ( 0 )",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.taobao.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021",
+      "researchGoal": "定位近年 Daily Journal 股东会问答转录，提取其晚年对投资、人生和思维方法的表述",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "daily",
+        "journal",
+        "annual",
+        "meeting",
+        "transcript",
+        "定位近年",
+        "股东会问答转录",
+        "提取其晚年对投资、人生和思维方法的表述"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": [
+          {
+            "subQuery": "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021",
+            "reason": "grok_error:Grok HTTP 429 (model: grok-4-1-fast-non-reasoning): <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no- -> bocha_low_relevance:0.4167 -> searx_low_relevance:0.3333"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Charlie Munger Q&A // 2023 Daily Journal Annual Meeting (Full ...",
+          "url": "https://marcellus.in/story/charlie-munger-qa-2023-daily-journal-annual-meeting-full-transcript/",
+          "snippet": "The two nonagenarians at Berkshire enlighten us with life rules that go beyond investing and hence this second feature. This is a transcript of a 2.5hr long interview (you can catch the whole thing on youtube) of Charlie Munger who served as the Chairman of Daily Journal corporation for decades before he stepped down last year. In his usual blunt style, Munger speaks his mind about various issues ranging from economic moats to cryptos to ChatGPT to the importance of rationality in life. The clarity of thought at the age of 99 is incredible indeed. [...] Client Exclusive Content  \n\n  Others  \n\n   Client Exclusive Content Three Longs & Three Shorts Blogs Videos Media Centre\n\n   Resources\n\n    Support Resources Online Access Guide Marcellus’ Forms UPI Payment\n\n    Disclosure document GIFT City Disclosure PMS Fees Calculator\n   Team\n\n  + \n       Investment Advisory Services\n  + Subscribe\n  + Connect\n  + Login\n\nLong Mar 05, 2023 . 7 MIN READ\n\n# Charlie Munger Q&A // 2023 Daily Journal Annual Meeting (Full Transcript)\n\nAuthor: Kevin Carpenter  \n Source: Kingswell ( [...] On geopolitics and investing in the context of his stake in Jack Ma’s Alibaba and why China is still a good investment destination :  \n “It was a very interesting thing. Jack Ma was a dominant capitalist in Alibaba and, one day, he got up and made a public speech where he basically said the Communist Party is full of malarkey. They don’t know their ass from their elbow and they’re no damn good and I’m smart. And, of course, the Communist Party didn’t particularly like his speech and pretty soon he just sort of disappeared from view for months on end and now he’s out of [Alibaba]. He was pretty stupid. It’s like poking a bear in the nose with a sharp stick. It’s not smart and Jack Ma got way out of line by popping off the way he did to the Chinese government. Of course, it hurt Alibaba.",
+          "score": 0.84918517,
+          "source": "tavily",
+          "domain": "marcellus.in",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021"
+        },
+        {
+          "title": "Verbatim transcript of Charlie Munger's 2023 shareholders' meeting ...",
+          "url": "https://www.facebook.com/groups/granitefirm/posts/1350926079272587/",
+          "snippet": "Verbatim Transcript of Shareholders' Meeting\n\nThe following web link is the verbatim transcript of Charlie Munger’s 2023 shareholders’ meeting in the Daily Journal (ticker: DJCO). The original manuscript is from Sina. Since the shareholders’ meeting is very long, the text in the Chinese version (in Simplified Chinese) has been abridged and excerpts, while the English version has not been abridged, and the content is very worth reading.\n\n#DJCO\n\nLike\n\nComment\n\nShare\n\nSee more on Facebook\n\nSee more on Facebook\n\nEmail or phone number\n\n \n\nPassword\n\n \n\nLog In\n\nForgot password?\n\nor\n\nCreate new account [...] 林子揚的美股長期投資(Andy Lin's US Stocks Long-term Investment) | Verbatim transcript of Charlie Munger's 2023 shareholders’ meeting in the Daily Journal | Facebook\n\nLog In\n\nLog In\n\nForgot Account?\n\n · \n\nJoin\n\nAndy Lin\n\n · \n\nAdmin\n\n · March 10, 2025 · \n\nVerbatim transcript of Charlie Munger's 2023 shareholders’ meeting in the Daily Journal\n\nNote: Please check \"Key points from Munger Daily Journal’s 10 years of shareholder meetings\" if you are interested in Munger's all shareholders meeting insights at Daily Journal.\n\nVerbatim Transcript of Shareholders' Meeting",
+          "score": 0.8088086,
+          "source": "tavily",
+          "domain": "www.facebook.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021"
+        },
+        {
+          "title": "Charlie Munger speaks at 2023 Daily Journal Shareholders Meeting",
+          "url": "https://www.granitefirm.com/blog/us/2023/02/17/charlie-munger-2023-djco/",
+          "snippet": "## Verbatim Transcript of Shareholders’ Meeting\n\nThe following web link is the verbatim transcript of Charlie Munger’s 2023 shareholders’ meeting in the Daily Journal (ticker: DJCO). The original manuscript is from Sina. Since the shareholders’ meeting is very long, the text in the Chinese version (in Simplified Chinese) has been abridged and excerpts, while the English version has not been abridged, and the content is very worth reading.\n\nCharlie Munger \n\n## Relative articles\n\nDisclaimer\n\nAndy Lin\n\nStock Investment Books Published  \nEnglish Blog  \nEnglish Simple Bio  \nEnglish Website  \nFacebook  \nTwitter Account  \nLinkedIn Account  \n股票投資著作書籍  \n中文部落格  \n中文簡歷  \n中文網站  \n臉書  \n推特帳號  \n領英帳號\n\n## Author: Andy Lin [...] Andy Lin's Long-term Stock Investment Blog\n\nAndy Lin's US Growth Stocks Long-term Investment\n\n# Charlie Munger speaks at 2023 Daily Journal Shareholders Meeting\n\nCharlie Munger\n\nNote: Please check “Key points from Munger Daily Journal’s 10 years of shareholder meetings” if you are interested in Munger’s all shareholders meeting insights at Daily Journal.\n\nTable of Contents\n\n## Verbatim Transcript of Shareholders’ Meeting [...] ## Author: Andy Lin\n\nStock Investment Books Published\nEnglish Blog\nEnglish Simple Bio\nEnglish Website\nFacebook\nTwitter Account\nLinkedIn Account\n股票投資著作書籍\n中文部落格\n中文簡歷\n中文網站\n臉書\n推特帳號\n領英帳號 View all posts by Andy Lin\n\n## Post navigation\n\n## Month\n\nFebruary 2023\n\n| M | T | W | T | F | S | S |\n ---  ---  --- \n|  | | 1 | 2 | 3 | 4 | 5 |\n| 6 | 7 | 8 | 9 | 10 | 11 | 12 |\n| 13 | 14 | 15 | 16 | 17 | 18 | 19 |\n| 20 | 21 | 22 | 23 | 24 | 25 | 26 |\n| 27 | 28 |  | | | | |\n\n## Category\n\n## Latest Post\n\n## Latest Reply\n\nDisclaimer: The content of this site is for reference only, this site has no interest in the company mentioned, investors please judge by yourself.",
+          "score": 0.79293,
+          "source": "tavily",
+          "domain": "www.granitefirm.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021"
+        },
+        {
+          "title": "[Transcript] Charlie Munger speaks at the Daily Journal Corporation ...",
+          "url": "https://steadycompounding.com/transcript/djco23/",
+          "snippet": "I made one better investment. You know what it was? We paid an executive recruiter to get us an employee, he came out with [indiscernible]. The return that [indiscernible] has made us compared to the amount we paid the executive recruiter. That was our best investment at Berkshire [indiscernible] recruiting for him to get [indiscernible]. But again, only happened once.\n\nRebecca Quick\n\nNow that’s quite an investment too. Charlie, I just want to thank you for all your time today.\n\nCharles Munger\n\nAll right. We’re all through, I guess.\n\nRebecca Quick\n\nAnd being so generous.\n\nCharles Munger\n\nI guess our meeting is over.\n\nRebecca Quick\n\nAnd we’ll turn it back over to Charlie and Steve.\n\nCharles Munger [...] # [Transcript] Charlie Munger speaks at the Daily Journal Corporation Annual Shareholders Meeting 2023 - Steady Compounding\nImage 1: ...\n\nImage 2\n\n   Articles\n   About\n   Newsletter\n   Resources\n   Log In\n\n plan. What are the investment options for the people at work? 0. It’s all index funds.\n\nRebecca Quick\n\nAnd if you were…\n\nCharles Munger\n\nWhat percentage of American 401(k)s have our plan, index funds required? About 0. Am I right or am I wrong? Of course, I’m right. It’s a logical thing to do.\n\nRebecca Quick\n\nOkay so percent worth [ 2 and 20 ].\n\nCharles Munger [...] And when I was young, I didn’t realize that same system applied to what happens in capitalism to all of businesses. They’re all on their way to dying is the answer. So other things can replace them and live. And causes some remarkable death. Imagine having Kodak die. It was one of the great trademarks of the world. There was nobody who didn’t use film. They dominated film, they knew more about the camera film than anybody else on earth. And of course, the whole dam business went to zero and look at Xerox’s [Indiscernible] the world, it’s just a pale of shrink. It’s nothing a bird that it once was.",
+          "score": 0.7769112,
+          "source": "tavily",
+          "domain": "steadycompounding.com",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021"
+        },
+        {
+          "title": "Charlie Munger Daily Journal Annual Meeting 2023 Video ...",
+          "url": "https://www.mymoneyblog.com/charlie-munger-daily-journal-annual-meeting-2023-video-transcript-highlights.html",
+          "snippet": "My Money Blog\n\n# Charlie Munger Daily Journal Annual Meeting 2023 Video, Transcript, and Highlights\n\nCharlie Munger is now 99 years old and still answering blind questions on the fly at the 2023 Daily Journal Annual Shareholder Meeting. CNBC has posted the full 2+ hour interview with Becky Quick on YouTube. You’ll miss out on his snarky tone, but you may prefer to read the transcript, kindly provided at Steady Compounding (looks to be computer-generated… psst – the name is Rick Guerin!).\n\nMunger remains refreshing in that he doesn’t filter everything into bland nothingness. He’s not afraid to offend with his opinions. I’ve included a few of my personal highlights below.\n\nOnly 5% of money managers have the skill required to consistently beat the index averages after costs. [...] There should be way more self-insurance in life. There’s a lot of waste. You’re paying when you buy insurance for the other fellows frauds, and there’s a lot of fraud in life. And you can afford to take the risk yourself and not fool around with claims and this and that and commissions and time. Of course, you self insure, it’s simpler and so forth.\n\nThink of what I’ve saved in my life. I narrowed it. I don’t care. I never carried — never. I think once — but with one exception, I never carried collision insurance on a car. And once I got rich, I stopped carrying fire insurance on houses. I just self insure.\n\nPast years:\n\n### Comments\n\nDid I read that correctly? I never carried collision insurance on a car?\n\nWhat’s the rationale? [...] Charles Munger is a billionaire, but rarely ever gambles in a casino or at a sports book. In terms of percent of net worth, Munger has bet the equivalent of the average person betting less than 5 bucks in their entire life.\n\nQ: How do you feel about the gambling that took place at the Super Bowl and surrounding that and the legalized gambling taking place in this country at this point?",
+          "score": 0.76659125,
+          "source": "tavily",
+          "domain": "www.mymoneyblog.com",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021"
+        },
+        {
+          "title": "Charlie Munger Archive - Worldly Partners",
+          "url": "https://worldlypartners.com/charlie-munger-archive/",
+          "snippet": "2020 Daily Journal Corp Annual Meeting, Transcript of Charlie Munger’s Remarks (Transcript | Video)\n 2021 Daily Journal Corp Annual Meeting, Transcript of Charlie Munger’s Remarks (Transcript | Video)\n 2022 Daily Journal Corp Annual Meeting, Transcript of Charlie Munger’s Remarks (Transcript | Video)\n 2023 Daily Journal Corp Annual Meeting, Transcript of Charlie Munger’s Remarks (Transcript | Video | Audio) [...] DJCO Annual Meetings Transcripts and Notes [...] 2021 Interview with Charlie Munger and Warren Buffett\n 2021 Founders Podcast Episode on Damn Right: Behind the Scenes with Berkshire Hathaway Billionaire Charlie Munger by Janet Lowe\n 2022 Singleton Prize for CEO Excellence: Charlie Munger in Conversation with Todd Combs (Transcript | Video)\n 2023 Charlie Munger Podcast Interview on Acquired\n 2022 (released 2023) Charlie Munger Podcast Interview on Invest Like the Best (Transcript | Audio)\n 2023 Charlie Munger’s Final Interview with CNBC’s Becky Quick\n 2023 Founders Podcast Episode on the New Poor Charlie’s Almanack\n 2023 Founders Podcast Episode on David Senra’s notes from his dinner with Charlie Munger",
+          "score": 0.7576693,
+          "source": "tavily",
+          "domain": "worldlypartners.com",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting",
+      "researchGoal": "定位芒格访谈和伯克希尔股东会中直接谈及 latticework of models 的表达",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "interview",
+        "transcript",
+        "latticework",
+        "mental",
+        "models",
+        "berkshire",
+        "annual",
+        "meeting",
+        "定位芒格访谈和伯克希尔股东会中直接谈及",
+        "的表达"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Berkshire Hathaway Annual Meeting Q - 道客巴巴",
+          "url": "https://www.doc88.com/p-9079793286862.html",
+          "snippet": "下载积分: 3000 内容提示: Berkshire Hathaway Annual Meeting May 3, 2008 (Notes taken by Professor David Kass and Professor Susan White, Finance Department, University of Maryland) A one hour humorous film was shown which featured a Charlie Munger (CM) cartoon character running for President on the “Financial Independence” Party ticket. Walter Cronkite (cartoon character) reported that CM was far ahead of the other three major candidates (cartoon characters of Barack Obama, Hillary Clinton, and John McCain) in the latest po... 文档格式:DOC | 页数:12 | 浏览次数:4 | Berkshire Hathaway Annual Meeting May 3, 2008 (Notes taken by Professor David Kass and Professor Susan White, Finance Department, University of Maryland) A one hour humorous film was shown which featured a Charlie Munger (CM) cartoon character runni",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting"
+        },
+        {
+          "title": "Charlie Munger’s Mental Models - The Daily Reckoning",
+          "url": "https://dailyreckoning.com/charlie-mungers-mental-models/",
+          "snippet": "Charlie Munger, Berkshire Hathaway’s late Vice Chairman and Warren Buffett’s longtime bosom buddy, achieved legendary status in investing circles. But Munger’s genius doesn’t rest in poring over",
+          "score": null,
+          "source": "bocha",
+          "domain": "dailyreckoning.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting"
+        },
+        {
+          "title": "与Charlie Munger的炉边谈话 (2014) - 金融实务版 - 经管之家(原人大经济论坛)",
+          "url": "https://bbs.pinggu.org/thread-3207558-1-1.html",
+          "snippet": "楼主: wwqqer 15839 79 与Charlie Munger的炉边谈话 (2014) [推广有奖] 相似文件 换一批 是 否 +2 论坛币 k人 参与回答 经管之家送您一份 应届毕业生专属福利! 求职就业群 赵安豆老师微信:zhaoandou666 经管之家联合CDA 送您一个全额奖学金名额~ ! 立即领取 感谢您参与论坛问题回答 经管之家送您两个论坛币! +2 论坛币 美国知名财经媒体人Jason Zweig与投资大师Charlie Munger进行了一场炉边谈话。期间,Munger谈了他对各种事物/事件的看法。 [相关阅读]【查理芒格系列】Charlie Munger 推荐的20本书!(附链接)A Fireside Chat With Charlie Munger By Jason Zweig Among investors and admirers of Berkshire Hathaway Inc., Charles T. Munger is famous as the laconic foil to the company’s chairman, the voluble Warren Buffett. At the annual shareholders’ meeting in Omaha each spring, Mr. Buffett speaks in long paragraphs; Mr. Munger speaks in zingers and, most often, simply says: “I have nothing to add.” But, without the need to play straight man to Mr. Buffett, Mr. Munger likes nothing better than to h",
+          "score": null,
+          "source": "bocha",
+          "domain": "bbs.pinggu.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting"
+        },
+        {
+          "title": "Charlie Munger - UCSB speech 2003外文.pdf",
+          "url": "https://max.book118.com/html/2018/1028/5240022233001323.shtm",
+          "snippet": "“Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs” Herb Kay Undergraduate Lecture University of California, Santa Barbara Economics Department By Charles T. Munger October 3, 2003 Transcript by Whitney Tilson, T2 Partners LLC (feedback@T2PartnersLLC.com) whb links. Later light editing by the speaker. TABLE OF CONTENTS Page Introduction by Rajnish Mehra 1 Munger’s Opening Remarks: 1 Non-use of Efficient Market Theory at Berkshire 2 Personal Multidisciplirb here in the audience today. So please join me in giving him a very warm welcome. (Applause). Mr. Munger’s achievements are very great. They are too numerous for me to detail here. He attended Caltere you treating cataracts only with a totally obsolete cataract operation? And the man said to me, “Charlie,",
+          "score": null,
+          "source": "bocha",
+          "domain": "max.book118.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting"
+        },
+        {
+          "title": "BRK Daily  Substack",
+          "url": "https://www.brkdaily.com/",
+          "snippet": "Daily Q&As with Warren Buffett and Charlie Munger from Berkshire Hathaway's annual meetings.",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.brkdaily.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting"
+        },
+        {
+          "title": "Charlie Munger’s Elementary Wisdom for Investment Management & Business – Hackerpreneur",
+          "url": "https://hackerpreneur.co/charlie-munger-wisdom/",
+          "snippet": "The following text is a transcription from a speech given by Charlie Munger at USC Business School, 1994. I’m going to play a minor trick on you today because the subject of my talk is the art of stoc hang together on a latticework of theory, you don’t have them in a usable form. You’ve got to have models in your head. And you’ve got to array your experience—both vicarious and direct—on this latticework of models. You may have noticed students who just try to remember and pound back what is remembered. Well, they fail in school and in life. You’ve got to hang experience on a latticework of models in your head. What are the models? Well, the first rule is that you’ve got to have multiple models—because if you just have one or two that you’re using, the nature of human psychology is suchThe ",
+          "score": null,
+          "source": "bocha",
+          "domain": "hackerpreneur.co",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

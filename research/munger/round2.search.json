@@ -1,0 +1,595 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 6,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-27T06:40:06.958Z",
+  "results": [
+    {
+      "query": "Charlie Munger \"Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs\" transcript",
+      "researchGoal": "定位芒格2003年UCSB经济学演讲全文，补足其对跨学科与经济学局限的系统表述",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "academic",
+        "economics",
+        "strengths",
+        "and",
+        "faults",
+        "after",
+        "considering",
+        "interdisciplinary",
+        "needs",
+        "transcript"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "Charlie Munger \"Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs\" transcript"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Academic Economics: Strengths and Weaknesses, Considering Interdisciplinary Needs by Charlie Munger",
+          "url": "https://fs.blog/great-talks/academic-economics-charlie-munger/",
+          "snippet": "Munger This is the full text of Charlie Munger’s Herb Kay Memorial Lecture, ‘Academic Economics: Strengths and Weaknesses, after Considering Interdisciplinary Needs,’ at the ...",
+          "score": null,
+          "source": "bocha",
+          "domain": "fs.blog",
+          "matchedTokens": 10,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs\" transcript"
+        },
+        {
+          "title": "Charlie Munger - UCSB speech 2003外文.pdf",
+          "url": "https://max.book118.com/html/2018/1028/5240022233001323.shtm",
+          "snippet": "“Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs” Herb Kay Undergraduate Lecture University of California, Santa Barbara Economics Department By Charles T. Munger October 3, 2003 Transcript by Whitney Tilson, T2 Partners LLC (feedback@T2PartnersLLC.com) whb links. Later light editing by the speaker. TABLE OF CONTENTS Page Introduction by Rajnish Mehra 1 Munger’s Opening Remarks: 1 Non-use of Efficient Market Theory at Berkshire 2 Personal Multidisciplirb here in the audience today. So please join me in giving him a very warm welcome. (Applause). Mr. Munger’s achievements are very great. They are too numerous for me to detail here. He attended Caltere you treating cataracts only with a totally obsolete cataract operation? And the man said to me, “Charlie,",
+          "score": null,
+          "source": "bocha",
+          "domain": "max.book118.com",
+          "matchedTokens": 12,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger \"Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs\" transcript"
+        },
+        {
+          "title": "Weekend Reading: Charles Munger: Academic Economics: Strengths and Weaknesses",
+          "url": "https://www.bradford-delong.com/2015/04/weekend-reading-charles-munger-academic-economics-strengths-and-weaknesses-by-munger.html",
+          "snippet": "As you might guess, I agreed to do this because the subject of getting the soft sciences so they talked better to each other has been one that has interested me for decades. And, of course, economics is in many respects the queen of the soft sciences. It’s expected to be better than the rest. It’s my view that economics is better at the multi-disciplinary stuff than the rest of the soft science. And it’s also my view that it’s still lousy, and I’d like to discuss this failure in this talk. As I talk about strengths and weaknesses in academic economics, one interesting fact you are entitled to know is that I never took a course in economics. And with this striking lack of credentials, you may wonder why I have the chutzpah to be up here giving this talk. The answer is I have a black belt in",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.bradford-delong.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "Charlie Munger \"Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs\" transcript"
+        },
+        {
+          "title": "学点经济学和英语,这本书真的挺适合的",
+          "url": "https://www.sohu.com/a/134119609_697978",
+          "snippet": "读书群在读《穷查理宝典》( Poor Charlie's Almanack ),这本书讲得是Charlie Munger的学习和思考之道。他一直强调的一点是big ideas in the big disciplines,即掌握经典学科中的重要思想,建立一个multiple mental models,把大脑变成学习机器,把各派所长融会贯通最后可以独步江湖。 You must know the big ideas in the big disciplines and use them routinely -- all of them, not just a few. Most people are trained in one model -- economics for example -- and try to solve all problems in one way. You know the old saying: \"To the man with a hammer, the world looks like a nail.\" This is a dumb way of handling problems. 经济学自然是big disciplines的一种,Charlie Munger在演讲中也多次提到了曼昆和他的《经济学原理》,我认为是人人都应该读的一本书。这本入门级经济学经典教材内容系统,语言通俗易懂(几乎没有生词),举例都很接地气,是用英语学知识的好材料。 有一点需要指出的是: 不要因为一本书的生词数量而判断它是简单还是难 ,不是它的语言简单这本书就简单。读书不是把字过目一遍,而是书中的内容。你会有认识每一个字但是不知道这句话到底是在说什么的时候,你也会碰到有些文字看起来“高大上”实际上是外强中干。能用直白准确的语言来描述复杂的概念是我们需要的文字,是值得我",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.sohu.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "Charlie Munger \"Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs\" transcript"
+        },
+        {
+          "title": "Charlie Munger in Praise of Multidisciplinary Thinking – The Talkative Man",
+          "url": "https://www.talkativeman.com/charlie-munger-multidisciplinary-thinking/",
+          "snippet": "A multidisciplinary approach involves drawing appropriately from multiple disciplines to redefine problems outside of normal boundaries and reach solutions based on a new understanding of complex situations. No one can know everything, but you can work to understand the big important models in each discipline at a basic level so they can collectively add value in a decision-making process. Simply put, Munger believes that people who think very broadly and understand many different models from many different disciplines make better decisions and are therefore better investors. Multidisciplinary thinking offers a schema or a philosophical template within which thinkers can find an intellectual connectedness to decompartmentalize their approach and face the new intellectual horizons with a br",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.talkativeman.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "Charlie Munger \"Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs\" transcript"
+        },
+        {
+          "title": "Charlie Munger- The psychology of human misjudgment - 道客巴巴",
+          "url": "https://www.doc88.com/p-304514682032.html",
+          "snippet": "下载积分: 400 内容提示: CHARLIE MUNGER ON THE PSYCHOLOGY OF HUMAN MISJUDGMENT Speech at Harvard Law School (date unknown) For an article about this speech, see Munger on Human Misjudgments Click here if you wish to hear the 80-minute speech. Moderator: ...and they discovered extreme, obvious irrationality in many areas of the economy that they looked at. And they were a little bit troubled because nothing that they had learned in graduate school explained these patterns. Now I would hope that Mr. Munger spends a little bit more t... 文档格式:PDF | 页数:21 | 浏览次数:16 | CHARLIE MUNGER ON THE PSYCHOLOGY OF HUMAN MISJUDGMENT Speech at Harvard Law School (date unknown) For an article about this speech, see Munger on Human Misjudgments Click here if you wish to hear the 80-minute speech. Moderator: ...and they",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "Charlie Munger \"Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs\" transcript"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "\"Poor Charlie's Almanack\" table of contents speeches Charlie Munger",
+      "researchGoal": "定位《穷查理宝典》的演讲目录和结构，建立书内原始语料索引",
+      "category": "general",
+      "intentTokens": [
+        "poor",
+        "charlie",
+        "almanack",
+        "table",
+        "contents",
+        "speeches",
+        "munger",
+        "定位《穷查理宝典》的演讲目录和结构",
+        "建立书内原始语料索引"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "\"Poor Charlie's Almanack\" table of contents speeches Charlie Munger"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.3333,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Poor Charlie's Almanack-0001_知乎",
+          "url": "https://zhuanlan.zhihu.com/p/347792633",
+          "snippet": "Introduction You are about to embark on an extraordinary journey toward better investing and decision making. You may also arrive at a better understanding of life as well, all thanks to the wit, wisdom, speeches, and writings of Charlie Munger—this generation's answer to Benjamin Franklin. Charlie's unique worldview, what he calls his \"multidisplinary\" approach, is a self-developed model for clear and simple thinking—yet this concepts and model are anything but simplistic. Notice how well Charlie's thinking stands the test of time: The earliest talk in this collection is almost twenty years old, yet it is as relevant today as the day he first delivered it. As you will soon discover, Charlie's observations and conclusions are based on fundamental human nature, basic truths, and core princi",
+          "score": null,
+          "source": "bocha",
+          "domain": "zhuanlan.zhihu.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": true,
+          "finalScore": 0.8333,
+          "subQuery": "\"Poor Charlie's Almanack\" table of contents speeches Charlie Munger"
+        },
+        {
+          "title": "Poor Charlie's Almanack-0002_知乎",
+          "url": "https://zhuanlan.zhihu.com/p/348415808",
+          "snippet": "We open with a \"portrait\" biography that chronicles Charlie's progress from a modest Omaha childhood to prodigious financial success. New to the second edition, Charlie then offers us his reflections on aging, inspired by Cicero's Discourse of Old Age. Next, we summarize the Munger approach to life, learning, decision making, and investing. This section details both Charlie's unconventional way of thinking and his extraordinary work ethic —the twin fonts of his amazing success. Our \"Mungerism: Charlie Unscripted \" section presents a collection of the trenchant remarks he has made at past Berkshire Hathaway and Wesco Financial annual meeting. In the balance of the book, Charlie speaks to his audience via speeches and talks he gave over a twenty-year period. In this expanded third edition of",
+          "score": null,
+          "source": "bocha",
+          "domain": "zhuanlan.zhihu.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": true,
+          "finalScore": 0.8333,
+          "subQuery": "\"Poor Charlie's Almanack\" table of contents speeches Charlie Munger"
+        },
+        {
+          "title": "Poor Charlie's Almanack Book Summary by Charles T. Munger",
+          "url": "https://www.allencheng.com/poor-charlies-almanack-charlie-munger-book-summary-pdf/",
+          "snippet": "1-Page Summary 1-Page Book Summary of Poor Charlie's Almanack Charlie Munger is Warren Buffett’s long-time partner at Berkshire Hathaway. Content to being the lesser known of the two, Munger is no less impressive. Bill Gates says that Charlie Munger “is truly the broadest thinker I have ever encountered,” and Buffett calls him the ideal partner who is “both smarter and wiser.” Poor Charlie’s Almanack is a collection of Charlie Munger’s best advice given over 30 years, in the form of 11 speeches given as commencement addresses and roundtable talks. He covers a wide range of topics, including rationality and decision making, investing, and how to live a good life. Rationality and Decision Making When asked to describe himself in one word, Charlie Munger chose “rational.” He knows he’s subjec",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.allencheng.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "\"Poor Charlie's Almanack\" table of contents speeches Charlie Munger"
+        },
+        {
+          "title": "Review of Poor Charlie’s Almanack– Abridged Version - 道客巴巴",
+          "url": "https://www.doc88.com/p-9495293733306.html",
+          "snippet": "下载积分: 3000 内容提示: Review of Poor Charlie’s Almanack– Abridged Version I was given a gift of Poor Charlie’s Almanack in late 2005. The book is a compilation of speeches that were given by Charlie Munger– long-time investment partner of Warren Buffett. I provide this review of the ideas that I learned from the book. This book was written in the spirit of Poor Richard’s Almanack Benjamin Franklin’s timeless advice. If you desire to learn from one of the most successful investors of all-time, there are some insigh... 文档格式:PDF | 页数:1 | 浏览次数:7 | Review of Poor Charlie’s Almanack– Abridged Version I was given a gift of Poor Charlie’s Almanack in late 2005. The book is a compilation of speeches that were given by Charlie Munger– long-time investment partner of Warren Buffett. I provide this review",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "\"Poor Charlie's Almanack\" table of contents speeches Charlie Munger"
+        },
+        {
+          "title": "穷查理宝典  Poor Charlie's Almanack by Charles T. Munger mobi epub azw3 pdf 英文电子书下载  力哥爱英语",
+          "url": "https://ienglish521.com/2484.html",
+          "snippet": "https://ienglish521.com/2484.html Poor Charlie's Almanack contains the wit and wisdom of Charlie Munger: his talks, lectures and public commentary. And, it has been written and compiled with both Charlie Munger and Warren Buffett's encouragement and cooperation. So pull up your favorite reading chair and enjoy the unique humor, wit and insight that Charlie Munger brings to the world of business, investing and life itself. With Charlie himself as your guide, you are about to embark on an extraordinary journey toward better investment, decision making, and thinking about the world and life in general. Charlie's unique worldview, what he calls a 'multidisciplinary' approach, is a self-developed model for clear and simple thinking while being far from simplistic itself. Throughout the book, Ch",
+          "score": null,
+          "source": "bocha",
+          "domain": "ienglish521.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "\"Poor Charlie's Almanack\" table of contents speeches Charlie Munger"
+        },
+        {
+          "title": "Poor Charlie’s Almanack by Charles T. Munger - Audiobook - Audible.com.au",
+          "url": "https://www.audible.com.au/pd/Poor-Charlies-Almanack-Audiobook/B0CMDDGN1G",
+          "snippet": "The Essential Wit and Wisdom of Charles T. Munger Preview Try Premium Plus free 1 credit a month to buy any audiobook in our entire collection. Access to thousands of additional audiobooks and",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.audible.com.au",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "\"Poor Charlie's Almanack\" table of contents speeches Charlie Munger"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "Charlie Munger CNBC final interview transcript Becky Quick 2023",
+      "researchGoal": "定位芒格生前最后阶段的重要访谈，提炼其晚年对人生、投资和理性的浓缩表达",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "cnbc",
+        "final",
+        "interview",
+        "transcript",
+        "becky",
+        "quick",
+        "定位芒格生前最后阶段的重要访谈",
+        "提炼其晚年对人生、投资和理性的浓缩表达"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "Charlie Munger CNBC final interview transcript Becky Quick 2023"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": [
+          {
+            "subQuery": "Charlie Munger CNBC final interview transcript Becky Quick 2023",
+            "reason": "grok_error:Grok HTTP 429 (model: grok-4-1-fast-non-reasoning): <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no- -> bocha_low_relevance:0.3636 -> searx_low_relevance:0.3333"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Charlie Munger CNBC Final Interview 2023: Highlights & Transcript — ...",
+          "url": "https://www.sogou.com/link?url=hedJjaC291NR6YXKDkgzAA8zaCdVSiwRJHvIX4Ne8YbugN8e9U_hfD-uR9F1axojpNUW4bGCqoZ8mhcmbuOj7aPSbX-rvPIu8XAHk5hwMYzTO13urmeXqg..",
+          "snippet": "Charlie Munger held his last in-depth interview with CNBC's Becky Quick in mid-November 2023. The interview was meant for a 1-hour special celebrating ...",
+          "score": 1,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger CNBC final interview transcript Becky Quick 2023"
+        },
+        {
+          "title": "Charlie Munger CNBC Final Interview 2023: Highlights & Transcript",
+          "url": "https://www.mymoneyblog.com/charlie-munger-cnbc-final-interview-2023-transcript.html",
+          "snippet": "My Money Blog\n\n# Charlie Munger CNBC Final Interview 2023: Highlights & Transcript\n\nCharlie Munger held his last in-depth interview with CNBC’s Becky Quick in mid-November 2023. The interview was meant for a 1-hour special celebrating Munger’s 100th birthday, but was re-edited to become “Charlie Munger: A Life of Wit and Wisdom”. I don’t have cable TV anymore, but CNBC has thankfully released a full text transcript and will upload the full, uncut video the CNBC Buffett Archives site shortly (update: here is the extended version). [...] “Everyone struggles.”\n\nBECKY QUICK: I mean, Charlie, people probably look at you and think you’re incredibly wealthy, you’ve had all these great opportunities and things that have happened in your life. But you’ve struggled too.\n\nCHARLIE MUNGER: Of course. Everybody struggles. The iron rule of life is everybody struggles.\n\nBECKY QUICK: I try and think back of what the toughest moments might’ve been and how you got through some of those. And, I mean– [...] CHARLIE MUNGER: Well, we all know how to get through them. The great philosophers of realism are also the great philosophers of what I call soldiering through. If you soldier through, you can get through almost anything. And it’s your only option. You can’t bring back the dead, you can’t cure the dying child. You can’t do all kinds of things. You have to soldier through it. You just somehow you soldier through. If you have to walk through the streets, crying for a few hours a day as part of the soldiering, go ahead and cry away. But you have to – you can’t quit. You can cry all right, but you can’t quit.\n\nBECKY QUICK: You’ve had time in your life when you’ve done that?",
+          "score": 0.9581988,
+          "source": "tavily",
+          "domain": "www.mymoneyblog.com",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger CNBC final interview transcript Becky Quick 2023"
+        },
+        {
+          "title": "Charlie Munger - Final Interview with CNBC 2023 - YouTube",
+          "url": "https://www.youtube.com/watch?v=gGAAQuk8xn8",
+          "snippet": "► Video Transcript & YAPSS Takeaway: \n\nThis special interview was recorded on November 14, 2023 with CNBC’s Becky Quick in Los Angeles, CA to commemorate Charlie's soon-to-come 100th birthday. Munger passed away on November 28 at the age of 99. And this interview was aired on November 30, 2023.\n► Full Video: \n► Reference: \n\n☆Who is Charlie Munger?☆\nCharlie Munger is vice chairman of Berkshire Hathaway and the closest partner of Warren Buffett. He is one of the best investors ever existed with his profound wisdom in investing, business and life. Prior joining Warren Buffett at Berkshire Hathaway, Charlie Munger ran an investment partnership that returned an average of 20% per year from 1962 to 1975. Meanwhile, the S&P 500 averaged an annual return of just 5% in that time. [...] >> well, we all know how to get through them. The great philosophers of realism are also the great philosophers of what I call soldiering through. If you soldier through, you can get through almost anything. And it's your only option. You can't bring the dead. You can't cure the dying child. You can't do all kinds of things. You have to soldier through. And you just somehow you soldier through. If you have to walk through the streets crying for a few hours a day as part of soldiering through, go ahead and cry away. But you have to you can't squit. You when you can't you can cry all right, but you can't quit. >> You've had time in your life when you've done that. >> Sure. I cried all the time when my first child died and but I knew I couldn't change the fate. In those days, the fatality [...] I couldn't change the fate. In those days, the fatality with childhood leukemia was 100%. >> That was your son. >> That's gone away. Now it's Now the cure rate is way up in the 90s. And it's an amazing development. I think of how much pleasure it's given me to watch the cure rate for leukemia. But mankind did what mankind civilization did was soldier through those tough years that took away my cousin Tommy from menitis and then and took away my son Teddy from leukemia. Imagine care. imagine pretty well fixing that disease for for families who came came into life later. It's a huge achievement. You can see why I like civilization. To me, civilization is what man has done with the last two centuries. And it's been a good thing to watch.",
+          "score": 0.938311,
+          "source": "tavily",
+          "domain": "www.youtube.com",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger CNBC final interview transcript Becky Quick 2023"
+        },
+        {
+          "title": "Full Transcript from CNBC's “Charlie Munger: A Life of Wit and ...",
+          "url": "https://www.cnbc.com/2023/11/30/full-transcript-from-cnbcs-charlie-munger-a-life-of-wit-and-wisdom-.html",
+          "snippet": "WATCH LIVE\n\nBillionaire investor Charlie Munger sat down with CNBC's Becky Quick on November 14, 2023 in Los Angeles, CA in a special interview to commemorate his soon-to-come 100th birthday. Munger passed away on November 28 at the age of 99. \"Charlie Munger: A Life of Wit and Wisdom\" features this recent interview to celebrate Munger's life and his storied career.\n\nFollowing is the complete transcript from the special that aired today, Thursday, November 30.\n\nEncore presentations of \"Charlie Munger: A Life of Wit and Wisdom\" will air on the following dates and times:\n\n Friday, 12/1 at 1:00 AM ET\n Saturday, 12/2 at 3:00 PM ET\n Sunday, 12/3 at 5:00 AM ET\n Monday, 12/4 at 3:00 AM ET\n\nAll references must be sourced to CNBC.\n\nPART ONE: [...] BECKY QUICK: That was your son, Teddy.\n\nCHARLIE MUNGER: That's gone away. Now the cure rate is way up in the 90s. And it's an amazing development. Think of how much pleasure it's given me to watch the cure rate for leukemia. What mankind did, what mankind and civilization did was soldier through those tough years that took away my cousin, Tommy, from meningitis, and then took away my son Teddy from leukemia. Imagine a cure. Imagine pretty well fixing that disease for families who came into life later. It's a huge achievement. You can see why I like civilization. To me, civilization is what man has done with the last two centuries. And it's been a good thing to watch. [...] CHARLIE MUNGER: Well, I don't know the secret. I avoided the standard ways of failing. Because my game in life was always to avoid all standard ways of failing. You teach me the wrong way to play poker and I will avoid it. You teach me the wrong way to do something else, I will avoid it. And, of course, I've avoided a lot, because I'm so cautious.\n\nBECKY QUICK: But you do things you like. Like, you'll eat peanut brittle.\n\nCHARLIE MUNGER: Yes. But it doesn't matter that much. I drink Diet Coke. I'm sure Diet Coke shortens my life a little. But I don't give a damn if they – the last week of lying there unconscious is the way It's only the good part of life I want anyway. And Diet Coke may be helping me skip it. But who knows? It's helping me skip the last month, not the first month.",
+          "score": 0.93206495,
+          "source": "tavily",
+          "domain": "www.cnbc.com",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger CNBC final interview transcript Becky Quick 2023"
+        },
+        {
+          "title": "Charlie Munger's final CNBC interview",
+          "url": "https://link.cnbc.com/public/33557649",
+          "snippet": "---  ---  ---  | |  |  | VIEW IN BROWSER  | SUBSCRIBE |  |  |  |  |  |  ---  --- | | |  |  |  |  ---  | |  |  |  --- | |  | FRI, DEC 01, 2023 | | |  |  |  |  |  ---  | |  |  |  --- | | WARREN BUFFETT WATCH |  | | | |  |  |  | | |  |  |  | Charlie Munger's final CNBC interview |  |  |  | On November 14, 2023, Charlie Munger sat down at his home in Los Angeles for an extensive taped interview with CNBC's Becky Quick.    We intended to use the material for a one-hour special program that would air just before his 100th birthday on January 1.    Instead, Munger died at the age of 99 on Tuesday morning. |  |  |  | Photo: CNBC | Dave Grogan |  |  |  | Editing of the special was accelerated and \"Charlie Munger: A Life of Wit and Wisdom,\" featuring extended excerpts from the conversation, [...] Wisdom,\" featuring extended excerpts from the conversation, premiered Thursday evening. (This is a transcript.)    It will be re-aired, tomorrow, Saturday, December 2 at 3p ET; Sunday, December 3 at 5a ET, and Monday, December 4 at 3a ET.    In addition, the entire, un-cut interview will be posted early next week on our Warren Buffett Archive (buffett.cnbc.com).    For now, here are some highlights we haven't covered in Tuesday's follow-up newsletter. |  |  |  |  --- | | |  |  |  | |  |  |  | 'I am very good at learning things from dead people' |  |  |  | After telling Becky that fixing the U.S. government falls into his \"too hard\" pile, Munger said he does think governments are necessary.    \"When you get right down to it, what I am is a lover of the progress of civilization. That turns [...] of disclosed publicly-traded stocks in the U.S., Japan, and Hong Kong, by market value, based on today's closing prices.    Holdings are as of September 30, 2023 as reported in Berkshire Hathaway’s 13F filing on November 14, 2023, except for:    Mitsubishi and Mitsui, which are as of June 12, 2023. Tokyo Stock Exchange prices are converted to U.S. dollars from Japanese yen.  Occidental Petroleum, which is as of October 25, 2023   The full list of holdings and current market values is available from CNBC.com's Berkshire Hathaway Portfolio Tracker. |  |  |  |  --- | | |  |  |  | |  |  |  |  |  |  |  |  |  |  |  |  --- | | |  |  |  | |  |  |  | QUESTIONS OR COMMENTS |  |  |  |  |  |  |  ---  ---  | |  |  |  --- | | |  |  |  | | | |  |  |  | | |  |  |  | Please send any questions or comments",
+          "score": 0.92763275,
+          "source": "tavily",
+          "domain": "link.cnbc.com",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger CNBC final interview transcript Becky Quick 2023"
+        },
+        {
+          "title": "Charlie Munger's Closing Act || Q&A Transcript (2023)",
+          "url": "https://www.kingswell.io/p/charlie-mungers-closing-act-q-and",
+          "snippet": "# Charlie Munger's Closing Act || Q&A Transcript (2023)\n\n### \"It’s certainly a peculiar example of one life,\" said Munger. \"It’s interesting that a man who started out to be a lawyer ended up with an identity that’s more like a guru.\"\n\nNov 25, 2024\n\n∙ Paid\n\nCNBC’s Becky Quick visited Charlie Munger at his home on November 14, 2023 — and filmed what turned out to be one of the final interviews of his long life. All in all, it’s a remarkably reflective celebration of Charlie’s unique outlook on business and life — including rare thoughts on reading fiction, capital punishment, and much more.\n\nA parting gift, of sorts, that we can pore over and study for years to come. [...] Note: This interview is much longer than the ones I typically transcribe and annotate each month. As such, I’ve kept the footnotes to a minimum in the interest of time and space.\n\nBecome a paid supporter today and get access to annotated transcripts from the top names at Berkshire Hathaway — as well as an all-new AGM At-A-Glance each quarter… 🙏❤️\n\nBecky Quick: First of all, I just want to thank you for inviting us to your home today and for hosting us here. We appreciate it.\n\nCharlie Munger: I hope it will be interesting. It’s certainly a peculiar example of one life. It’s interesting that a man who started out to be a lawyer ended up with an identity that’s more like a guru’s than a lawyer’s. [...] They had some crazy ideas. For instance, my Latin teacher was a maladjusted woman who was a devoted follower of Sigmund Freud. I recognized that Sigmund Freud was a horse’s ass when I first read him when I was in high school. And, of course, it was an odd little boy whose Latin teacher is teaching him Freud. She was peculiar and so was I. I bought the complete writings of Sigmund Freud from the American Library — it was one big book — and I went through it very laboriously. And I realized he was a goddamn lunatic. (Laughs) So I decided [that] I wasn’t going to learn that from my Latin teacher.",
+          "score": 0.921929,
+          "source": "tavily",
+          "domain": "www.kingswell.io",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Charlie Munger CNBC final interview transcript Becky Quick 2023"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "Charlie Munger Acquired podcast transcript 2023",
+      "researchGoal": "定位长篇播客访谈转录，补足其自述形成路径与跨学科学习方法",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "acquired",
+        "podcast",
+        "transcript",
+        "定位长篇播客访谈转录",
+        "补足其自述形成路径与跨学科学习方法"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "Charlie Munger Acquired podcast transcript 2023"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": [
+          {
+            "subQuery": "Charlie Munger Acquired podcast transcript 2023",
+            "reason": "grok_error:Grok HTTP 429 (model: grok-4-1-fast-non-reasoning): <!doctype html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no- -> bocha_low_relevance:0.25 -> searx_low_relevance:0.3333"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Charlie Munger - Acquired - Apple Podcasts",
+          "url": "https://podcasts.apple.com/us/podcast/charlie-munger/id1050462261?i=1000633030747",
+          "snippet": "Acquired\n\n# Charlie Munger\n\nWe sit down with the legendary Charlie Munger in the only dedicated longform podcast interview that he has done in his 99 years on Earth. We’ve gotten to have some special conversations on Acquired over the years, but this one truly takes the cake. Over dinner at his Los Angeles home, Charlie reflected with us on his own career and his nearly 50-year partnership at Berkshire Hathaway with Warren Buffett. He offered lessons and advice for investors today, and of course he shared his speech on the virtues of Costco once again (among other favorite investments). We’re so glad that we got the opportunity to record and share this with you all — break out your notebooks, tune in, and enjoy the singular wit and wisdom of Charlie Munger.\n\nA transcript is available here. [...] A transcript is available here.\n\nSponsor:\n\nMore Acquired!:\n\n© Copyright 2023 ACQ, LLC\n\n‍Note: Acquired hosts and guests may hold assets discussed in this episode. This podcast is not investment advice, and is intended for informational and entertainment purposes only. You should do your own research and make your own independent decisions when considering any financial transactions.\n\n## Hosts & Guests\n\nDavid Rosenthal\n\n### David Rosenthal\n\nHost\n\nBen Gilbert\n\n### Ben Gilbert\n\nHost\n\n## Information\n\n## Africa, Middle East, and India\n\n## Asia Pacific\n\n## Europe\n\n## Latin America and the Caribbean\n\n## The United States and Canada\n\nCopyright © 2026 Apple Inc. All rights reserved.\n\nTo listen to explicit episodes, sign in.\n\nApple Podcasts\n\nStay up to date with this show [...] Apple Podcasts\n\nStay up to date with this show\n\nSign in or sign up to follow shows, save episodes, and get the latest updates.\n\n## Africa, Middle East, and India\n\n## Asia Pacific\n\n## Europe\n\n## Latin America and the Caribbean\n\n## The United States and Canada",
+          "score": 0.99994564,
+          "source": "tavily",
+          "domain": "podcasts.apple.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "Charlie Munger Acquired podcast transcript 2023"
+        },
+        {
+          "title": "Charlie Munger Archive - Worldly Partners",
+          "url": "https://worldlypartners.com/charlie-munger-archive/",
+          "snippet": "2021 Interview with Charlie Munger and Warren Buffett\n 2021 Founders Podcast Episode on Damn Right: Behind the Scenes with Berkshire Hathaway Billionaire Charlie Munger by Janet Lowe\n 2022 Singleton Prize for CEO Excellence: Charlie Munger in Conversation with Todd Combs (Transcript | Video)\n 2023 Charlie Munger Podcast Interview on Acquired\n 2022 (released 2023) Charlie Munger Podcast Interview on Invest Like the Best (Transcript | Audio)\n 2023 Charlie Munger’s Final Interview with CNBC’s Becky Quick\n 2023 Founders Podcast Episode on the New Poor Charlie’s Almanack\n 2023 Founders Podcast Episode on David Senra’s notes from his dinner with Charlie Munger [...] 2020 Daily Journal Corp Annual Meeting, Transcript of Charlie Munger’s Remarks (Transcript | Video)\n 2021 Daily Journal Corp Annual Meeting, Transcript of Charlie Munger’s Remarks (Transcript | Video)\n 2022 Daily Journal Corp Annual Meeting, Transcript of Charlie Munger’s Remarks (Transcript | Video)\n 2023 Daily Journal Corp Annual Meeting, Transcript of Charlie Munger’s Remarks (Transcript | Video | Audio) [...] 2007 Commencement Speech by Charlie Munger at USC Gould School of Law (Transcript | Video)\n 2008 DuBridge Distinguished Lecture by Charlie Munger at Caltech\n 2011 Charlie Munger at University of Michigan Ross\n 2017 A Conversation with Charlie Munger at University of Michigan Ross (Transcript | Video)\n 2020 Charlie Munger at University of Redlands (Transcript | Video)\n 2020 Charlie Munger at Caltech",
+          "score": 0.999089,
+          "source": "tavily",
+          "domain": "worldlypartners.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "Charlie Munger Acquired podcast transcript 2023"
+        },
+        {
+          "title": "Farewell to Munger - The Transcript",
+          "url": "https://thetranscript.substack.com/p/12-04-2023-farewell-to-munger",
+          "snippet": "# The Transcript\n\n# Farewell to Munger\n\n### We’ll miss you, Charlie\n\nThe Transcript\n\nDec 04, 2023\n\nSummary: The world lost a brilliant investor last week. Charlie Munger was one of a kind. This week the Transcript pays tribute to his wit and wisdom. We’ll miss you, Charlie.\n\nEditor’s Note: Today’s newsletter is available to all subscribers. Become a paid subscriber for access our premium posts:\n\nUpgrade to Premium\n\nBuffett on meeting Charlie Munger [...] On the stock market\n\n\"I think value investors are going to have a harder time now that there’s so many of them competing for a diminished bunch of opportunities. So my advice to value investors is to get used to making less.\" - 2023 Berkshire Hathaway Annual Meeting\n\n\"What everybody has learned is that everybody needs some significant participation in the 12 companies that do better than everybody else. You need two or three of them, at least.\" - Acquired Podcast in 2023\n\n“It takes character to sit with all that cash and to do nothing. I didn’t get to be where I am by going after mediocre opportunities” - Poor Charlie's Almanack [...] think it was the Mad Hatter’s Tea Party. And the false precision of these people is just unbelievable. They make the worst economics professors look like gods. Moreover, there is depravity augmenting the folly” - Charlie Munger at the University of California, 2003",
+          "score": 0.9970421,
+          "source": "tavily",
+          "domain": "thetranscript.substack.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "Charlie Munger Acquired podcast transcript 2023"
+        },
+        {
+          "title": "Acquired Interviews: Charlie Munger [Summary + Transcript]",
+          "url": "https://fireflies.ai/blog/acquired-interviews-charlie-munger/",
+          "snippet": "02:58  \nDavid Rosenthal [...] 34:01  \nCharlie Munger [...] 30:42  \nCharlie Munger",
+          "score": 0.99998033,
+          "source": "tavily",
+          "domain": "fireflies.ai",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "Charlie Munger Acquired podcast transcript 2023"
+        },
+        {
+          "title": "Charlie Munger | Acquired podcast - Metacast",
+          "url": "https://metacast.app/podcast/acquired/7hHFusOh/charlie-munger/yGdL79PK",
+          "snippet": "We didn't require any new capital. I was so good about it. Very little new capital. We had two big kitchens and a bunch of rental stores when we bought it. Now it's got two big kitchens. A bunch of rental stores. Well, it was a playboy. And his brother ran the company. His older brother and dominated it completely. But when he died, Charlie made his brother as a chequeer. And now he needs a lot of money to pay death taxes. He doesn't have it. [...] But when you've got to recognize them when they come and pounce. We turned off the mics to have dinner and then recorded a little bit more later in the evening about Costco and some life advice from Charlie. So one Costco question that I've been wanting to ask you is all the puzzle pieces of the low-scu-count and the high inventory turnover. And there's just so many things that fit together so beautifully. They're pretty obvious though. [...] So if you want to get in touch, just shoot them a note at high at tiny.com and just tell them that Ben and David sent you. Oh, and one more thing. The bronze Charlie busts, the perfect daily reminder in your workspace to ask what would Charlie do. And then we'll head on over to Berkshire Nerds.store to buy your own. And they also have plenty of some guy named Warren too. Okay, now without further ado, this is not investment advice.",
+          "score": 0.99993944,
+          "source": "tavily",
+          "domain": "metacast.app",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "Charlie Munger Acquired podcast transcript 2023"
+        },
+        {
+          "title": "Charlie Munger | Acquired Podcast",
+          "url": "https://www.acquired.fm/episodes/charlie-munger",
+          "snippet": "We sit down with the legendary Charlie Munger in the only dedicated longform podcast interview that he has done in his 99 years on Earth. We’ve gotten to have some special conversations on Acquired over the years, but this one truly takes the cake. Over dinner at his Los Angeles home, Charlie reflected with us on his own career and his nearly 50-year partnership at Berkshire Hathaway with Warren Buffett. He offered lessons and advice for investors today, and of course he shared his speech on the virtues of Costco once again (among other favorite investments). We’re so glad that we got the opportunity to record and share this with you all — break out your notebooks, tune in, and enjoy the singular wit and wisdom of Charlie Munger.  \n‍ [...] David: As if the podcast wasn't enough. Actually, for those of you who haven't listened back in 2021, two-ish years ago, we did a whole three-part series, just us, covering the whole history of Berkshire Hathaway. Part one is on Warren, part two is on Charlie, part three is on Berkshire and Ted and Todd all the way up through to today. I assume many of you have listened to that, but there probably are a bunch of folks who haven't. If you want another 9 or 10 hours of Acquired content on Berkshire—I really think it's some of, if not our best work—go check those out. [...] Charlie: I don’t know how the world is gonna. I think… I didn’t know we were gonna have as much as we did. They just happened.\n\nPerson: Would you continue investing in China? What's your position on that?\n\nCharlie: My position in China has been that: (1) the Chinese economy has better future prospects over the next 20 years than almost any other big economy. That’s number one. (2) The leading companies of China are stronger and better than practically any other leading companies anywhere, and they're available at a much cheaper price.\n\nSo naturally, I'm willing to have some China risk in the Munger portfolio. How much China risk? Well that's not a scientific subject, but I don't mind whatever it is, 18% or something. Whatever its worked out in the Munger family, it's okay with me.",
+          "score": 0.99991715,
+          "source": "tavily",
+          "domain": "www.acquired.fm",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "Charlie Munger Acquired podcast transcript 2023"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "Charlie Munger 2007 commencement speech transcript orsolina law school Harvard Westlake",
+      "researchGoal": "定位其对年轻人、人生与品格的演讲材料，补足普通人如何学习和生活部分",
+      "category": "general",
+      "intentTokens": [
+        "charlie",
+        "munger",
+        "commencement",
+        "speech",
+        "transcript",
+        "orsolina",
+        "law",
+        "school",
+        "harvard",
+        "westlake",
+        "定位其对年轻人、人生与品格的演讲材料",
+        "补足普通人如何学习和生活部分"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "Charlie Munger 2007 commencement speech transcript orsolina law school Harvard Westlake"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 5,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.2,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Text of J.K. Rowling's speech — Harvard Gazette",
+          "url": "http://news.harvard.edu/gazette/story/2008/06/text-of-j-k-rowling-speech",
+          "snippet": "Text as delivered. President Faust, members of the Harvard Corporation and the Board of Overseers, members of the faculty, proud parents, and, above all, graduates. The first thing I would like to say is ‘thank you.’ Not only has Harvard given me an extraordinary honour, but the weeks of fear and nausea I have endured at the thought of giving this commencement address have made mespeaker that day was the distinguished British philosopher Baroness Mary Warnock. Reflecting on her speech has helped me enormously in writing this one, because it turns out that I can’t remember a sielights of becoming a gay wizard. You see? If all you remember in years to come is the ‘gay wizard’ joke, I’ve come out ahead of Baroness Mary Warnock. Achievable goals: the first step to self improvement. Actually, I",
+          "score": null,
+          "source": "bocha",
+          "domain": "news.harvard.edu",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "Charlie Munger 2007 commencement speech transcript orsolina law school Harvard Westlake"
+        },
+        {
+          "title": "J.K. Rowling at Harvard University, June 5, 2008 : The Best Commencement Speeches, Ever : NPR",
+          "url": "https://apps.npr.org/commencement/speech/jk-rowling-harvard-university-2008/",
+          "snippet": "It is impossible to live without failing at something, unless you live so cautiously that you might as well not have lived at all—in which case, you fail by default. Photo: Danny E. Martindale/Getty Images",
+          "score": null,
+          "source": "bocha",
+          "domain": "apps.npr.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "Charlie Munger 2007 commencement speech transcript orsolina law school Harvard Westlake"
+        },
+        {
+          "title": "JK 罗琳哈佛大学演讲稿_文档下载",
+          "url": "https://doc.wendoc.com/b7c5e1662b6f0967b672371fe.html",
+          "snippet": "JK 罗琳哈佛大学演讲稿 faculty, proud parents, and, above all, graduates, 福斯特主席,哈佛公司和监察委员会的各位成员, 各位老师、家长、全体毕业生们: The first thing I would like to say is &uot;thank you.&uot; Not only has Harvard given me an extraordinary honour, but the weeks of fear and nausea I’ve endured at the thought of giving this commencement address have made me lose weight. A win-win situation! Now all I have to do is take deep breaths, suint at the red banners and convince myself that I am at the world’s largest Gryffindors' reunion. 首先请允许我说一声谢谢。哈佛不仅给了我无上的荣誉,连日来为这个演讲经受的恐惧和紧张,更令我减肥成功。这真是一个双赢的局面。现在我要做的就是深呼吸几下,眯着眼睛看看前面的大红横幅,安慰自己正在世界上最大的格兰芬多(沪江小编:以防有人没看过《哈利波特》......格兰芬多是小哈利所在的魔法学院的名字)聚会上。 Delivering a commencement address is a great responsibility; or so I thought until I cast my mind back to my own graduation. The commencement",
+          "score": null,
+          "source": "bocha",
+          "domain": "doc.wendoc.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "Charlie Munger 2007 commencement speech transcript orsolina law school Harvard Westlake"
+        },
+        {
+          "title": "名人演讲-英语演讲-21英语网演讲专题",
+          "url": "https://contest.i21st.cn/mingren/",
+          "snippet": "奥巴马大选获胜演说 November 4,2008\n世界政要\nBarack Obama's Victory Speech: Change Has Come To America\n Hello, Chicago. If there is anyone out there who still doubts that America is a place where all things are possible, who still wonders if the dream of our founders is alive in our time, who still questions the power of our democracy, tonight is your answer. It's the.....\n1961年肯尼迪就职演说\nInauguration Address of John F. Kennedy\n1981年里根就职演说\nInauguration Address of Ronald W. Reagan\n布莱尔任英国首相就职演说\nInauguration Address of Tony Blair\n老布什就职演说\nInauguration Address of George H. W. Bush\n2001年小布什就职演说\nInauguration Address of George W. Bush\n希拉里退选演讲\nHillary Clinton's Concession Speech\n“苹果”创始人乔布斯斯坦福演讲\nI am honored to be with you today at your commencement from one of the finest universities in the world. I never graduated",
+          "score": null,
+          "source": "bocha",
+          "domain": "contest.i21st.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "Charlie Munger 2007 commencement speech transcript orsolina law school Harvard Westlake"
+        },
+        {
+          "title": "jk 罗琳哈佛大学演讲稿_文档下载",
+          "url": "https://doc.guandang.net/b1baa410ff299f5b29b118ecb.html",
+          "snippet": "jk 罗琳哈佛大学演讲稿 President Faust, members of the Harvard Corporation and the Board of Overseers, members of the faculty, proud parents, and, above all, graduates, 福斯特主席,哈佛公司和监察委员会的各位成员, 各位老师、家长、全体毕业生们: The first thing I would like to say is \"thank you.\" Not only has Harvard given me an extraordinary honour, but the weeks of fear and nausea I’ve endured at the thought of giving this commencement address have made me lose weight. A win-win situation! Now all I have to do is take deep breaths, squint at the red banners and convince myself that I am at the world’s largest Gryffindors' reunion. 首先请允许我说一声谢谢。哈佛不仅给了我无上的荣誉,连日来为这个演讲经受的恐惧和紧张,更令我减肥成功。这真是一个双赢的局面。现在我要做的就是深呼吸几下,眯着眼睛看看前面的大红横幅,安慰自己正在世界上最大的格兰芬多(沪江小编:以防有人没看过《哈利波特》......格兰芬多是小哈利所在的魔法学院的名字)聚会上。 Delivering a commencement address is a great responsi",
+          "score": null,
+          "source": "bocha",
+          "domain": "doc.guandang.net",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "Charlie Munger 2007 commencement speech transcript orsolina law school Harvard Westlake"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

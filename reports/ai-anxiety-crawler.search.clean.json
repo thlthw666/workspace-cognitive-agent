@@ -1,0 +1,407 @@
+{
+  "ok": true,
+  "engine": "crawler-search",
+  "generatedAt": "2026-03-09T04:46:54.853Z",
+  "caps": {
+    "exa": false,
+    "scrapling": true
+  },
+  "results": [
+    {
+      "query": "AI 焦虑 技术革命 历史 失业 身份 控制感 2025 2026",
+      "researchGoal": "从中文网页侧补足中文叙事、中文语境下的公众表达与媒体观察。",
+      "source": "search",
+      "results": [
+        {
+          "title": "America Isn't Ready for What AI Will Do to Jobs",
+          "url": "https://www.theatlantic.com/magazine/2026/03/ai-economy-labor-market-transformation/685731",
+          "snippet": "2026年文章讨论AI对就业市场的冲击，Anthropic CEO Dario Amodei于2025年5月预测AI可能在1-5年内将失业率推高10-20%，并消灭一半入门级白领职位。Ford CEO估计十年内消灭一半白领工作。Reuters/Ipsos民调显示71%美国人担心AI永久取代过多工作岗位，引发广泛焦虑。历史技术革命往往创造新岗位，但当前AI对认知工作的影响可能导致认知过时和身份危机。",
+          "content": "",
+          "source": "search",
+          "score": 0.8333,
+          "fetchedAt": "2026-03-09T04:45:15.168Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "How the anxiety over AI could fuel a new workers' movement",
+          "url": "https://www.theguardian.com/technology/ng-interactive/2026/feb/19/ai-work-future",
+          "snippet": "2026年报道指出AI焦虑正重塑职场，2025年Pew调查显示64%公众认为AI将在20年内导致工作减少，仅17%认为对美国有积极影响。AI引发对失业、负担能力和地缘政治不稳的恐惧，可能催化新工人运动以对抗雇主权力失衡。历史技术变革常伴随焦虑，但当前AI对白领工作的威胁加剧身份和控制感丧失，推动社会反思。",
+          "content": "",
+          "source": "search",
+          "score": 0.8333,
+          "fetchedAt": "2026-03-09T04:45:15.168Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "Beyond Work: Identity in an Age of Automation and Change",
+          "url": "https://jmdevlabs.medium.com/beyond-work-identity-in-an-age-of-automation-and-change-7f1ddd04f2e5",
+          "snippet": "2026年2月文章探讨AI自动化时代工作定义身份的脆弱性。人们常将自我价值系于职业，当AI威胁职位时引发存在焦虑：若我是我的工作，当技术取代它时我又是谁？历史技术革命也曾颠覆身份，但AI对认知和创意工作的冲击更深，挑战人类目的感和控制感，导致广泛存在危机。",
+          "content": "",
+          "source": "search",
+          "score": 0.8333,
+          "fetchedAt": "2026-03-09T04:45:15.168Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "The week the AI scare turned real and America realized maybe it isn't ready for what's coming",
+          "url": "https://fortune.com/2026/02/28/ai-scare-trade-mass-layoffs-white-collar-recession-citrini-shumer-viral-doomsday-essays",
+          "snippet": "2026年2月Fortune报道AI取代白领引发真实恐慌，Citrini Research等推演AI导致失业超10%、股市崩盘和身份丧失场景。文章病毒式传播引发市场反应，许多人感到身份坠崖和控制感丧失。历史类比大萧条，但AI对知识工作的冲击被视为独特，2025-2026年焦虑已从假设转为现实担忧。",
+          "content": "",
+          "source": "search",
+          "score": 0.8333,
+          "fetchedAt": "2026-03-09T04:45:15.168Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "The overlooked global risk of the AI precariat",
+          "url": "https://www.weforum.org/stories/2025/08/the-overlooked-global-risk-of-the-ai-precariat",
+          "snippet": "2025年世界经济论坛文章警告AI失业不止经济问题，更是全球身份危机。AI precariat（不稳定阶层）面临目的、归属和社会连接丧失，心理健康受重创。历史技术变革创造新岗位，但AI可能加剧异化；单纯再培训不足以解决存在意义缺失，需关注梦想被抹除的风险。",
+          "content": "",
+          "source": "search",
+          "score": 0.5,
+          "fetchedAt": "2026-03-09T04:45:15.168Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "Workers are facing an age of uncertainty",
+          "url": "https://www.apa.org/monitor/2026/01-02/trends-work-uncertainty",
+          "snippet": "2026年美国心理协会报告描述经济波动、政策变化和AI革命叠加下工人感到被取代、无形和脱离。2024-2025年科技业超25万裁员多归因AI，引发对未来焦虑。AI重塑职场、导致裁员和职业路径改变，工人报告更高压力和身份不确定，历史技术转型也曾类似但当前速度更快。",
+          "content": "",
+          "source": "search",
+          "score": 0.5,
+          "fetchedAt": "2026-03-09T04:45:15.168Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        }
+      ]
+    },
+    {
+      "query": "https://docs.openclaw.ai",
+      "researchGoal": "抓取 OpenClaw 官方文档入口，提取核心能力、定位与使用场景。",
+      "source": "web",
+      "results": [
+        {
+          "title": "OpenClaw - OpenClaw",
+          "url": "https://docs.openclaw.ai",
+          "snippet": "OpenClaw - OpenClaw Skip to main content OpenClaw home page English Search... ⌘K Search... Navigation Home OpenClaw Get started Install Channels Agents Tools Models Platforms Gateway & Ops Reference Help Home OpenClaw Overview Showcase Core concepts Features First steps Getting Started Onboarding Overview Onboarding: C…",
+          "content": "OpenClaw - OpenClaw\nSkip to main content\nOpenClaw home page\nEnglish\nSearch...\n⌘K\nSearch...\nNavigation\nHome\nOpenClaw\nGet started\nInstall\nChannels\nAgents\nTools\nModels\nPlatforms\nGateway & Ops\nReference\nHelp\nHome\nOpenClaw\nOverview\nShowcase\nCore concepts\nFeatures\nFirst steps\nGetting Started\nOnboarding Overview\nOnboarding: CLI\nOnboarding: macOS App\nGuides\nPersonal Assistant Setup\nCLI reference\nCLI automation\nOn this page\nOpenClaw 🦞\nWhat is OpenClaw?\nHow it works\nKey capabilities\nQuick start\nDashboard\nConfiguration (optional)\nStart here\nLearn more\nHome\nOpenClaw\n​\nOpenClaw 🦞\n“EXFOLIATE! EXFOLIATE!”\nAny OS gateway for AI agents across WhatsApp, Telegram, Discord, iMessage, and more.\nGet Started\nInstall OpenClaw and bring up the Gateway in minutes.\nRun the Wizard\nGuided setup with \nopenclaw onboard\nOpen the Control UI\nLaunch the browser dashboard for chat, config, and sessions.\n​\nWhat is OpenClaw?\nOpenClaw is a \nself-hosted gateway\nWho is it for?\nWhat makes it different?\nSelf-hosted\nMulti-channel\nAgent-native\nOpen source\nWhat do you need?\n​\nHow it works\nThe Gateway is the single source of truth for sessions, routing, and channel connections.\n​\nKey capabilities\nMulti-channel gateway\nWhatsApp, Telegram, Discord, and iMessage with a single Gateway process.\nPlugin channels\nAdd Mattermost and more with extension packages.\nMulti-agent routing\nIsolated sessions per agent, workspace, or sender.\nMedia support\nSend and receive images, audio, and documents.\nWeb Control UI\nBrowser dashboard for chat, config, sessions, and nodes.\nMobile nodes\nPair iOS and Android nodes for Canvas, camera, and voice-enabled workflows.\n​\nQuick start\n1\nInstall OpenClaw\nCopy\nnpm\n install\n -g\n openclaw@latest\n2\nOnboard and install the service\nCopy\nopenclaw\n onboard\n --install-daemon\n3\nPair WhatsApp and start the Gateway\nCopy\nopenclaw\n channels\n login\nopenclaw\n gateway\n --port\n 18789\nNeed the full install and dev setup? See \nQuick start\n​\nDashboard\nOpen the browser Control UI after the Gateway starts.\nLocal default: \nhttp://127.0.0.1:18789/\nRemote access: \nWeb surfaces\nTailscale\n​\nConfiguration (optional)\nConfig lives at \n~/.openclaw/openclaw.json\nIf you \ndo nothing\nIf you want to lock it down, start with \nchannels.whatsapp.allowFrom\nExample:\nCopy\n{\n  channels\n:\n {\n    whatsapp\n:\n {\n      allowFrom\n:\n [\n\"+15555550123\"\n]\n,\n      groups\n:\n { \n\"*\"\n:\n { \nrequireMention\n:\n true\n } }\n,\n    }\n,\n  }\n,\n  messages\n:\n { \ngroupChat\n:\n { \nmentionPatterns\n:\n [\n\"@openclaw\"\n] } }\n,\n}\n​\nStart here\nDocs hubs\nAll docs and guides, organized by use case.\nConfiguration\nCore Gateway settings, tokens, and provider config.\nRemote access\nSSH and tailnet access patterns.\nChannels\nChannel-specific setup for WhatsApp, Telegram, Discord, and more.\nNodes\niOS and Android nodes with pairing, Canvas, camera, and device actions.\nHelp\nCommon fixes and troubleshooting entry point.\n​\nLearn more\nFull feature list\nComplete channel, routing, and media capabilities.\nMulti-agent routing\nWorkspace isolation and per-agent sessions.\nSecurity\nTokens, allowlists, and safety controls.\nTroubleshooting\nGateway diagnostics and common errors.\nAbout and credits\nProject origins, contributors, and license.\nShowcase\n⌘I\nPowered by\n",
+          "source": "web",
+          "score": null,
+          "fetchedAt": "2026-03-09T04:45:17.928Z",
+          "metadata": {
+            "provider": "scrapling",
+            "layer": 2,
+            "stealth": true
+          }
+        }
+      ]
+    },
+    {
+      "query": "https://github.com/openclaw/openclaw",
+      "researchGoal": "抓取 OpenClaw GitHub 仓库，提取开源定位、特性与生态信息。",
+      "source": "github",
+      "results": [
+        {
+          "title": "openclaw/openclaw",
+          "url": "https://github.com/openclaw/openclaw",
+          "snippet": "Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 | stars:283063 | forks:53927 | lang:TypeScript | # 🦞 OpenClaw — Personal AI Assistant <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/opencla…",
+          "content": "# 🦞 OpenClaw — Personal AI Assistant\n\n<p align=\"center\">\n    <picture>\n        <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-logo-text-dark.png\">\n        <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-logo-text.png\" alt=\"OpenClaw\" width=\"500\">\n    </picture>\n</p>\n\n<p align=\"center\">\n  <strong>EXFOLIATE! EXFOLIATE!</strong>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/openclaw/openclaw/actions/workflows/ci.yml?branch=main\"><img src=\"https://img.shields.io/github/actions/workflow/status/openclaw/openclaw/ci.yml?branch=main&style=for-the-badge\" alt=\"CI status\"></a>\n  <a href=\"https://github.com/openclaw/openclaw/releases\"><img src=\"https://img.shields.io/github/v/release/openclaw/openclaw?include_prereleases&style=for-the-badge\" alt=\"GitHub release\"></a>\n  <a href=\"https://discord.gg/clawd\"><img src=\"https://img.shields.io/discord/1456350064065904867?label=Discord&logo=discord&logoColor=white&color=5865F2&style=for-the-badge\" alt=\"Discord\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge\" alt=\"MIT License\"></a>\n</p>\n\n**OpenClaw** is a _personal AI assistant_ you run on your own devices.\nIt answers you on the channels you already use (WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, BlueBubbles, IRC, Microsoft Teams, Matrix, Feishu, LINE, Mattermost, Nextcloud Talk, Nostr, Synology Chat, Tlon, Twitch, Zalo, Zalo Personal, WebChat). It can speak and listen on macOS/iOS/Android, and can render a live Canvas you control. The Gateway is just the control plane — the product is the assistant.\n\nIf you want a personal, single-user assistant that feels local, fast, and always-on, this is it.\n\n[Website](https://openclaw.ai) · [Docs](https://docs.openclaw.ai) · [Vision](VISION.md) · [DeepWiki](https://deepwiki.com/openclaw/openclaw) · [Getting Started](https://docs.openclaw.ai/start/getting-started) · [Updating](https://docs.openclaw.ai/install/updating) · [Showcase](https://docs.openclaw.ai/start/showcase) · [FAQ](https://docs.openclaw.ai/help/faq) · [Wizard](https://docs.openclaw.ai/start/wizard) · [Nix](https://github.com/openclaw/nix-openclaw) · [Docker](https://docs.openclaw.ai/install/docker) · [Discord](https://discord.gg/clawd)\n\nPreferred setup: run the onboarding wizard (`openclaw onboard`) in your terminal.\nThe wizard guides you step by step through setting up the gateway, workspace, channels, and skills. The CLI wizard is the recommended path and works on **macOS, Linux, and Windows (via WSL2; strongly recommended)**.\nWorks with npm, pnpm, or bun.\nNew install? Start here: [Getting started](https://docs.openclaw.ai/start/getting-started)\n\n## Sponsors\n\n| OpenAI                                                            | Vercel                                                            | Blacksmith                                                                   | Convex                                                                |\n| ----------------------------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------------------- |\n| [![OpenAI](docs/assets/sponsors/openai.svg)](https://openai.com/) | [![Vercel](docs/assets/sponsors/vercel.svg)](https://vercel.com/) | [![Blacksmith](docs/assets/sponsors/blacksmith.svg)](https://blacksmith.sh/) | [![Convex](docs/assets/sponsors/convex.svg)](https://www.convex.dev/) |\n\n**Subscriptions (OAuth):**\n\n- **[OpenAI](https://openai.com/)** (ChatGPT/Codex)\n\nModel note: while many providers/models are supported, for the best experience and lower prompt-injection risk use the strongest latest-generation model available to you. See [Onboarding](https://docs.openclaw.ai/start/onboarding).\n\n## Models (selection + auth)\n\n- Models config + CLI: [Models](https://docs.openclaw.ai/concepts/models)\n- Auth profile rotation (OAuth vs API keys) + fallbacks: [Model failover](https://docs.openclaw.ai/concepts/model-failover)\n\n## Install (recommended)\n\nRuntime: **Node ≥22**.\n\n```bash\nnpm install -g openclaw@latest\n# or: pnpm add -g openclaw@latest\n\nopenclaw onboard --install-daemon\n```\n\nThe wizard installs the Gateway daemon (launchd/systemd user service) so it stays running.\n\n## Quick start (TL;DR)\n\nRuntime: **Node ≥22**.\n\nFull beginner guide (auth, pairing, channels): [Getting started](https://docs.openclaw.ai/start/getting-started)\n\n```bash\nopenclaw onboard --install-daemon\n\nopenclaw gateway --port 18789 --verbose\n\n# Send a message\nopenclaw message send --to +1234567890 --message \"Hello from OpenClaw\"\n\n# Talk to the assistant (optionally deliver back to any connected channel: WhatsApp/Telegram/Slack/Discord/Google Chat/Signal/iMessage/BlueBubbles/IRC/Microsoft Teams/Matrix/Feishu/LINE/Mattermost/Nextcloud Talk/Nostr/Synology Chat/Tlon/Twitch/Zalo/Zalo Personal/WebChat)\nopenclaw agent --message \"Ship checklist\" --thinking high\n```\n\nUpgrading? [Updating guide](https://docs.openclaw.ai/install/updating) (and run `openclaw doctor`).\n\n## Development channels\n\n- **stable**: tagged releases (`vYYYY.M.D` or `vYYYY.M.D-<patch>`), npm dist-tag `latest`.\n- **beta**: prerelease tags (`vYYYY.M.D-beta.N`), npm dist-tag `beta` (macOS app may be missing).\n- **dev**: moving head of `main`, npm dist-tag `dev` (when published).\n\nSwitch channels (git + npm): `openclaw update --channel stable|beta|dev`.\nDetails: [Development channels](https://docs.openclaw.ai/install/development-channels).\n\n## From source (development)\n\nPrefer `pnpm` for builds from source. Bun is optional for running TypeScript directly.\n\n```bash\ngit clone https://github.com/openclaw/openclaw.git\ncd openclaw\n\npnpm install\npnpm ui:build # auto-installs UI deps on first run\npnpm build\n\npnpm openclaw onboard --install-daemon\n\n# D",
+          "source": "github",
+          "score": null,
+          "fetchedAt": "2026-03-09T04:45:19.470Z",
+          "metadata": {
+            "stars": 283063,
+            "forks": 53927,
+            "openIssues": 11271,
+            "license": "MIT",
+            "defaultBranch": "main",
+            "updatedAt": "2026-03-09T04:45:04Z"
+          }
+        }
+      ]
+    },
+    {
+      "query": "WEF Future of Jobs 2025 AI automation report",
+      "researchGoal": "补充劳动力市场结构变化与岗位再配置数据。",
+      "source": "search",
+      "results": [
+        {
+          "title": "Future of Jobs Report 2025 (PDF)",
+          "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+          "snippet": "Full 290-page PDF of the WEF Future of Jobs Report 2025. Details AI and information processing (86% transformative), robotics/automation (58%), and energy tech (41%). Discusses generative AI adoption, job creation vs. displacement (e.g., AI creating 19 million jobs, displacing 9 million in some estimates), skills shift…",
+          "content": "",
+          "source": "search",
+          "score": 0.8,
+          "fetchedAt": "2026-03-09T04:45:31.504Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "Future of Jobs Report 2025: The jobs of the future – and the skills you need to get them",
+          "url": "https://www.weforum.org/stories/2025/01/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them",
+          "snippet": "Summary article on WEF's 2025 report: Global labour market reshaped by tech, green transition, and shifts. Projects ~170 million new jobs this decade. Fastest-growing roles include AI/machine learning specialists, big data specialists, fintech engineers. Top skills: AI/big data, networks/cybersecurity, technological li…",
+          "content": "",
+          "source": "search",
+          "score": 0.8,
+          "fetchedAt": "2026-03-09T04:45:31.504Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "Future of Jobs Report 2025: These are the fastest growing and declining jobs",
+          "url": "https://www.weforum.org/stories/2025/01/future-of-jobs-report-2025-the-fastest-growing-and-declining-jobs",
+          "snippet": "WEF article highlighting fastest-growing jobs (percentage terms): big data specialists, fintech engineers, AI/ML specialists. AI/data processing expected to create 11 million roles and replace 9 million. Robots/automation forecast to displace 5 million. 86% of executives expect AI/info processing to transform businesse…",
+          "content": "",
+          "source": "search",
+          "score": 0.8,
+          "fetchedAt": "2026-03-09T04:45:31.504Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "The Future of Jobs Report 2025 | Digest",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest",
+          "snippet": "Digest version of WEF Future of Jobs Report 2025. Covers key drivers: AI/info processing (86% impact), robotics/automation (58%). Half of employers plan AI business reorientation, 66% to hire AI-skilled talent, 40% to reduce workforce via AI automation. Broader trends include geoeconomic fragmentation, uncertainty, dem…",
+          "content": "",
+          "source": "search",
+          "score": 0.8,
+          "fetchedAt": "2026-03-09T04:45:31.504Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "AI and the Future of Work: Insights from the World Economic Forum's Future of Jobs Report 2025",
+          "url": "https://www.sandtech.com/insight/ai-and-the-future-of-work",
+          "snippet": "Analysis of WEF 2025 report: Technology (especially AI) most disruptive force. AI/info-processing to create 19 million jobs, displace 9 million over five years. Top growing skills: AI-driven data analysis, networking/cybersecurity, tech literacy. Balance of automation vs. augmentation emphasized, with need for workforc…",
+          "content": "",
+          "source": "search",
+          "score": 0.8,
+          "fetchedAt": "2026-03-09T04:45:31.504Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        },
+        {
+          "title": "The Future of Jobs Report 2025 | World Economic Forum",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025",
+          "snippet": "The World Economic Forum's Future of Jobs Report 2025, published January 7, 2025, surveys over 1,000 global employers representing 14 million workers across 55 economies. It examines how macrotrends like technological change, AI, robotics, automation, green transition, and demographic shifts will transform jobs and ski…",
+          "content": "",
+          "source": "search",
+          "score": 0.6,
+          "fetchedAt": "2026-03-09T04:45:31.504Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "general"
+          }
+        }
+      ]
+    },
+    {
+      "query": "IMF generative AI labor market exposure 2024 2025",
+      "researchGoal": "补充宏观机构关于AI暴露度、收入分配与不平等影响的数据。",
+      "source": "search",
+      "results": [
+        {
+          "title": "Broadening the Gains from Generative AI: The Role of Fiscal Policies",
+          "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024002.pdf",
+          "snippet": "June 2024 IMF Staff Discussion Note on generative AI highlights risks of labor market disruptions from intelligent automation in cognitive occupations. It builds on exposure concerns, emphasizing uneven adoption, potential job losses, inequality rises, and the need for fiscal policies like active labor market programs,…",
+          "content": "",
+          "source": "search",
+          "score": 0.8333,
+          "fetchedAt": "2026-03-09T04:46:14.499Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "The Labor Market Impact of Artificial Intelligence: Evidence from US Regions",
+          "url": "https://www.elibrary.imf.org/view/journals/001/2024/199/article-A001-en.xml",
+          "snippet": "September 2024 IMF Working Paper examines AI's employment effects in US commuting zones from 2010-2021. Higher AI exposure and adoption link to declines in employment-to-population ratios, particularly in manufacturing, low-skill services, middle-skill workers, and non-STEM occupations. It discusses generative AI's rol…",
+          "content": "",
+          "source": "search",
+          "score": 0.8333,
+          "fetchedAt": "2026-03-09T04:46:14.499Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "The Labor Market Impact of Artificial Intelligence: Evidence from US Regions",
+          "url": "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024199-print-pdf.pdf",
+          "snippet": "2024 IMF Working Paper examines AI's employment effects in US regions using exposure measures. It finds varying impacts across zones and sectors, with empirical analysis of changes in employment-to-population ratios linked to AI exposure from 2010-2021.",
+          "content": "",
+          "source": "search",
+          "score": 0.6667,
+          "fetchedAt": "2026-03-09T04:46:14.499Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "The Global Impact of AI: Mind the Gap",
+          "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025076-print-pdf.pdf",
+          "snippet": "April 2025 IMF Working Paper analyzes macroeconomic effects of AI, noting occupational exposure differences: up to 60% in advanced economies, 42% in emerging markets, and 26% in low-income countries. It discusses labor market implications and gaps in readiness across economies.",
+          "content": "",
+          "source": "search",
+          "score": 0.6667,
+          "fetchedAt": "2026-03-09T04:46:14.499Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "Gen-AI: Artificial Intelligence and the Future of Work",
+          "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf",
+          "snippet": "IMF Staff Discussion Note from 2024 finds that almost 40% of global employment is exposed to AI, with about 60% in advanced economies due to cognitive-task-oriented jobs. Emerging market economies show 40% exposure and low-income countries 26%. High-exposure jobs may face replacement or complementarity, potentially lea…",
+          "content": "",
+          "source": "search",
+          "score": 0.5,
+          "fetchedAt": "2026-03-09T04:46:14.499Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "Nutraceuticals Market Shows Diverging Trends in Q4 2024; Price Rebounds Expected in Early 2025",
+          "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/nutraceuticals-market-shows-diverging-trends-in-q4-2024-price-rebounds-expected-34709",
+          "snippet": "Despite normal demand from downstream industries, market prices moved counter-intuitively during the holiday season and year-end period. This anomaly stemmed from accelerated inventory depletion coupled with slower port clearance rates for incoming shipments. Port operations at key logistics hubs including Los Angeles …",
+          "content": "",
+          "source": "search",
+          "score": 0.4533,
+          "fetchedAt": "2026-03-09T04:46:14.499Z",
+          "metadata": {
+            "upstreamSource": "tavily",
+            "category": "financial"
+          }
+        }
+      ]
+    },
+    {
+      "query": "Anthropic Economic Index AI labor market research 2025",
+      "researchGoal": "补充生成式AI在真实任务层面的职业影响证据。",
+      "source": "search",
+      "results": [
+        {
+          "title": "Labor market impacts of AI: A new measure and early evidence",
+          "url": "https://www.anthropic.com/research/labor-market-impacts",
+          "snippet": "Anthropic's March 2026 research introduces 'observed exposure' as a new AI displacement risk measure, combining LLM capabilities with real Claude usage data from August and November 2025 Anthropic Economic Index datasets. Key findings: higher exposure links to slower BLS-projected job growth through 2034; exposed worke…",
+          "content": "",
+          "source": "search",
+          "score": 1,
+          "fetchedAt": "2026-03-09T04:46:54.853Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "Anthropic Economic Index report: Uneven geographic and enterprise AI adoption",
+          "url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+          "snippet": "September 2025 report extends the Index with geographic Claude.ai analysis and first enterprise API examination. AI adoption speed is unprecedented (40% US employees using AI at work); usage uneven across regions and correlates with income; explores local labor market effects, worker displacement risks vs. adaptation b…",
+          "content": "",
+          "source": "search",
+          "score": 1,
+          "fetchedAt": "2026-03-09T04:46:54.853Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "Anthropic Is Tracking the Jobs Most Exposed to AI Disruption",
+          "url": "https://www.businessinsider.com/anthropic-is-tracking-the-jobs-most-exposed-to-ai-disruption-2026-3",
+          "snippet": "March 2026 Business Insider article covers Anthropic's new measure from Economic Index data showing AI's labor market disruption potential remains unrealized. Most exposed occupations: computer programmers, customer service representatives, data entry keyers, medical record specialists, market research analysts. Notes …",
+          "content": "",
+          "source": "search",
+          "score": 1,
+          "fetchedAt": "2026-03-09T04:46:54.853Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "Anthropic Economic Index report: Economic primitives",
+          "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+          "snippet": "January 2026 report introduces 'economic primitives' from November 2025 Claude interactions, covering task complexity, skills, autonomy, success rates, and use purposes. Revisits prior findings, notes job exposure varies when weighting by success rates; AI covers higher-education tasks more. Implications for adoption, …",
+          "content": "",
+          "source": "search",
+          "score": 1,
+          "fetchedAt": "2026-03-09T04:46:54.853Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "Anthropic study: AI isn't killing our jobs. It's changing them instead",
+          "url": "https://www.axios.com/2026/01/15/anthropic-study-work-ai-jobs",
+          "snippet": "Axios coverage of January 2026 Anthropic research finds AI primarily helps workers (augmentation dominant), not replaces them. 49% of jobs now use AI for at least 25% of tasks (up from 36% in early 2025). The Economic Index, updated quarterly, shows nuanced labor market changes with potential for job creation similar t…",
+          "content": "",
+          "source": "search",
+          "score": 1,
+          "fetchedAt": "2026-03-09T04:46:54.853Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        },
+        {
+          "title": "The Anthropic Economic Index report: Economic Primitives",
+          "url": "https://www-cdn.anthropic.com/096d94c1a91c6480806d8f24b2344c7e2a4bc666.pdf",
+          "snippet": "January 2026 report (data from November 2025) introduces 'economic primitives' measuring task complexity, skills, autonomy, success, and use cases (work/coursework/personal). It revisits 2025 trends: usage concentrated in coding tasks; augmentation rose to 52% on Claude.ai; global unevenness persists with US/India/Japa…",
+          "content": "",
+          "source": "search",
+          "score": 0.8333,
+          "fetchedAt": "2026-03-09T04:46:54.853Z",
+          "metadata": {
+            "upstreamSource": "grok",
+            "category": "financial"
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "queryCount": 6,
+    "docCount": 26,
+    "errorCount": 0,
+    "sourceBreakdown": {
+      "search": 4,
+      "web": 1,
+      "github": 1
+    }
+  }
+}

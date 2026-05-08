@@ -1,0 +1,2121 @@
+{
+  "summary": {
+    "ok": true,
+    "generatedAt": "2026-03-06T02:56:54.386Z",
+    "question": "人类心智模型与人工智能涌现智慧：机制、比较、协作与普通人行动指南",
+    "params": {
+      "engine": "auto",
+      "maxResults": 6,
+      "mode": "deep",
+      "maxLearnings": 80
+    },
+    "reflection": {
+      "is_sufficient": false,
+      "knowledge_gap": [
+        "缺少price维度的有效证据",
+        "缺少futures维度的有效证据",
+        "缺少supply维度的有效证据",
+        "缺少demand维度的有效证据",
+        "缺少cost维度的有效证据",
+        "缺少policy_trade维度的有效证据",
+        "必需维度未覆盖：price, futures, supply, demand, policy_trade, cost"
+      ],
+      "follow_up_queries": [
+        "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+        "computational psychiatry predictive processing depression anxiety active inference review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+        "neuroscience global neuronal workspace integrated information theory consciousness comparison site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+        "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+        "evolutionary psychology cultural evolution gene-culture coevolution human cognition site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+      ]
+    },
+    "stats": {
+      "learningCount": 21,
+      "sourceCount": 16,
+      "coverage": {
+        "price": false,
+        "futures": false,
+        "supply": false,
+        "demand": false,
+        "cost": false,
+        "policy_trade": false
+      }
+    },
+    "paths": {
+      "search": "/root/.openclaw/workspace-cognitive-agent/reports/human_ai_dr.search.json",
+      "extract": "/root/.openclaw/workspace-cognitive-agent/reports/human_ai_dr.extract.json",
+      "report": "/root/.openclaw/workspace-cognitive-agent/reports/human_ai_dr.report.md",
+      "final": "/root/.openclaw/workspace-cognitive-agent/reports/human_ai_dr.final.json"
+    }
+  },
+  "search": {
+    "ok": true,
+    "engine": "auto",
+    "lang": "zh",
+    "maxResults": 6,
+    "thresholds": {
+      "minRelevanceRatio": 0.45,
+      "minRelevanceScore": 0.2
+    },
+    "generatedAt": "2026-03-06T02:56:54.302Z",
+    "results": [
+      {
+        "query": "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review",
+        "researchGoal": "心理学中的心智模型与偏差机制",
+        "category": "general",
+        "intentTokens": [
+          "human",
+          "mental",
+          "models",
+          "psychology",
+          "cognitive",
+          "biases",
+          "dual",
+          "process",
+          "theory",
+          "kahneman",
+          "tversky",
+          "review"
+        ],
+        "engineUsed": [
+          "bocha"
+        ],
+        "subQueries": [
+          "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.3333,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "(PDF) A rational reinterpretation of dual-process theories",
+            "url": "https://www.researchgate.net/publication/354608618_A_rational_reinterpretation_of_dual-process_theories",
+            "snippet": "Download full-text PDF Download full-text PDF Running head: RATION AL REINTERPRET A TION OF DU AL-PROCESS THEORIES 1 A Rational Reinterpretation of Dual-Process Theories Smitha Milli a, * , Falk Lieder b , Thomas L. Griffiths c smilli@berkeley.edu , falk.lieder@tuebingen.mpg.de , tomg@princeton.edu a Department of Electrical Engineering and Computer Science, University of California, Berkele y, Berkeley , CA, USA 94704 b Max Planck Institute for Intelligent Systems, Max-Pilo vich, Griffin, & Kahneman, 2002). These deviations are often referred to as cognitive biases and have fueled the heated debate about human rationality (Stanovich, 2009; Gigerenzer, 1991; Kahneman & Tversky, 1996). It is commonly assumed that coges result from people’s use of rather arbitrary heuristics (Tversky & Kahne",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.researchgate.net",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review"
+          },
+          {
+            "title": "Frontiers  Tversky and Kahneman’s Cognitive Illusions: Who Can Solve Them, and Why?",
+            "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.584689/full",
+            "snippet": "Introduction Daniel Kahneman and Amos Tversky demonstrated with numerous examples of what are known as “cognitive illusions” the psychologically, linguistically, and mathematically possible explanations for human error in statistical and logical judgment ( Tversky and Kahneman, 1974 ; Kahneman et al., 1982 ). The cognitive illusions that they introduced then delivered empirical evidence that people’s reasoning am , the hospital problem , the Wason selection task , or typical Bayesian Reasoning problems. Newer cognitive illusions like the Monty Hall problem appeared on the stage at a later date, adding further empirical evidence demonstrating people’s faulty reasoning strategies. The heuristics and biases program attracted the attention of many researchers from various disciplines (e.g., ps",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.frontiersin.org",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review"
+          },
+          {
+            "title": "On the psychology of prediction.",
+            "url": "https://doi.org/10.1037/h0034747",
+            "snippet": "Citation Kahneman, D., & Tversky, A. (1973). On the psychology of prediction. Psychological Review, 80(4), 237–251. https:// https://doi.org/10.1037/h0034747 Abstract Considers that intuitive",
+            "score": null,
+            "source": "bocha",
+            "domain": "doi.org",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review"
+          },
+          {
+            "title": "Cogn Process (2016) 17:329–335",
+            "url": "https://link.springer.com/content/pdf/10.1007/s10339-016-0760-y.pdf",
+            "snippet": "LETTER TO THE EDITOR Can cognitive psychological research on reasoning enhance the discussion around moral judgments? Michal Bialek1 • Sylvia Terbeck2 Received: 26 August 2015 / Accepted: 10 March 2016 / Published online: 25 March 2016 Ó The Author(s) 2016. This article is published with open access at Springerlink.com Abstract In this article we will demonstrate how cogni- tive psychological research on reasoning and decision making could enhance discussions and theories of moral judgments. In the first part, we will present recent dual- process models of moral judgments and describe selected studies which support these approaches. However, we will also present data that contradict the model predictions, suggesting that approaches to moral judgment might be more complex. In the second par",
+            "score": null,
+            "source": "bocha",
+            "domain": "link.springer.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review"
+          },
+          {
+            "title": "Dual-process theories of the social mind - NYU Scholars",
+            "url": "https://nyuscholars.nyu.edu/en/publications/dual-process-theories-of-the-social-mind",
+            "snippet": "Dual-process theories of the social mind Original language English (US) Publisher Guilford Press Number of pages 624 ISBN (Print) 1462514464, 9781462514465, 9781462514397, 9781462514441, 1462514391, 1462514448 State Published - 2014 Keywords Social perception Psychology, Social Hemisphärendominanz Dual-brain psychology PSYCHOLOGY MEDICAL Social psychology Gehirn Sozialpsychologie Social Behavior Social Perception Psychological Theory Lateralität Cite this APA Standard Harvard Vancouver Author BIBTEX RIS Guilford Press, 2014. 624 p. Research output : Book/Report › Book @book{928f8ef2e49f4c31ae207fce994f8137, title = \"Dual-process theories of the social mind\", keywords = \"Social perception, Psychology, Social, Hemisph{\\\"a}rendominanz, Dual-brain psychology, PSYCHOLOGY, MEDICAL, Social psycho",
+            "score": null,
+            "source": "bocha",
+            "domain": "nyuscholars.nyu.edu",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review"
+          },
+          {
+            "title": "Choices, values, and frames.",
+            "url": "https://doi.org/10.1037/0003-066x.39.4.341",
+            "snippet": "Citation Kahneman, D., & Tversky, A. (1984). Choices, values, and frames. American Psychologist, 39(4), 341–350. https:// https://doi.org/10.1037/0003-066X.39.4.341 Abstract Discusses the cognitive",
+            "score": null,
+            "source": "bocha",
+            "domain": "doi.org",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "computational psychiatry predictive processing depression anxiety active inference review",
+        "researchGoal": "精神病学与预测加工",
+        "category": "general",
+        "intentTokens": [
+          "computational",
+          "psychiatry",
+          "predictive",
+          "processing",
+          "depression",
+          "anxiety",
+          "active",
+          "inference",
+          "review",
+          "精神病学与预测加工"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "computational psychiatry predictive processing depression anxiety active inference review"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.1667,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Computational psychiatry: from synapses to sentience",
+            "url": "https://www.nature.com/articles/s41380-022-01743-z",
+            "snippet": "This review by Karl Friston explores computational psychiatry through predictive processing and active inference, explaining psychopathology via pathophysiology. It covers the brain as an inference organ, synaptic gain control in attentional set, active inference for learning and planning, and applications to aberrant belief updating in disorders like depression and anxiety.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.nature.com",
+            "matchedTokens": 9,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "computational psychiatry predictive processing depression anxiety active inference review"
+          },
+          {
+            "title": "Predictive coding and neurocomputational psychiatry: a mechanistic framework for understanding mental disorders",
+            "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1713833/full",
+            "snippet": "This 2025 perspective synthesizes predictive coding and active inference in computational psychiatry, viewing mental disorders like depression as alterations in predictive inference machinery. It discusses maladaptive attractor states, failure to update beliefs in depression, and mechanistic insights for disorders including anxiety.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.frontiersin.org",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "computational psychiatry predictive processing depression anxiety active inference review"
+          },
+          {
+            "title": "Predictive Processing and Active Inference: A Comprehensive Review of Theoretical Foundations, Neural Mechanisms, and Clinical Implications in Cognitive Science",
+            "url": "https://www.jneurophilosophy.com/index.php/jnp/article/view/225/275",
+            "snippet": "A 2026 comprehensive review examining predictive processing and active inference foundations, hierarchical predictive coding in the brain, and clinical implications. It covers applications to cognitive science and psychopathology, including relevance to disorders like depression and anxiety in computational psychiatry contexts.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.jneurophilosophy.com",
+            "matchedTokens": 9,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "computational psychiatry predictive processing depression anxiety active inference review"
+          },
+          {
+            "title": "Active inference and psychodynamics: a novel integration with applications to depression and stress disorders",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12401893",
+            "snippet": "This 2025 paper introduces Active Intersubjective Inference (AISI), merging psychodynamic theory with active inference and predictive processing. It applies the framework to depression and PTSD, focusing on distorted second-order inference, and discusses therapeutic implications including psychodynamic and psychedelic approaches.",
+            "score": null,
+            "source": "grok",
+            "domain": "pmc.ncbi.nlm.nih.gov",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "computational psychiatry predictive processing depression anxiety active inference review"
+          },
+          {
+            "title": "Disorder at the Synapse: How the Active Inference Framework Unifies Competing Perspectives on Depression",
+            "url": "https://www.mdpi.com/1099-4300/27/9/970",
+            "snippet": "A 2025 open-access review proposing depression as a synaptopathy from altered excitatory-inhibitory balance under active inference. It unifies biological, psychological, and social views, emphasizing interoceptive precision changes due to psychosocial factors, and integrates active inference to reconceptualize brain function in depression.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.mdpi.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "computational psychiatry predictive processing depression anxiety active inference review"
+          },
+          {
+            "title": "The body intervenes: How active inference explains depression's clinical presentation",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0149763425002295",
+            "snippet": "This 2025 paper applies active inference to depression, linking mood symptoms to predictions about interoceptive states and prediction errors modulated by precision weighting. It explains how interoceptive processes shape depression's phenomenology, symptoms, and comorbidities, providing a unified framework for understanding clinical presentation.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.sciencedirect.com",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "computational psychiatry predictive processing depression anxiety active inference review"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "neuroscience global neuronal workspace integrated information theory consciousness comparison",
+        "researchGoal": "神经科学意识理论",
+        "category": "general",
+        "intentTokens": [
+          "neuroscience",
+          "global",
+          "neuronal",
+          "workspace",
+          "integrated",
+          "information",
+          "theory",
+          "consciousness",
+          "comparison",
+          "神经科学意识理论"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "neuroscience global neuronal workspace integrated information theory consciousness comparison"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.1667,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+            "url": "https://www.nature.com/articles/s41586-025-08888-1",
+            "snippet": "This 2025 Nature paper from the Cogitate Consortium presents an open adversarial collaboration directly comparing Integrated Information Theory (IIT) and Global Neuronal Workspace Theory (GNWT). Using neuroimaging in humans, results partially support both but challenge key claims: lack of sustained posterior synchronization contradicts IIT's core network connectivity for consciousness, while GNWT faces issues with absent ignition at stimulus offset and limited prefrontal decoding of some conscious features.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.nature.com",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "neuroscience global neuronal workspace integrated information theory consciousness comparison"
+          },
+          {
+            "title": "Global Workspace vs. Integrated Information: Testing Consciousness Theories through Animal Models",
+            "url": "https://www.templetonworldcharity.org/blog/testing-gnw-and-iit-through-animal-models",
+            "snippet": "Overview of adversarial collaboration testing GNWT (frontal explosion/broadcasting for consciousness) against IIT (sustained posterior integration). Highlights key differences: GNWT stresses frontal lobe role (40% of human brain), IIT agnostic on frontal emphasis and focuses on posterior 'hot zone' patterns. Discusses multi-lab efforts to probe neural correlates via animal and human models.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.templetonworldcharity.org",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "neuroscience global neuronal workspace integrated information theory consciousness comparison"
+          },
+          {
+            "title": "Study Challenges Leading Theories On Consciousness Origins",
+            "url": "https://neurosciencenews.com/consciousness-origin-neuroscience-28791",
+            "snippet": "Landmark research tested IIT (consciousness as high internal information integration in posterior areas) and GNWT (global information broadcasting via widespread networks). In 256 humans, neither theory fully explained results; IIT better fit some posterior patterns, but both faced substantial challenges, indicating consciousness origins remain unresolved in neuroscience.",
+            "score": null,
+            "source": "grok",
+            "domain": "neurosciencenews.com",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "neuroscience global neuronal workspace integrated information theory consciousness comparison"
+          },
+          {
+            "title": "Theories of Consciousness Smackdown: IIT vs GNWT",
+            "url": "https://medium.com/@memetic007/theories-of-consciousness-smack-down-iit-vs-gnwt-484ee48b4ef0",
+            "snippet": "This article discusses a landmark 2025 Nature study testing IIT versus GNWT adversarially. IIT posits consciousness from complex posterior network integration in sensory areas; GNWT from global broadcasting via frontal regions. The Cogitate Consortium's work juxtaposes predictions, showing mixed empirical outcomes that challenge major tenets of both theories without a clear winner.",
+            "score": null,
+            "source": "grok",
+            "domain": "medium.com",
+            "matchedTokens": 2,
+            "relevanceScore": 0.35,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.35,
+            "subQuery": "neuroscience global neuronal workspace integrated information theory consciousness comparison"
+          },
+          {
+            "title": "No Clear Winner: 7-Year Brain Study Tests Rival Theories of Consciousness",
+            "url": "https://www.biopharmatrend.com/news/no-clear-winner-landmark-brain-study-tests-rival-theories-of-consciousness-1225",
+            "snippet": "Reports on a major 2025 study using brain imaging in 256 subjects to test IIT (posterior 'hot zone' integration) and GNWT (frontal ignition and broadcasting). Findings support IIT's posterior emphasis for visual content representation but challenge both theories overall—no definitive victor emerged, with data showing partial alignments and key contradictions for each.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.biopharmatrend.com",
+            "matchedTokens": 1,
+            "relevanceScore": 0.35,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.35,
+            "subQuery": "neuroscience global neuronal workspace integrated information theory consciousness comparison"
+          },
+          {
+            "title": "How does consciousness work? Duelling scientists tested two big theories but found no winner",
+            "url": "https://lens.monash.edu/how-does-consciousness-work-duelling-scientists-tested-two-big-theories-but-found-no-winner",
+            "snippet": "Discusses the Cogitate Consortium's adversarial test of IIT (sustained posterior synchronization for conscious perception) and GNWT. Published in Nature, findings align partially with both but substantially challenge core predictions, such as missing posterior sustainment for IIT and absent offset ignition plus limited prefrontal content for GNWT, yielding no clear winner.",
+            "score": null,
+            "source": "grok",
+            "domain": "lens.monash.edu",
+            "matchedTokens": 1,
+            "relevanceScore": 0.35,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.35,
+            "subQuery": "neuroscience global neuronal workspace integrated information theory consciousness comparison"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett",
+        "researchGoal": "生物医学中的内感受与稳态",
+        "category": "general",
+        "intentTokens": [
+          "biomedical",
+          "interoception",
+          "allostasis",
+          "brain-body",
+          "budget",
+          "lisa",
+          "feldman",
+          "barrett",
+          "生物医学中的内感受与稳态"
+        ],
+        "engineUsed": [
+          "bocha"
+        ],
+        "subQueries": [
+          "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.3333,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "(PDF) Kleckner et al-2017-InteroceptiveAllostatic brain system-Supp",
+            "url": "https://www.researchgate.net/publication/316550443_Kleckner_et_al-2017-InteroceptiveAllostatic_brain_system-Supp",
+            "snippet": "Download file PDF Download file PDF In the format provided by the authors and unedited. Supplementary Information for: Evidence for a Large-Scale Brain Sy stem Supporting Allostasis and Interoception ey 8, 1 , Bradford C. Dickerson 3, 5 ǂ , L isa Feldman Barrett 1,3,4 * ǂ Affiliations: 1 Department of Psychology, Northeastern University, Boston, MA. 2 Department of Neurology , Massachusetts General Hospital and Harvard Medical School 3 Athinoula A. Martinos Center for Biomedical Imaging 4 Psychiatric Neuroimaging Division, Department of Psychiatry, Massachusetts General Hospital and Harvard Medical School, Charlestown, MA 5 Frontote Corresponding authors : ian_kleckner@urmc.rochester.edu, l.barrett@neu.edu ǂ Shared senior authorship © 2017 Macmillan Publishers Limited, part of Springer Nat",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.researchgate.net",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett"
+          },
+          {
+            "title": "Lisa Feldman Barrett - Publications",
+            "url": "https://neurotree.org/beta/publications.php?pid=13347&special=sim",
+            "snippet": "Neurotree: publications by Lisa Barrett, Northeastern University",
+            "score": null,
+            "source": "bocha",
+            "domain": "neurotree.org",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett"
+          },
+          {
+            "title": "Emotion and Conciousness  Lisa Feldman Barrett",
+            "url": "https://lisafeldmanbarrett.com/books/emotion-and-conciousness/",
+            "snippet": "Edited by Lisa Feldman Barrett, Paula M. Niedenthal, and Piotr Winkielman Presenting state-of-the-art work on the conscious and unconscious processes involved...",
+            "score": null,
+            "source": "bocha",
+            "domain": "lisafeldmanbarrett.com",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett"
+          },
+          {
+            "title": "Lisa Feldman Barrett - Publications",
+            "url": "https://neurotree.org/beta/publications.php?pid=13347",
+            "snippet": "242 high-probability publications. Year Citation Score 2024 Fischbach AK, Satpute AB , Quigley K, Kragel PA , Chen D , Bianciardi M, Wald L, Wager TD , Choi JK, Zhang J, Barrett LF , Theriault JE . 7-Tesla evidence for columnar and rostral-caudal organization of the human periaqueductal gray response in the absence of threat: a working memory study. The Journal of Neuroscience : the Official Journal of the Society For Neuroscience . PMID 38664013 DOI: 10.1523/JNEUROSCI.1757-23.2024 0.787 2024 Shaffer C, Andreano JM, Touroutoglou A, Barrett LF , Dickerson BC , Wong B. Semantic Clustering during Verbal Episodic Memory Encoding and Retrieval in Older Adults: One Cognitive Mechanism of Superaging. Brain Sciences . 14. PMID 38391745 DOI: 10.3390/brainsci14020171 0.547 2023 Hoemann K, Wormwood J",
+            "score": null,
+            "source": "bocha",
+            "domain": "neurotree.org",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett"
+          },
+          {
+            "title": "Degeneracy  Lisa Feldman Barrett",
+            "url": "https://lisafeldmanbarrett.com/2017/01/04/degeneracy/",
+            "snippet": "Skip to primary navigation Skip to main content Skip to primary sidebar Lisa Feldman Barrett Neuroscientist, Psychologist, and Author About Biography Quick Introduction Books How ...",
+            "score": null,
+            "source": "bocha",
+            "domain": "lisafeldmanbarrett.com",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett"
+          },
+          {
+            "title": "Lisa Barrett, PhD  MGH/HST Martinos Center for Biomedical Imaging",
+            "url": "https://www.nmr.mgh.harvard.edu/user/6884",
+            "snippet": "Professional Information Experience: University Distinguished Professor of Psychology, Northeastern University Research Scientist in Psychiatry, Massachusetts Genearal Hospital Associate Neuroscientist in Radiology, Massachusetts General Hospital Education: PhD Psychology, University of Waterloo, Canada, 1992 Position: Martinos Faculty Contact Mailing Address General Contact Information Location: Northeastern University Additional Information",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.nmr.mgh.harvard.edu",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "evolutionary psychology cultural evolution gene-culture coevolution human cognition",
+        "researchGoal": "进化与文化共演",
+        "category": "general",
+        "intentTokens": [
+          "evolutionary",
+          "psychology",
+          "cultural",
+          "evolution",
+          "gene-culture",
+          "coevolution",
+          "human",
+          "cognition",
+          "进化与文化共演"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "evolutionary psychology cultural evolution gene-culture coevolution human cognition"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.1667,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Gene–culture coevolution and the nature of human sociality",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3048999",
+            "snippet": "Human characteristics result from gene–culture coevolution, an evolutionary process where genes and culture interact over long timescales. This dynamic shapes human sociality, including other-regarding preferences, fairness, empathy, and morality. The paper argues that these traits emerge from the interplay between genetic evolution and cultural transmission, explaining unique aspects of human cooperation and cognition beyond standard evolutionary psychology models.",
+            "score": null,
+            "source": "grok",
+            "domain": "pmc.ncbi.nlm.nih.gov",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "evolutionary psychology cultural evolution gene-culture coevolution human cognition"
+          },
+          {
+            "title": "Cultural evolutionary theory: How culture evolves and why it matters",
+            "url": "https://www.pnas.org/doi/10.1073/pnas.1620732114",
+            "snippet": "Cultural evolution parallels genetic evolution but involves distinct transmission mechanisms. The article reviews how culture evolves through variation, inheritance, and selection, and highlights gene–culture coevolution where cultural practices influence genetic selection and vice versa. This interaction affects human cognition, behavior, and societal complexity, integrating insights from evolutionary psychology and anthropology to explain human uniqueness.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.pnas.org",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "evolutionary psychology cultural evolution gene-culture coevolution human cognition"
+          },
+          {
+            "title": "Evolutionary psychology and culture",
+            "url": "https://en.wikipedia.org/wiki/Evolutionary_psychology_and_culture",
+            "snippet": "Evolutionary psychology traditionally emphasizes species-typical adaptations, but culture shapes behavior via transmitted or evoked mechanisms. Gene-culture coevolution suggests cultural traits alter genetic selection pressures, influencing cognition. The entry discusses tensions and synergies between evolutionary psychology, cultural evolution (Boyd & Richerson), and dual inheritance, noting how psychological mechanisms guide cultural uptake and how culture impacts genetic evolution.",
+            "score": null,
+            "source": "grok",
+            "domain": "en.wikipedia.org",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "evolutionary psychology cultural evolution gene-culture coevolution human cognition"
+          },
+          {
+            "title": "Culture–gene coevolution, norm-psychology and the emergence of human prosociality",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1364661311000386",
+            "snippet": "This culture–gene coevolutionary framework explains human social psychology, focusing on large-scale cooperation, norms, and ethnicity. Norm-psychology describes evolved cognitive mechanisms supporting cultural learning, conformity, and enforcement of social norms. These mechanisms, shaped by gene-culture interactions, underlie prosociality and cross-cultural variation, providing insights into how culture influences genetic evolution of social cognition.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.sciencedirect.com",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "evolutionary psychology cultural evolution gene-culture coevolution human cognition"
+          },
+          {
+            "title": "Uniquely Human: Understanding Our Cultural Evolution",
+            "url": "https://www.psychologicalscience.org/observer/evolution-human-culture",
+            "snippet": "Human cultural evolution, driven by social learning and teaching, marks a key turning point. Gene-culture coevolution, pioneered by researchers like Feldman and Cavalli-Sforza, models how socially learned traits transmit similarly to genes, impacting diversity and evolution. This shapes human cognition, preferences, and behaviors, distinguishing humans through cumulative cultural advancements and reciprocal gene-culture influences.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.psychologicalscience.org",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "evolutionary psychology cultural evolution gene-culture coevolution human cognition"
+          },
+          {
+            "title": "Long-term gene–culture coevolution and the human evolutionary transition",
+            "url": "https://royalsocietypublishing.org/rspb/article/288/1952/20210538/79148/Long-term-gene-culture-coevolution-and-the-human",
+            "snippet": "The paper explores long-term gene–culture coevolution as contributing to a human evolutionary transition in individuality. Cultural activities influence genetic selection on traits, group structures, and adaptive capacities. It discusses patterns like trait-pair and system-level coevolution, arguing that culture has fundamentally shaped human cognition, social organization, and evolutionary trajectory beyond traditional genetic models.",
+            "score": null,
+            "source": "grok",
+            "domain": "royalsocietypublishing.org",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "evolutionary psychology cultural evolution gene-culture coevolution human cognition"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "cognitive science embodied cognition enactivism extended mind evidence",
+        "researchGoal": "认知科学具身与延展心智",
+        "category": "general",
+        "intentTokens": [
+          "cognitive",
+          "science",
+          "embodied",
+          "cognition",
+          "enactivism",
+          "extended",
+          "mind",
+          "evidence",
+          "认知科学具身与延展心智"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "cognitive science embodied cognition enactivism extended mind evidence"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.3333,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Embodied Cognition - Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/embodied-cognition",
+            "snippet": "This comprehensive philosophical entry explores embodied cognition as a research program in cognitive science, drawing from psychology, neuroscience, philosophy, and robotics. It distinguishes embodied from embedded, extended, and enactive cognition. Key evidence includes sensorimotor activation in concept processing, neurological studies showing body-based effects on cognition, and critiques of purely computational views. Enactivism views cognition as emerging from sensorimotor activity, while extended cognition argues cognitive processes extend into the environment, supported by arguments like Clark and Chalmers' parity principle.",
+            "score": null,
+            "source": "grok",
+            "domain": "plato.stanford.edu",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cognitive science embodied cognition enactivism extended mind evidence"
+          },
+          {
+            "title": "Six views of embodied cognition",
+            "url": "https://link.springer.com/article/10.3758/BF03196322",
+            "snippet": "Margaret Wilson's influential 2002 review outlines six claims of embodied cognition: cognition is situated, time-pressured, off-loaded onto the environment, part of extended systems, for action, and offline cognition is body-based. The first three and fifth are partially supported by evidence from psychology and robotics, showing how bodily interactions root cognitive processes. It critiques stronger claims like full extension but highlights empirical support for action-oriented and embodied views in cognitive science.",
+            "score": null,
+            "source": "grok",
+            "domain": "link.springer.com",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cognitive science embodied cognition enactivism extended mind evidence"
+          },
+          {
+            "title": "The extended mind",
+            "url": "https://www.jstor.org/stable/3328150",
+            "snippet": "Andy Clark and David Chalmers' seminal 1998 paper introduces the extended mind thesis with the famous Otto notebook example, arguing that external resources (like notebooks) can constitute cognitive processes if they play equivalent functional roles to internal ones (parity principle). Evidence draws from human problem-solving cases, tool use, and active externalism, challenging brain-bound cognition and influencing debates in philosophy and cognitive science on extended, embodied, and enactive approaches.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.jstor.org",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cognitive science embodied cognition enactivism extended mind evidence"
+          },
+          {
+            "title": "What is 4E cognitive science?",
+            "url": "https://link.springer.com/article/10.1007/s11097-025-10055-w",
+            "snippet": "This 2025 article clarifies 4E cognition (embodied, embedded, extended, enacted) as a diverse family rejecting dualism, emphasizing dynamical systems, phenomenology, and embodiment. It reviews unifying features across philosophy and cognitive science, with evidence from Varela et al.'s work, Thompson's enactivism, and Clark's extended mind. It discusses empirical intersections like evolutionary perspectives and non-representational explanations, highlighting debates on coherence and radical vs. conservative interpretations.",
+            "score": null,
+            "source": "grok",
+            "domain": "link.springer.com",
+            "matchedTokens": 8,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cognitive science embodied cognition enactivism extended mind evidence"
+          },
+          {
+            "title": "Enactivism",
+            "url": "https://en.wikipedia.org/wiki/Enactivism",
+            "snippet": "Enactivism posits cognition arises through dynamic organism-environment interactions, rooted in autopoiesis and sensorimotor contingencies. Originating from Varela, Thompson, and Rosch's The Embodied Mind, it links to embodied and embedded views. Empirical support includes evolutionary robotics models, sensorimotor studies, and critiques of representationalism. It addresses scale-up objections and integrates with ecological psychology, providing evidence from behavioral and neuroscientific paradigms showing cognition as enacted sense-making.",
+            "score": null,
+            "source": "grok",
+            "domain": "en.wikipedia.org",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "cognitive science embodied cognition enactivism extended mind evidence"
+          },
+          {
+            "title": "Empirical Evidence for Extended Cognitive Systems",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9285798",
+            "snippet": "This 2021 study provides empirical support for extended cognition using perceptual judgment tasks with tools (rod and Enactive Torch). Analyses of movement dynamics (monofractal, multifractal, recurrence quantification) show person-plus-tool systems exhibit stable self-similarity and adaptive properties akin to single cognitive systems. Findings from vibrotactile substitution and wielding tasks demonstrate tool integration in perception-action loops, offering quantitative evidence for extended embodied cognition in real-world interactions.",
+            "score": null,
+            "source": "grok",
+            "domain": "pmc.ncbi.nlm.nih.gov",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "cognitive science embodied cognition enactivism extended mind evidence"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis",
+        "researchGoal": "行为经济学核心证据",
+        "category": "general",
+        "intentTokens": [
+          "behavioral",
+          "economics",
+          "prospect",
+          "theory",
+          "loss",
+          "aversion",
+          "ambiguity",
+          "meta",
+          "行为经济学核心证据"
+        ],
+        "engineUsed": [
+          "bocha"
+        ],
+        "subQueries": [
+          "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.1667,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Behavioral Economics: Topics",
+            "url": "https://elearning.shisu.edu.cn/mod/page/view.php?id=420",
+            "snippet": "Topics 完成条件 标记完成 Risk Aversion,Risk Loving, and Loss Aversion Prospect Theory Prospect Theoryand Indifference Curves Does ProspectTheory Solve the Whole Problem? Prospect Theoryand Risk Aversion in",
+            "score": null,
+            "source": "bocha",
+            "domain": "elearning.shisu.edu.cn",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis"
+          },
+          {
+            "title": "Meta-analysis of Empirical Estimates of Loss Aversion - American Economic Association",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/jel.20221698",
+            "snippet": "Abstract Loss aversion is one of the most widely used concepts in behavioral economics. We conduct a large-scale, interdisciplinary meta-analysis to systematically accumulate knowledge from numerous",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.aeaweb.org",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis"
+          },
+          {
+            "title": "(PDF) What is Loss Aversion?",
+            "url": "https://www.researchgate.net/publication/5152428_What_is_Loss_Aversion",
+            "snippet": "Article PDF Available February 2005 This person is not on ResearchGate, or hasn't claimed this research yet. Download full-text PDF Download full-text PDF Abstract A behavioral definition of loss aversion is proposed and its implications for original and cumulative prospect theory are analyzed. Original prospect theory is in agreement with the new loss aversion condition, and there utility is capturing all effects of loss aversion. In cumulative prospect theory loss aversion is captured by both the weighting functions and the utility function. Further, some restrictions apply for the weighting functions involved in the latter model. Copyright Springer Science + Business Media, Inc. 2005 Discover the world's research 20+ million members 135+ million publication pages Public Full-text 1 Auth",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.researchgate.net",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis"
+          },
+          {
+            "title": "What is Loss Aversion?  Journal of Risk and Uncertainty",
+            "url": "https://link.springer.com/article/10.1007/s11166-005-6564-6",
+            "snippet": "Abstract A behavioral definition of loss aversion is proposed and its implications for original and cumulative prospect theory are analyzed. Original prospect theory is in agreement with the new loss aversion condition, and there utility is capturing all effects of loss aversion. In cumulative prospect theory loss aversion is captured by both the weighting functions and the utility function. Further, some restrictions apply for the weighting functions involved in the latter model. This is a preview of subscription content, log in via an institution to check access. Access this article Log in via an institution Subscribe and save Springer+ Basic €32.70 /Month Get 10 units per month Download Article/Chapter or eBook 1 Unit = 1 Article or 1 Chapter Price includes VAT (China (P.R.)) Instant ac",
+            "score": null,
+            "source": "bocha",
+            "domain": "link.springer.com",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis"
+          },
+          {
+            "title": "论文行为金融学研究综述文献回顾 - 道客巴巴",
+            "url": "https://www.doc88.com/p-9975719729640.html",
+            "snippet": "下载积分: 2500 内容提示: 1 : * Behavioral Finance: A Literature Review * Abstract In this paper, we review the behavioral finance literature, including the development of prospect theory and other relevant theories. In addition, we discuss the explanations for return predictability from both the viewpoints of traditional and behavioral finance theories. Key Words: prospect theory; overconfidence; loss aversion; framing dependence; mental accounting; return predictability. ... 文档格式:PDF | 页数:36 | 浏览次数:13 | 1 : * Behavioral Finance: A Literature Review * Abstract In this paper, we review the behavioral finance literature, including the development of prospect theory and other relevant theories. In addition, we discuss the explanations for return predictability from both the viewpoints of traditional",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.doc88.com",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis"
+          },
+          {
+            "title": "Measuring loss aversion under ambiguity: a method to make prospect theory completely observable",
+            "url": "https://eprints.nottingham.ac.uk/id/eprint/32927",
+            "snippet": "Research Repository Abdellaoui, Mohammed; Bleichrodt, Han; l'Haridon, Olivier; van Dolder, Dennie Authors Mohammed Abdellaoui Han Bleichrodt Olivier l'Haridon Dennie van Dolder Abstract We propose a",
+            "score": null,
+            "source": "bocha",
+            "domain": "eprints.nottingham.ac.uk",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "educational science metacognition self-regulated learning retrieval practice effect sizes",
+        "researchGoal": "教育科学与元认知学习",
+        "category": "general",
+        "intentTokens": [
+          "educational",
+          "science",
+          "metacognition",
+          "self-regulated",
+          "learning",
+          "retrieval",
+          "practice",
+          "effect",
+          "sizes",
+          "教育科学与元认知学习"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "educational science metacognition self-regulated learning retrieval practice effect sizes"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.1667,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "The science of effective learning: Spacing, Retrieval Practice, and Metacognition of Strategy Use",
+            "url": "https://www.researchgate.net/publication/362093173_The_science_of_effective_learning_with_a_focus_on_spacing_and_retrieval_practice",
+            "snippet": "This review by Carpenter et al. (2022) discusses retrieval practice as a highly effective strategy with robust benefits (effect sizes often Hedges’ g = 0.50–0.63 for retention). It covers metacognition in self-regulated learning, noting students' underuse despite awareness, and integrates spacing with retrieval for optimal educational outcomes.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.researchgate.net",
+            "matchedTokens": 9,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "educational science metacognition self-regulated learning retrieval practice effect sizes"
+          },
+          {
+            "title": "Retrieval Practice Consistently Benefits Student Learning: a Systematic Review of Applied Research in Schools and Classrooms",
+            "url": "https://pdf.poojaagarwal.com/Agarwal_etal_2021_EDPR.pdf",
+            "snippet": "Agarwal et al. (2021) systematic review of applied retrieval practice in classrooms shows consistent positive effects on student learning across settings. It reports effect sizes from individual studies, emphasizing retrieval practice's reliability in real-world educational contexts over restudy.",
+            "score": null,
+            "source": "grok",
+            "domain": "pdf.poojaagarwal.com",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "educational science metacognition self-regulated learning retrieval practice effect sizes"
+          },
+          {
+            "title": "A Meta-Analytic Review of the Benefit of Spacing out Retrieval Practice Episodes on Retention",
+            "url": "https://eric.ed.gov/?id=EJ1310148",
+            "snippet": "Latimier et al. (2021) meta-analysis of 29 studies shows benefits of spacing retrieval practice episodes on retention. Aggregated effect sizes support spaced retrieval over massed, with implications for self-regulated learning schedules in educational science.",
+            "score": null,
+            "source": "grok",
+            "domain": "eric.ed.gov",
+            "matchedTokens": 8,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "educational science metacognition self-regulated learning retrieval practice effect sizes"
+          },
+          {
+            "title": "Metacognition and Self-Regulated Learning",
+            "url": "https://www.cambridge.org/core/books/cambridge-handbook-of-the-learning-sciences/metacognition-and-selfregulated-learning/D974BC55B2728E18D3F2A2E1B144709C",
+            "snippet": "This chapter emphasizes metacognition's role in self-regulated learning, where monitoring and control enhance outcomes. Strong metacognitive abilities improve learning effectiveness, integrating with strategies like retrieval practice for better educational results.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.cambridge.org",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "educational science metacognition self-regulated learning retrieval practice effect sizes"
+          },
+          {
+            "title": "Improving Self-Regulated Learning With a Retrieval Practice Intervention",
+            "url": "https://pdf.retrievalpractice.org/metacognition/11_Ariel_Karpicke_2018.pdf",
+            "snippet": "This paper by Ariel and Karpicke (2018) explores how retrieval practice, a powerful strategy for long-term retention, is often underused by students in self-regulated learning. Strategy instructions improve students' self-regulated application of retrieval practice, leading to better test performance. It highlights metacognitive aspects in regulating retrieval use effectively.",
+            "score": null,
+            "source": "grok",
+            "domain": "pdf.retrievalpractice.org",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "educational science metacognition self-regulated learning retrieval practice effect sizes"
+          },
+          {
+            "title": "Self-regulated learning training programs enhance university students' academic performance, self-regulated learning strategies, and motivation: A meta-analysis",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0361476X21000357",
+            "snippet": "Theobald (2021) meta-analysis of 49 studies (5,786 participants) found SRL training yields overall effect size g = 0.38 on performance. Metacognitive strategies show g = 0.40, resource management g = 0.39. Metacognitive-based programs had higher effects on achievement, linking to self-regulation and metacognition in education.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.sciencedirect.com",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "educational science metacognition self-regulated learning retrieval practice effect sizes"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "cultural anthropology WEIRD psychology cross-cultural cognition Henrich",
+        "researchGoal": "文化人类学与跨文化认知",
+        "category": "general",
+        "intentTokens": [
+          "cultural",
+          "anthropology",
+          "weird",
+          "psychology",
+          "cross-cultural",
+          "cognition",
+          "henrich",
+          "文化人类学与跨文化认知"
+        ],
+        "engineUsed": [
+          "bocha"
+        ],
+        "subQueries": [
+          "cultural anthropology WEIRD psychology cross-cultural cognition Henrich"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.1667,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Measuring the multidimensional nature of culture  Nature Reviews Psychology",
+            "url": "https://www.nature.com/articles/s44159-025-00408-2",
+            "snippet": "Journal Club Published: Cultural psychology 129 Accesses 8 Altmetric In 2010, Henrich and colleagues first introduced psychological science to the acronym ‘WEIRD’, which brought attention to the fact that psychology research primarily draws from Western, educated, industrial, rich and democratic societies. As an excitable undergraduate from a ‘non-WEIRD’ culture, the article spurred my hopes for deeper knowledge of understudied cultures such as my own. Over a decade after the publication of this article, little progress has been made in addressing its concerns. For the most part, scholars acknowledge the lack of understudied groups in their work as a shortcoming, rather than actually studying those groups. This dearth of diverse sampling is at least partly because doing so remains very res",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.nature.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "cultural anthropology WEIRD psychology cross-cultural cognition Henrich"
+          },
+          {
+            "title": "journal of cross-cultural psychology:跨文化心理学杂志 - 豆丁网",
+            "url": "https://www.docin.com/p-1602784853.html",
+            "snippet": "http://jcc.sagepub/JournalCross-CulturalPsychologyhttp://jcc.sagepub/content/41/2/135onlineversionarticlecanDOI:10.1177/0022022109354377201041:135JournalCross-CulturalPsychologyRonaldFischer,C.-MelanieVauclair,JohnnySchwartzLegacySchwartzValueSurveyCountry-LevelValueStructuresDifferent?TestingHofstede'sInternationalAssociationCross-CulturalPsychologycanCross-CulturalPsychologyAdditionalserviceshttp://jcc.sagepub/cgi/alertsEmailAlerts:http://jcc.sagepub/subscriptionsSubscriptions:http://.sagepub/journalsReprints.navReprints:http://.sagepub/journalsPermissions.navPermissions:http://jcc.sagepub/content/41/2/135.refs.htmlCitations:2010VersionIACCP-InternationalAssociationCross-CulturalPsychology2014jcc.sagepubDownloadedfromIACCP-InternationalAssociationCross-CulturalPsychology2014jcc.sagepubDo",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.docin.com",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "cultural anthropology WEIRD psychology cross-cultural cognition Henrich"
+          },
+          {
+            "title": "Cross-cultural research on anomalous experiences: Theoretical issues and methodological challenges.",
+            "url": "https://doi.org/10.1037%2Fcns0000188",
+            "snippet": "Citation Maraldi, E. d. O., & Krippner, S. (2019). Cross-cultural research on anomalous experiences: Theoretical issues and methodological challenges. Psychology of Consciousness: Theory, Research,",
+            "score": null,
+            "source": "bocha",
+            "domain": "doi.org",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "cultural anthropology WEIRD psychology cross-cultural cognition Henrich"
+          },
+          {
+            "title": "cross-cultural psychology是什么意思_海词词典",
+            "url": "http://m.corp.dict.cn/cross-cultural%20psychology",
+            "snippet": "cross-cultural psychology 英 美 释义 用例 更多 跨文化心理学 例句 临近单词 ©2003 - 2025 海词词典(Dict.cn)",
+            "score": null,
+            "source": "bocha",
+            "domain": "m.corp.dict.cn",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "cultural anthropology WEIRD psychology cross-cultural cognition Henrich"
+          },
+          {
+            "title": "Cross-cultural psychology",
+            "url": "https://www.researchgate.net/publication/330814693_Cross-cultural_psychology",
+            "snippet": "Chapter January 2019 DOI: 10.4324/9780429000959-6 In book: An Introduction to the Psychology of Humor (pp.107-122) Authors: This person is not on ResearchGate, or hasn't claimed this research yet. Request full-text PDF To read the full-text of this research, you can request a copy directly from the author. Request full-text To read the full-text of this research, you can request a copy directly from the author. Discover the world's research 25+ million members 160+ million publication pages No full-text available To read the full-text of this research, you can request a copy directly from the author. Request full-text PDF Citations (17) References (1) ... Research which ignores or overlooks the effects of cultural environments can therefore be less than rigorous, can be biased, can offer l",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.researchgate.net",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "cultural anthropology WEIRD psychology cross-cultural cognition Henrich"
+          },
+          {
+            "title": "A Review on the Major Theoretical models of Cross-cultural Psychology-《读与写(教育教学刊)》2015年11期-中国知网",
+            "url": "https://mall.cnki.net/magazine/Article/DYXT201511001.htm",
+            "snippet": "2015年11期 2019年05期 The rising of cross-cultural psychology provides good theoretical explanations for learners and researchers to learn and study the psychological similarities and differences of different cultures.This paper makes a general introduce of the major theories and models of cross-cultural psychology,and then makes some tentative critiques on the limitations of these models. (共2页) 关键词 cross-cultural psychology individualism collectivism 安装手机知网App 开通会员更优惠,尊享更多超值权益 立即开通 >",
+            "score": null,
+            "source": "bocha",
+            "domain": "mall.cnki.net",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "cultural anthropology WEIRD psychology cross-cultural cognition Henrich"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "algorithmic cognitive models ACT-R Bayesian brain reinforcement learning human decision",
+        "researchGoal": "计算认知模型",
+        "category": "general",
+        "intentTokens": [
+          "algorithmic",
+          "cognitive",
+          "models",
+          "act-r",
+          "bayesian",
+          "brain",
+          "reinforcement",
+          "learning",
+          "human",
+          "decision",
+          "计算认知模型"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "algorithmic cognitive models ACT-R Bayesian brain reinforcement learning human decision"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.3333,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Bayesian Reinforcement Learning With Limited Cognitive Load",
+            "url": "https://direct.mit.edu/opmi/article/doi/10.1162/opmi_a_00132/120612/Bayesian-Reinforcement-Learning-With-Limited",
+            "snippet": "This work presents capacity-limited Bayesian reinforcement learning as a normative framework unifying reinforcement learning, Bayesian decision-making, and rate-distortion theory to model human-like bounded rationality and processing constraints in learning and decision tasks under limited cognitive resources.",
+            "score": null,
+            "source": "grok",
+            "domain": "direct.mit.edu",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "algorithmic cognitive models ACT-R Bayesian brain reinforcement learning human decision"
+          },
+          {
+            "title": "Holistic Reinforcement Learning: The Role of Structure and Attention",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1364661319300361",
+            "snippet": "The article discusses how Bayesian cognitive models explain structured learning in categorization similar to reinforcement learning tasks, proposing holistic reinforcement learning incorporating structure, attention, and Bayesian principles for more human-like behavior.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.sciencedirect.com",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "algorithmic cognitive models ACT-R Bayesian brain reinforcement learning human decision"
+          },
+          {
+            "title": "Decision Theory, Reinforcement Learning and the Brain",
+            "url": "http://www.gatsby.ucl.ac.uk/~mandana/RLRG/dtfinal.pdf",
+            "snippet": "This review outlines a coherent Bayesian approach to decision-making that unifies Markov decision processes, signal detection, sequential sampling, and exploration, contrasting model-based and model-free reinforcement learning algorithms and their neural implementations in the brain.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.gatsby.ucl.ac.uk",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "algorithmic cognitive models ACT-R Bayesian brain reinforcement learning human decision"
+          },
+          {
+            "title": "Bayesian learning theory applied to human cognition",
+            "url": "https://www2.bcs.rochester.edu/sites/robbie/JacobsKruschke_cogsci.pdf",
+            "snippet": "Probabilistic Bayesian models based on Bayes' rule provide a rational framework for human cognition, covering inference, parameter learning, and structure learning in Bayesian networks, with applications to combining prior beliefs and observations in decision-making and perception.",
+            "score": null,
+            "source": "grok",
+            "domain": "www2.bcs.rochester.edu",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "algorithmic cognitive models ACT-R Bayesian brain reinforcement learning human decision"
+          },
+          {
+            "title": "Bayesian reinforcement learning: A basic overview",
+            "url": "https://www.sciencedirect.com/science/article/pii/S1074742724000352",
+            "snippet": "The paper reviews Bayesian models of conditioning, embedding the Rescorla-Wagner rule in Bayesian contexts with extensions like Kalman filtering variants and latent cause models, linking uncertainty to learning rates for a principled account of classical conditioning and broader reinforcement phenomena.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.sciencedirect.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "algorithmic cognitive models ACT-R Bayesian brain reinforcement learning human decision"
+          },
+          {
+            "title": "An Algorithmic Model of Decision Making in the Human Brain",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149951/",
+            "snippet": "This study proposes a model predictive control (MPC) algorithm for interactions between hippocampus and prefrontal cortex in decision-making, offering an algorithmic view of closed-loop control for action correction and efficient human decision processes in dynamic environments.",
+            "score": null,
+            "source": "grok",
+            "domain": "pmc.ncbi.nlm.nih.gov",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "algorithmic cognitive models ACT-R Bayesian brain reinforcement learning human decision"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "emergent abilities large language models scaling laws 2024",
+        "researchGoal": "LLM涌现能力证据",
+        "category": "general",
+        "intentTokens": [
+          "emergent",
+          "abilities",
+          "large",
+          "language",
+          "models",
+          "scaling",
+          "laws",
+          "llm涌现能力证据"
+        ],
+        "engineUsed": [
+          "bocha"
+        ],
+        "subQueries": [
+          "emergent abilities large language models scaling laws 2024"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.3333,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "[2310.03262] Predicting Emergent Abilities with Infinite Resolution Evaluation – arxiv",
+            "url": "https://arxiv.org/abs/2310.03262",
+            "snippet": "Computer Science > Computation and Language\narXiv:2310.03262(cs)\n[Submitted on 5 Oct 2023 (v1), last revised 17 Apr 2024 (this version, v3)]\nTitle: Predicting Emergent Abilities with Infinite Resolution Evaluation\nAuthors: Shengding Hu,Xin Liu,Xu Han,Xinrong Zhang,Chaoqun He,Weilin Zhao,Yankai Lin,Ning Ding,Zebin Ou,Guoyang Zeng,Zhiyuan Liu,Maosong Sun\nAbstract: The scientific scale-up of large language models (LLMs) necessitates a comprehensive understanding of their scaling properties. However, the existing literature on the scaling properties only yields an incomplete answer: optimization loss decreases predictably as the model size increases, in line with established scaling law; yet no scaling law for task has been established and the task performances are far from predictable du",
+            "score": null,
+            "source": "bocha",
+            "domain": "arxiv.org",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "emergent abilities large language models scaling laws 2024"
+          },
+          {
+            "title": "[2503.05788] Emergent Abilities in Large Language Models: A Survey – arxiv",
+            "url": "https://arxiv.org/abs/2503.05788",
+            "snippet": "Computer Science > Machine Learning\narXiv:2503.05788(cs)\n[Submitted on 28 Feb 2025 (v1), last revised 14 Mar 2025 (this version, v2)]\nTitle: Emergent Abilities in Large Language Models: A Survey\nAuthors: Leonardo Berti,Flavio Giorgi,Gjergji Kasneci\nAbstract: Large Language Models (LLMs) are leading a new technological revolution as one of the most promising research streams toward artificial general intelligence. The scaling of these models, accomplished by increasing the number of parameters and the magnitude of the training datasets, has been linked to various so-called emergent abilities that were previously unobserved. These emergent abilities, ranging from advanced reasoning and in-context learning to coding and problem-solving, have sparked an intense scientific debate: Are they",
+            "score": null,
+            "source": "bocha",
+            "domain": "arxiv.org",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "emergent abilities large language models scaling laws 2024"
+          },
+          {
+            "title": "LLM 涌现能力",
+            "url": "https://f0jb1v8xcai.feishu.cn/wiki/JPJgwf74ginUjkk0lChcUpRKnGf",
+            "snippet": "一般而言,模型的规模越大,模型在下游任务上的能力越多、越强。随着最近的新的模型的提出,大规模的语言模型出现了很多超乎研究者意料的能力。 ​\n我们将这些现象称为涌现能力,即在小模型上没有出现,但是在大模型上出现的不可预测的能力。 ​\n​\nAn ability is emergent if it is not present in smaller models but is present in larger models. ​\n​\n​\n1.\nScaling Law ​\n论文  Scaling laws for neural language models  提出缩放法则, ​\n•\n模型的性能强烈依赖于模型的规模,具体包括: 参数数量 、 数据集大小 和 计算量 ,最后的模型的效果(图中表现为loss值降低)会随着三者的指数增加而线性提高 ​\n​\n​\nscaling law 一个重要作用就是可以预测模型的性能。 ​\n​\nBeyond scaling: ​\n模型仍然有可能通过数据,算法的改进在更小规模出现emergence. 比如在BIG-Bench任务上,LaMDA在137B,GPT-3在175B上出现emergent ability,而PaLM在62B就可以出现 ​\n​\n2.\nEmergent Ability ​\nEmergent Abilities of Large Language Models ​\n2.1\nIn Context Learning:基于普通提示的涌现能力 ​\n即最常见的prompt:给定一个提示,模型能在不更新的参数的情况下给出回复。 ​\n可以发现,当模型规模在一定范围内时( 大多FLOPs在10^22以内 ),模型的能力并没有随着模型规模的提升而提高;当模型超过一个临界值时,效果会马上提升,而且这种提升和模型的结构并没有明显的关系。 ​\n​\nF L OP",
+            "score": null,
+            "source": "bocha",
+            "domain": "f0jb1v8xcai.feishu.cn",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "emergent abilities large language models scaling laws 2024"
+          },
+          {
+            "title": "LLM 涌现能力",
+            "url": "https://docs.feishu.cn/article/wiki/JPJgwf74ginUjkk0lChcUpRKnGf",
+            "snippet": "LLM\n涌现能力\n一般而言,模型的规模越大,模型在下游任务上的能力越多、越强。随着最近的新的模型的提出,大规模的语言模型出现了很多超乎研究者意料的能力。\n我们将这些现象称为涌现能力,即在小模型上没有出现,但是在大模型上出现的不可预测的能力。\nAn\nability\nis\nemergent\nif\nit\nis\nnot\npresent\nin\nsmaller\nmodels\nbut\nis\npresent\nin\nlarger\nmodels.\nScaling\nLaw\n论文\nScaling\nlaws\nfor\nneural\nlanguage\nmodels\n提出缩放法则,\n模型的性能强烈依赖于模型的规模,具体包括:参数数量、数据集大小和计算量,最后的模型的效果(图中表现为loss值降低)会随着三者的指数增加而线性提高\nscaling\nlaw\n一个重要作用就是可以预测模型的性能。\nBeyond\nscaling:\n模型仍然有可能通过数据,算法的改进在更小规模出现emergence.\n比如在BIG-Bench任务上,LaMDA在137B,GPT-3在175B上出现emergent\nability,而PaLM在62B就可以出现\nEmergent\nAbility\nEmergent\nAbilities\nof\nLarge\nLanguage\nModels\nIn\nContext\nLearning:基于普通提示的涌现能力\n即最常见的prompt:给定一个提示,模型能在不更新的参数的情况下给出回复。\n可以发现,当模型规模在一定范围内时(大多FLOPs在10^22以内),模型的能力并没有随着模型规模的提升而提高;当模型超过一个临界值时,效果会马上提升,而且这种提升和模型的结构并没有明显的关系。\n$FLOPs=\n2*10^{22}\n\\\n(13B\n\\\nparameters)\n$\nChain\nof\nThought:基于增强",
+            "score": null,
+            "source": "bocha",
+            "domain": "docs.feishu.cn",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "emergent abilities large language models scaling laws 2024"
+          },
+          {
+            "title": "大模型的涌现能力(Emergent Abilities of LLM)-CSDN博客",
+            "url": "https://blog.csdn.net/lgzlgz3102/article/details/130037301",
+            "snippet": "来源:知乎 海狸同学 文章编辑来源  人工智能前沿讲习 https://zhuanlan.zhihu.com/p/609339534 论文名称:Emergent Abilities of Large Language Models 论文链接:https://arxiv.org/pdf/2206.07682.pdf 论文来源:Google&Deepmind 论文讨论了LLM中的emergent",
+            "score": null,
+            "source": "bocha",
+            "domain": "blog.csdn.net",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "emergent abilities large language models scaling laws 2024"
+          },
+          {
+            "title": "Densing Law of LLMs,arXiv - CS - Artificial Intelligence - X-MOL",
+            "url": "https://www.x-mol.com/paper/1865223637583622144",
+            "snippet": "Large Language Models (LLMs) have emerged as a milestone in artificialintelligence, and their performance can improve as the model size increases.However, this scaling brings great challenges to training and inferenceefficiency, particularly for deploying LLMs in resource-constrainedenvironments, and the scaling trend is becoming increasingly unsustainable.This paper introduces the concept of ``\\textit{capacity density}'' as a newmetric to evaluate the quality of the LLMs across different scales anddescribes the trend of LLMs in terms of both effectiveness and efficiency. Tocalculate the capacity density of a given target LLM, we first introduce a setof reference models and develop a scaling law to predict the downstreamperformance of these reference models based on their parameter sizes.",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.x-mol.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "emergent abilities large language models scaling laws 2024"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "complex systems emergence self-organization criticality collective intelligence",
+        "researchGoal": "复杂系统涌现理论",
+        "category": "general",
+        "intentTokens": [
+          "complex",
+          "systems",
+          "emergence",
+          "self-organization",
+          "criticality",
+          "collective",
+          "intelligence",
+          "复杂系统涌现理论"
+        ],
+        "engineUsed": [
+          "bocha"
+        ],
+        "subQueries": [
+          "complex systems emergence self-organization criticality collective intelligence"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0.1667,
+          "maxDomainRatio": 0.3333,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": " Self-organization, emergence and the architecture of complexity - 道客巴巴 ",
+            "url": "https://www.doc88.com/p-472422526760.html",
+            "snippet": "Self-organization, Emergence and the Architecture of Complexity Francis HEYLIGHEN* Transdisciplinary Research Group, Free University of Brussels, Pleinlaan 2, B-1050 Brussels, Belgium ABSTRACT. It is argued that the problems of emergence and the architecture of complexity can be solved by analysing the self-organizing evolution of complex systems. A generalized, distributed variation-selection model is proposed, in which internal and external aspects of selection and variation are contrasted. “Relational closure” is introduced as an internal selection criterion. A possible application of the theory in the form of a pattern directed computer system for supporting complex problem-solving is sketched. 1 Emergence is a classical concept in systems theory, where it denotes the principle that th",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.doc88.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "complex systems emergence self-organization criticality collective intelligence"
+          },
+          {
+            "title": "Emergence in Organic Computing Systems: Discussion of a Controversial Concept  SpringerLink",
+            "url": "https://rd.springer.com/chapter/10.1007/11839569_1",
+            "snippet": "Abstract Philosophy of mind has investigated the emergent behavior of complex systems for more than a century. However, terms such as “weak” or “strong” emergence are hardly applicable to intelligent technical systems. Organic Computing has the goal to utilize concepts such as emergence and self-organization to build complex technical systems. At first glance this seems to be a contradiction, but: These systems must be reliable and trustworthy! In order to measure, to control, and even to design emergence, a new notion or definition of emergence is needed. This article first describes the definition of emergence as used in philosophy of mind because this definition is often misunderstood or misinterpreted. Then, some very recent approaches for definitions of emergence in more or less techn",
+            "score": null,
+            "source": "bocha",
+            "domain": "rd.springer.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "complex systems emergence self-organization criticality collective intelligence"
+          },
+          {
+            "title": "Information and Self-Organization A Macroscopic Approach to Complex Systems 3rd在线阅读_爱问共享资料",
+            "url": "http://ishare.iask.sina.com.cn/f/38342635.html",
+            "snippet": "SpringerComplexitySpringerComplexityisapublicationprogram,cuttingacrossalltraditionaldisciplinesofsciencesaswellasengineering,economics,medicine,psychologyandcomputersciences,whichisaimedatresearchers,studentsandpractitionersworkinginthefieldofcomplexsystemsComplexSystemsaresystemsthatcomprisemanyinteractingpartswiththeabilitytogenerateanewqualityofmacroscopiccollectivebehaviorthroughselforganization,eg,thespontaneousformationoftemporal,spatialorfunctionalstructuresThisrecognition,thatthecollectivebehaviorofthewholesystemcannotbesimplyinferredfromtheunderstandingofthebehavioroftheindividualcomponents,hasledtovariousnewconceptsandsophisticatedtoolsofcomplexityThemainconceptsandtoolswithsometimesoverlappingcontentsandmethodologiesarethetheoriesofselforganization,complexsystems,synergetics,d",
+            "score": null,
+            "source": "bocha",
+            "domain": "ishare.iask.sina.com.cn",
+            "matchedTokens": 3,
+            "relevanceScore": 0.62,
+            "trustedDomain": true,
+            "noiseDomain": false,
+            "finalScore": 0.62,
+            "subQuery": "complex systems emergence self-organization criticality collective intelligence"
+          },
+          {
+            "title": "Three-event fused BKB with equal weight.  Download Scientific Diagram",
+            "url": "https://www.researchgate.net/figure/Three-event-fused-BKB-with-equal-weight_fig5_319658790",
+            "snippet": "Source publication Article Full-text available Sep 2017 Complex systems consist of multiple interacting subsystems, whose nonlinear interactions can result in unanticipated (emergent) system events. Es of gene regulation. In (Santos and Zhao 2017) , the authors proposed a quantitative definition of emergence based on deviations from the majority and minority opinions observed in each subsystem of tomatically detect emergent properties using supervised machine learning techniques called Bayesian Knowledge Bases (BKBs). ... Emergence phenomena in self-organizing systems: a systematic literature review of concepts, researches, and future prospects Article May 2020 J ORG COMP ELECT COhese systems as self-organizing. After implementing self-organizing systems, new behaviors known as emergence f",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.researchgate.net",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "complex systems emergence self-organization criticality collective intelligence"
+          },
+          {
+            "title": "1998 self organized criticality. emergent complex behavior in physical and biological systems jensen liv)_原版电子书 - 道客巴巴",
+            "url": "https://www.doc88.com/p-0901515414972.html",
+            "snippet": "图案背景 纯色背景 上传我的文档 下载 打印 视图 标记 批注 批注本地保存成功,开通会员云端永久保存 去开通 粉丝量:7 从事显现网络技术工作,了解各种网络相关技术 下载此文档 相关 目录 笔记 书签",
+            "score": null,
+            "source": "bocha",
+            "domain": "www.doc88.com",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "complex systems emergence self-organization criticality collective intelligence"
+          },
+          {
+            "title": "Self-organization in multi-agent systems  The Knowledge Engineering Review",
+            "url": "https://dl.acm.org/doi/10.1017/S0269888905000494",
+            "snippet": "article Share on 51 citation 0 Downloads Metrics Last 12 Months 0 Last 6 weeks 0 Contents The Knowledge Engineering Review Abstract This paper is the synthesis of joint work realised in a technical forum group within the AgentLink III NoE framework, which elaborated on issues concerning self-organization and emergence in multi-agent systems (MAS). The work concluded on a common definition of the concepts of self-organization and emergence in MAS and the associated properties and characteristics. Also it developed towards an approach for selecting self-organization mechanisms using a number of selected reference case studies and a set of evaluation criteria. References [1] Ali, S et al. , 1998, The question concerning emergence: implication for artificiality. In Dubois, DM (ed.), First Comp",
+            "score": null,
+            "source": "bocha",
+            "domain": "dl.acm.org",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "complex systems emergence self-organization criticality collective intelligence"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "information theory integrated information free energy principle intelligence",
+        "researchGoal": "信息论与智能",
+        "category": "general",
+        "intentTokens": [
+          "information",
+          "theory",
+          "integrated",
+          "free",
+          "energy",
+          "principle",
+          "intelligence",
+          "信息论与智能"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "information theory integrated information free energy principle intelligence"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.1667,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Bridging integrated information theory and the free-energy principle in living neuronal networks",
+            "url": "https://arxiv.org/abs/2510.04084",
+            "snippet": "This 2025 preprint empirically investigates the relationship between Integrated Information Theory (IIT) and the Free Energy Principle (FEP) in living neuronal networks. It explores how integrated information (Φ), seen as the substrate of consciousness in IIT, behaves under variational Bayesian inference in FEP. The study provides evidence linking IIT's physical account of consciousness with FEP's functional perspective, advancing a unified framework for consciousness mechanisms and its adaptive roles in intelligence and phenomenology.",
+            "score": null,
+            "source": "grok",
+            "domain": "arxiv.org",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "information theory integrated information free energy principle intelligence"
+          },
+          {
+            "title": "An Integrated World Modeling Theory (IWMT) of Consciousness: Combining Integrated Information and Global Neuronal Workspace Theories With the Free Energy Principle and Active Inference Framework",
+            "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2020.00030/full",
+            "snippet": "Published in 2020, this paper proposes Integrated World Modeling Theory (IWMT) to resolve debates in consciousness studies. It integrates IIT (quantifying consciousness via Φ) and Global Neuronal Workspace Theory with the Free Energy Principle and Active Inference (FEP-AI). IWMT suggests integrated information entails consciousness only in systems generating coherent world models via perspectival frames, linking informational integration to surprise minimization for adaptive intelligence and solving aspects of the hard problem.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.frontiersin.org",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "information theory integrated information free energy principle intelligence"
+          },
+          {
+            "title": "Phi fluctuates with surprisal: An empirical pre-study for the synthesis of the free energy principle and integrated information theory",
+            "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011346",
+            "snippet": "This 2023 study in PLOS Computational Biology examines empirical links between IIT's Φ (integrated information) and FEP's surprisal (Bayesian surprise). It finds Φ fluctuates with surprisal, providing a pre-study for synthesizing FEP (minimizing free energy/surprise) and IIT. This aims to unify frameworks for understanding consciousness and intelligence as systems minimizing surprise while maximizing integrated causal structures.",
+            "score": null,
+            "source": "grok",
+            "domain": "journals.plos.org",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "information theory integrated information free energy principle intelligence"
+          },
+          {
+            "title": "The free-energy principle: a unified brain theory?",
+            "url": "https://www.nature.com/articles/nrn2787",
+            "snippet": "Karl Friston's seminal 2010 review in Nature Reviews Neuroscience introduces the free-energy principle as a unified account of action, perception, and learning. It optimizes to minimize surprise (or free energy), linking to information theory, Bayesian inference, and other brain theories. This foundational work inspires integrations with IIT for explaining intelligence and consciousness as emergent from minimizing prediction error in complex systems.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.nature.com",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "information theory integrated information free energy principle intelligence"
+          },
+          {
+            "title": "Integrated Information Theory (IIT) 4.0: Formulating the properties of phenomenal existence in physical terms",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10581496",
+            "snippet": "This 2023 update (IIT 4.0) by Tononi and colleagues formalizes consciousness as identical to integrated information (Φ) in physical systems, emphasizing intrinsic causal structures. While primarily IIT-focused, it relates to broader information-theoretic approaches like FEP in consciousness research, providing a quantitative basis for phenomenal experience that complements functional accounts of intelligence and adaptive inference under free energy minimization.",
+            "score": null,
+            "source": "grok",
+            "domain": "pmc.ncbi.nlm.nih.gov",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "information theory integrated information free energy principle intelligence"
+          },
+          {
+            "title": "Free energy principle",
+            "url": "https://en.wikipedia.org/wiki/Free_energy_principle",
+            "snippet": "The Free Energy Principle (FEP), developed by Karl Friston, is a mathematical framework in information physics stating self-organizing systems minimize variational free energy (upper bound on surprise) to maintain existence. It explains perception, action, and learning in brains and potentially intelligence. Often connected to IIT in discussions of consciousness, as both use information-theoretic measures for adaptive behavior and unified theories of mind.",
+            "score": null,
+            "source": "grok",
+            "domain": "en.wikipedia.org",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "information theory integrated information free energy principle intelligence"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "cybernetics Ashby variety control feedback adaptation modern AI",
+        "researchGoal": "控制论与AI",
+        "category": "general",
+        "intentTokens": [
+          "cybernetics",
+          "ashby",
+          "variety",
+          "control",
+          "feedback",
+          "adaptation",
+          "modern",
+          "控制论与ai"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "cybernetics Ashby variety control feedback adaptation modern AI"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.1667,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Ashby's Law of Requisite Variety",
+            "url": "https://conikeec.substack.com/p/ashbys-law-of-requisite-variety",
+            "snippet": "W. Ross Ashby, a key figure in cybernetics, formulated the Law of Requisite Variety stating 'only variety can destroy variety.' To control a complex system, the controller must match or exceed its variety (flexibility/states). This foundational principle applies to adaptation, feedback, and regulation in systems. Modern implications include generative AI, where models must handle environmental complexity through adaptive responses, linking cybernetics to contemporary AI challenges in robotics and complex environments.",
+            "score": null,
+            "source": "grok",
+            "domain": "conikeec.substack.com",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cybernetics Ashby variety control feedback adaptation modern AI"
+          },
+          {
+            "title": "An Introduction to Cybernetics by W. Ross Ashby",
+            "url": "https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf",
+            "snippet": "Ashby's seminal 1956 book introduces cybernetics principles: feedback, stability, regulation, ultrastability, and the Law of Requisite Variety. It explores control and communication in machines and organisms, emphasizing how systems adapt via transformations, black boxes, and information flow. Core to understanding variety in control mechanisms, it remains foundational for studying adaptation and feedback in both biological and artificial systems, with direct relevance to modern AI's regulatory challenges.",
+            "score": null,
+            "source": "grok",
+            "domain": "ashby.info",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cybernetics Ashby variety control feedback adaptation modern AI"
+          },
+          {
+            "title": "Variety (cybernetics) - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Variety_(cybernetics)",
+            "snippet": "Variety, introduced by Ashby, measures possible states in a system. The Law of Requisite Variety states that for effective regulation, a control system's variety must at least match the disturbance variety (only variety can absorb variety). This principle underpins cybernetic control, feedback, and adaptation, influencing modern views on complex systems including AI, where controllers need sufficient response diversity to manage unpredictable inputs and maintain stability.",
+            "score": null,
+            "source": "grok",
+            "domain": "en.wikipedia.org",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cybernetics Ashby variety control feedback adaptation modern AI"
+          },
+          {
+            "title": "The Law of Requisite Variety in Machine Learning: Navigating Complexity through Adaptive Systems",
+            "url": "https://medium.com/the-modern-scientist/the-law-of-requisite-variety-in-machine-learning-navigating-complexity-through-adaptive-systems-b8af15b1bfc8",
+            "snippet": "Applying Ashby's Law to modern machine learning: algorithms must possess response complexity proportional to real-world data variety for effective control and adaptation. This cybernetic principle guides robust, adaptive AI model design, enabling handling of multifaceted environments through sufficient internal variety in learning systems, directly connecting classic cybernetics feedback/control to contemporary AI development.",
+            "score": null,
+            "source": "grok",
+            "domain": "medium.com",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cybernetics Ashby variety control feedback adaptation modern AI"
+          },
+          {
+            "title": "AI as a conduit for management cybernetics",
+            "url": "https://www.databricks.com/blog/ai-conduit-management-cybernetics",
+            "snippet": "Modern AI enhances management cybernetics by improving requisite variety via real-time feedback loops and analytics. Rooted in Ashby's principle, organizations use AI to boost adaptive capacity against environmental complexity. This integrates feedback, control, and adaptation from cybernetics into AI-driven systems for dynamic regulation in volatile settings, bridging classic theory to practical enterprise AI applications.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.databricks.com",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cybernetics Ashby variety control feedback adaptation modern AI"
+          },
+          {
+            "title": "Requisite Variety - an overview | ScienceDirect Topics",
+            "url": "https://www.sciencedirect.com/topics/computer-science/requisite-variety",
+            "snippet": "Ashby's Law of Requisite Variety: in regulation, only variety can destroy variety; controllers need sufficient action variety to counter perturbations. Applied across cybernetics, it influences modern AI and computational systems by emphasizing diversity for compensation and adaptation. The principle supports feedback-based learning and control in complex environments, remaining relevant for designing adaptive artificial intelligence.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.sciencedirect.com",
+            "matchedTokens": 7,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "cybernetics Ashby variety control feedback adaptation modern AI"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "alignment safety interpretability mechanistic interpretability constitutional AI red teaming",
+        "researchGoal": "AI对齐安全研究",
+        "category": "general",
+        "intentTokens": [
+          "alignment",
+          "safety",
+          "interpretability",
+          "mechanistic",
+          "constitutional",
+          "red",
+          "teaming",
+          "ai对齐安全研究"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "alignment safety interpretability mechanistic interpretability constitutional AI red teaming"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.3333,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Core Views on AI Safety: When, Why, What, and How",
+            "url": "https://www.anthropic.com/news/core-views-on-ai-safety",
+            "snippet": "Anthropic outlines its approach to AI safety, emphasizing multi-faceted methods including scaling supervision, mechanistic interpretability for reverse-engineering neural networks, process-oriented learning, and red-teaming. Mechanistic interpretability is highlighted as key to auditing models for unsafe aspects or providing safety guarantees, linking directly to alignment challenges in detecting undesirable behaviors.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.anthropic.com",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "alignment safety interpretability mechanistic interpretability constitutional AI red teaming"
+          },
+          {
+            "title": "Aligning AI Through Internal Understanding: The Role of Interpretability",
+            "url": "https://arxiv.org/html/2509.08592v1",
+            "snippet": "This paper advocates treating mechanistic interpretability as a core design principle for alignment, providing causal insights into misaligned reasoning that behavioral approaches (RLHF, Constitutional AI, red teaming) overlook. It discusses augmenting red teaming, targeted circuit modifications, and hybrid pipelines combining interpretability with behavioral methods for safer AI.",
+            "score": null,
+            "source": "grok",
+            "domain": "arxiv.org",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "alignment safety interpretability mechanistic interpretability constitutional AI red teaming"
+          },
+          {
+            "title": "Building Safer AI: Interpretability, Drives, and Alignment",
+            "url": "https://medium.com/@pdulepet/building-safer-ai-interpretability-drives-and-alignment-8996fa36f71c",
+            "snippet": "The article positions mechanistic interpretability as foundational for AI safety, addressing instrumental drives and model internals. It traces alignment evolution from RLHF to Constitutional AI, arguing interpretability provides essential understanding to prevent misaligned behaviors and build reliable systems atop technical foundations.",
+            "score": null,
+            "source": "grok",
+            "domain": "medium.com",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "alignment safety interpretability mechanistic interpretability constitutional AI red teaming"
+          },
+          {
+            "title": "Mechanistic Interpretability for AI Safety -- A Review",
+            "url": "https://arxiv.org/abs/2404.14082",
+            "snippet": "This comprehensive review by Bereska and Gavves explores mechanistic interpretability as reverse-engineering neural networks into human-understandable mechanisms for granular, causal understanding. It assesses benefits for AI safety, including improved alignment, control, and value alignment, while discussing risks like capability acceleration and dual-use concerns in ensuring safe AI systems.",
+            "score": null,
+            "source": "grok",
+            "domain": "arxiv.org",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "alignment safety interpretability mechanistic interpretability constitutional AI red teaming"
+          },
+          {
+            "title": "Interpretability is the best path to alignment",
+            "url": "https://www.lesswrong.com/posts/DBn83cvA6PDeq8o5x/interpretability-is-the-best-path-to-alignment",
+            "snippet": "The post argues mechanistic interpretability offers a more robust alignment path than behavioral methods like RLHF or Constitutional AI. It enables causal auditing via mechanistic reports, addressing innate harms that surface-level techniques miss, positioning interpretability as superior for reliable, short-term alignment in powerful AI systems.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.lesswrong.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "alignment safety interpretability mechanistic interpretability constitutional AI red teaming"
+          },
+          {
+            "title": "Constitutional AI: Harmlessness from AI Feedback",
+            "url": "https://www-cdn.anthropic.com/7512771452629584566b6303311496c262da1006/Anthropic_ConstitutionalAI_v2.pdf",
+            "snippet": "Anthropic introduces Constitutional AI (CAI), training models with a 'constitution' of principles for self-evaluation, reducing reliance on human feedback. It improves harmlessness-helpfulness trade-offs over RLHF, enhances transparency, and increases red-teaming resistance while enabling scalable, principled alignment with ethical standards.",
+            "score": null,
+            "source": "grok",
+            "domain": "www-cdn.anthropic.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "alignment safety interpretability mechanistic interpretability constitutional AI red teaming"
+          }
+        ],
+        "subErrors": []
+      },
+      {
+        "query": "human computer interaction mixed initiative systems AI copilots trust calibration",
+        "researchGoal": "HCI与人机协作",
+        "category": "general",
+        "intentTokens": [
+          "human",
+          "computer",
+          "interaction",
+          "mixed",
+          "initiative",
+          "systems",
+          "copilots",
+          "trust",
+          "calibration",
+          "hci与人机协作"
+        ],
+        "engineUsed": [
+          "grok"
+        ],
+        "subQueries": [
+          "human computer interaction mixed initiative systems AI copilots trust calibration"
+        ],
+        "quality": {
+          "relevanceRatio": 1,
+          "relevantCount": 6,
+          "trustedDomainRatio": 0,
+          "maxDomainRatio": 0.1667,
+          "fallbackReasons": []
+        },
+        "results": [
+          {
+            "title": "Measuring and Understanding Trust Calibrations for ...",
+            "url": "https://dl.acm.org/doi/full/10.1145/3544548.3581197",
+            "snippet": "This 2023 CHI paper reviews over 1000 publications and identifies 96 studies focused on calibrating user trust in automated systems. It provides a comprehensive overview of methods and findings in trust calibration within human-computer interaction for AI and automation.",
+            "score": null,
+            "source": "grok",
+            "domain": "dl.acm.org",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "human computer interaction mixed initiative systems AI copilots trust calibration"
+          },
+          {
+            "title": "A Quantum Model of Trust Calibration in Human–AI Interactions",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10528121",
+            "snippet": "2023 study proposes a quantum-inspired model for trust calibration in human-AI settings. It uses mixed-methods experiments (including WoZ setups with mixed-initiative interaction) to explore evolving reliability judgments and trust dynamics in collaborative scenarios.",
+            "score": null,
+            "source": "grok",
+            "domain": "pmc.ncbi.nlm.nih.gov",
+            "matchedTokens": 6,
+            "relevanceScore": 1,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 1,
+            "subQuery": "human computer interaction mixed initiative systems AI copilots trust calibration"
+          },
+          {
+            "title": "How Users Perceive Mixed-Initiative AI: Attitudes Toward ...",
+            "url": "https://arxiv.org/html/2602.01481v1",
+            "snippet": "2026 arXiv paper investigates user perceptions in mixed-initiative AI systems for problem-solving. It compares assistance modes (e.g., user-triggered vs. timer-based), showing inactivity-triggered help improves attitudes, discusses trust calibration, agency, and design implications for collaborative AI.",
+            "score": null,
+            "source": "grok",
+            "domain": "arxiv.org",
+            "matchedTokens": 5,
+            "relevanceScore": 0.8333,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.8333,
+            "subQuery": "human computer interaction mixed initiative systems AI copilots trust calibration"
+          },
+          {
+            "title": "Trust-calibration interaction design for AI contract review tools",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S1071581924001940",
+            "snippet": "A 2025 study develops ContractMind, an AI contract review tool using context-centered design with attorneys. It identifies 7 interactive components to enhance trust calibration, finding users prefer evidence from shared knowledge bases over explanations, informing future human-AI collaborative tools.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.sciencedirect.com",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "human computer interaction mixed initiative systems AI copilots trust calibration"
+          },
+          {
+            "title": "Calibrating Trust in Human-AI Collaboration: Systematically ...",
+            "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/197399/WonjiDoh_Thesis_final.pdf?sequence=1",
+            "snippet": "2025 master's thesis introduces the Human-AI-System Concordance (HASC) matrix to predict and prevent overreliance. It tests Cognitive Forcing Functions like active verification, showing they improve accuracy, reduce overreliance, and support better trust calibration in human-AI systems.",
+            "score": null,
+            "source": "grok",
+            "domain": "deepblue.lib.umich.edu",
+            "matchedTokens": 4,
+            "relevanceScore": 0.6667,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.6667,
+            "subQuery": "human computer interaction mixed initiative systems AI copilots trust calibration"
+          },
+          {
+            "title": "Calibrating Trust in AI-Assisted Decision Making",
+            "url": "https://www.ischool.berkeley.edu/sites/default/files/sproject_attachments/humanai_capstonereport-final.pdf",
+            "snippet": "UC Berkeley capstone report explores trust calibration in human-AI partnerships. It examines explainable AI from a human-centered view, finds explanations can sometimes harm calibration (especially for novices), and proposes resources for designers to create better explainable interfaces for decision support.",
+            "score": null,
+            "source": "grok",
+            "domain": "www.ischool.berkeley.edu",
+            "matchedTokens": 3,
+            "relevanceScore": 0.5,
+            "trustedDomain": false,
+            "noiseDomain": false,
+            "finalScore": 0.5,
+            "subQuery": "human computer interaction mixed initiative systems AI copilots trust calibration"
+          }
+        ],
+        "subErrors": []
+      }
+    ],
+    "errors": []
+  },
+  "extract": {
+    "question": "人类心智模型与人工智能涌现智慧：机制、比较、协作与普通人行动指南",
+    "mode": "deep",
+    "generatedAt": "2026-03-06T02:56:54.354Z",
+    "stats": {
+      "learningCount": 21,
+      "sourceCount": 16,
+      "coverage": {
+        "price": false,
+        "futures": false,
+        "supply": false,
+        "demand": false,
+        "cost": false,
+        "policy_trade": false
+      }
+    },
+    "learnings": [
+      {
+        "text": "This review by Karl Friston explores computational psychiatry through predictive processing and active inference, explaining psych…",
+        "source": "https://www.nature.com/articles/s41380-022-01743-z",
+        "domain": "www.nature.com",
+        "score": 1
+      },
+      {
+        "text": "Predictive coding and neurocomputational psychiatry: a mechanistic framework for understanding mental disorders。",
+        "source": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1713833/full",
+        "domain": "www.frontiersin.org",
+        "score": 1
+      },
+      {
+        "text": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness。",
+        "source": "https://www.nature.com/articles/s41586-025-08888-1",
+        "domain": "www.nature.com",
+        "score": 1
+      },
+      {
+        "text": "Human characteristics result from gene–culture coevolution, an evolutionary process where genes and culture interact over long tim…",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3048999",
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "score": 1
+      },
+      {
+        "text": "Cultural evolutionary theory: How culture evolves and why it matters。",
+        "source": "https://www.pnas.org/doi/10.1073/pnas.1620732114",
+        "domain": "www.pnas.org",
+        "score": 1
+      },
+      {
+        "text": "This culture–gene coevolutionary framework explains human social psychology, focusing on large-scale cooperation, norms, and ethni…",
+        "source": "https://www.sciencedirect.com/science/article/abs/pii/S1364661311000386",
+        "domain": "www.sciencedirect.com",
+        "score": 1
+      },
+      {
+        "text": "Long-term gene–culture coevolution and the human evolutionary transition。",
+        "source": "https://royalsocietypublishing.org/rspb/article/288/1952/20210538/79148/Long-term-gene-culture-coevolution-and-the-human",
+        "domain": "royalsocietypublishing.org",
+        "score": 1
+      },
+      {
+        "text": "What is 4E cognitive science?",
+        "source": "https://link.springer.com/article/10.1007/s11097-025-10055-w",
+        "domain": "link.springer.com",
+        "score": 1
+      },
+      {
+        "text": "The science of effective learning: Spacing, Retrieval Practice, and Metacognition of Strategy Use。",
+        "source": "https://www.researchgate.net/publication/362093173_The_science_of_effective_learning_with_a_focus_on_spacing_and_retrieval_practice",
+        "domain": "www.researchgate.net",
+        "score": 1
+      },
+      {
+        "text": "Bayesian Reinforcement Learning With Limited Cognitive Load。",
+        "source": "https://direct.mit.edu/opmi/article/doi/10.1162/opmi_a_00132/120612/Bayesian-Reinforcement-Learning-With-Limited",
+        "domain": "direct.mit.edu",
+        "score": 1
+      },
+      {
+        "text": "The article discusses how Bayesian cognitive models explain structured learning in categorization similar to reinforcement learnin…",
+        "source": "https://www.sciencedirect.com/science/article/abs/pii/S1364661319300361",
+        "domain": "www.sciencedirect.com",
+        "score": 1
+      },
+      {
+        "text": "Emergent Ability ​ Emergent Abilities of Large Language Models ​ 2。",
+        "source": "https://f0jb1v8xcai.feishu.cn/wiki/JPJgwf74ginUjkk0lChcUpRKnGf",
+        "domain": "f0jb1v8xcai.feishu.cn",
+        "score": 1
+      },
+      {
+        "text": "Bridging integrated information theory and the free-energy principle in living neuronal networks。",
+        "source": "https://arxiv.org/abs/2510.04084",
+        "domain": "arxiv.org",
+        "score": 1
+      },
+      {
+        "text": "Phi fluctuates with surprisal: An empirical pre-study for the synthesis of the free energy principle and integrated information th…",
+        "source": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011346",
+        "domain": "journals.plos.org",
+        "score": 1
+      },
+      {
+        "text": "The free-energy principle: a unified brain theory?",
+        "source": "https://www.nature.com/articles/nrn2787",
+        "domain": "www.nature.com",
+        "score": 1
+      },
+      {
+        "text": "Integrated Information Theory (IIT) 4。",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10581496",
+        "domain": "pmc.ncbi.nlm.nih.gov",
+        "score": 1
+      },
+      {
+        "text": "Ashby's seminal 1956 book introduces cybernetics principles: feedback, stability, regulation, ultrastability, and the Law of Requi…",
+        "source": "https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf",
+        "domain": "ashby.info",
+        "score": 1
+      },
+      {
+        "text": "Applying Ashby's Law to modern machine learning: algorithms must possess response complexity proportional to real-world data varie…",
+        "source": "https://medium.com/the-modern-scientist/the-law-of-requisite-variety-in-machine-learning-navigating-complexity-through-adaptive-systems-b8af15b1bfc8",
+        "domain": "medium.com",
+        "score": 1
+      },
+      {
+        "text": "Anthropic outlines its approach to AI safety, emphasizing multi-faceted methods including scaling supervision, mechanistic interpr…",
+        "source": "https://www.anthropic.com/news/core-views-on-ai-safety",
+        "domain": "www.anthropic.com",
+        "score": 1
+      },
+      {
+        "text": "This paper advocates treating mechanistic interpretability as a core design principle for alignment, providing causal insights int…",
+        "source": "https://arxiv.org/html/2509.08592v1",
+        "domain": "arxiv.org",
+        "score": 1
+      },
+      {
+        "text": "It provides a comprehensive overview of methods and findings in trust calibration within human-computer interaction for AI and aut…",
+        "source": "https://dl.acm.org/doi/full/10.1145/3544548.3581197",
+        "domain": "dl.acm.org",
+        "score": 1
+      }
+    ],
+    "followUpQuestions": [
+      "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "computational psychiatry predictive processing depression anxiety active inference review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "neuroscience global neuronal workspace integrated information theory consciousness comparison site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "evolutionary psychology cultural evolution gene-culture coevolution human cognition site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "cognitive science embodied cognition enactivism extended mind evidence site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "behavioral economics prospect theory loss aversion ambiguity aversion meta analysis site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "educational science metacognition self-regulated learning retrieval practice effect sizes site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+    ],
+    "sources": [
+      "https://www.nature.com/articles/s41380-022-01743-z",
+      "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1713833/full",
+      "https://www.nature.com/articles/s41586-025-08888-1",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3048999",
+      "https://www.pnas.org/doi/10.1073/pnas.1620732114",
+      "https://www.sciencedirect.com/science/article/abs/pii/S1364661311000386",
+      "https://royalsocietypublishing.org/rspb/article/288/1952/20210538/79148/Long-term-gene-culture-coevolution-and-the-human",
+      "https://link.springer.com/article/10.1007/s11097-025-10055-w",
+      "https://www.researchgate.net/publication/362093173_The_science_of_effective_learning_with_a_focus_on_spacing_and_retrieval_practice",
+      "https://direct.mit.edu/opmi/article/doi/10.1162/opmi_a_00132/120612/Bayesian-Reinforcement-Learning-With-Limited",
+      "https://www.sciencedirect.com/science/article/abs/pii/S1364661319300361",
+      "https://f0jb1v8xcai.feishu.cn/wiki/JPJgwf74ginUjkk0lChcUpRKnGf",
+      "https://arxiv.org/abs/2510.04084",
+      "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011346",
+      "https://www.nature.com/articles/nrn2787",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10581496",
+      "https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf",
+      "https://medium.com/the-modern-scientist/the-law-of-requisite-variety-in-machine-learning-navigating-complexity-through-adaptive-systems-b8af15b1bfc8",
+      "https://www.anthropic.com/news/core-views-on-ai-safety",
+      "https://arxiv.org/html/2509.08592v1",
+      "https://dl.acm.org/doi/full/10.1145/3544548.3581197"
+    ],
+    "reflection": {
+      "is_sufficient": false,
+      "knowledge_gap": [
+        "缺少price维度的有效证据",
+        "缺少futures维度的有效证据",
+        "缺少supply维度的有效证据",
+        "缺少demand维度的有效证据",
+        "缺少cost维度的有效证据",
+        "缺少policy_trade维度的有效证据",
+        "必需维度未覆盖：price, futures, supply, demand, policy_trade, cost"
+      ],
+      "follow_up_queries": [
+        "human mental models psychology cognitive biases dual process theory Kahneman Tversky 2024 review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+        "computational psychiatry predictive processing depression anxiety active inference review site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+        "neuroscience global neuronal workspace integrated information theory consciousness comparison site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+        "biomedical interoception allostasis brain-body budget Lisa Feldman Barrett site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+        "evolutionary psychology cultural evolution gene-culture coevolution human cognition site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+      ]
+    }
+  },
+  "report": "/root/.openclaw/workspace-cognitive-agent/reports/human_ai_dr.report.md"
+}

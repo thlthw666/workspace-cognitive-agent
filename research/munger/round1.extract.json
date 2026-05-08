@@ -1,0 +1,133 @@
+{
+  "question": "查理·芒格多元思维模型深度报告：建立首轮原始资料池，并回答其本质、形成路径、投资实践、本人如何阐述、普通人如何学习。",
+  "mode": "deep",
+  "generatedAt": "2026-03-27T06:38:36.566Z",
+  "stats": {
+    "profile": "software",
+    "learningCount": 13,
+    "sourceCount": 8,
+    "coverage": {
+      "release_version": true,
+      "ecosystem": true,
+      "architecture": true,
+      "evidence": true,
+      "benchmark_cost": false
+    }
+  },
+  "learnings": [
+    {
+      "text": "Charles-Munger，A-Lesson-on-Elementary,-Worldly-Wisdom-As-It-Relates-To-Investment-Management- - 豆丁网。5/11/103:33AMCombinator:Elemen…",
+      "source": "https://www.docin.com/p-220102819.html",
+      "domain": "www.docin.com",
+      "score": 1
+    },
+    {
+      "text": "htmlY Combinator: Elementary Worldly WisdomA Lesson on Elementary,Worldly Wisdom As ItRelates To InvestmentManagement & Business C…",
+      "source": "https://www.doc88.com/p-458271602265.html",
+      "domain": "www.doc88.com",
+      "score": 1
+    },
+    {
+      "text": "芒格在南加州大学马歇尔商学院的演讲: Mungers Worldly Wisdom “A Lesson on Elementary, Worldly Wisdom As It Relates To Investment Management & Busines…",
+      "source": "https://www.docin.com/p-97102922.html",
+      "domain": "www.docin.com",
+      "score": 1
+    },
+    {
+      "text": "A lesson in elementary worldly wisdom is a lecture by Charlie Munger on the art of business as a subdivision of the art of worldly…",
+      "source": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/",
+      "domain": "fs.blog",
+      "score": 1
+    },
+    {
+      "text": "In The Psychology of Human Misjudgment, Charlie Munger explains why we behave the way we do. This is a transcript of the fully upd…",
+      "source": "https://fs.blog/great-talks/psychology-human-misjudgment/",
+      "domain": "fs.blog",
+      "score": 1
+    },
+    {
+      "text": "下载积分: 400 内容提示: CHARLIE MUNGER ON THE PSYCHOLOGY OF HUMAN MISJUDGMENT Speech at Harvard Law School (date unknown) For an article a…",
+      "source": "https://www.doc88.com/p-304514682032.html",
+      "domain": "www.doc88.com",
+      "score": 1
+    },
+    {
+      "text": "无意中拜读了 Charlie Munger 名为“人类误判心理学” (The Psychology of Human Misjudgment) 的著名演讲,给我很大冲击。",
+      "source": "https://www.zhihu.com/question/388024497/answer/2808531622",
+      "domain": "www.zhihu.com",
+      "score": 1
+    },
+    {
+      "text": "” Poor Charlie’s Almanack is a collection of Charlie Munger’s best advice given over 30 years, in the form of 11 speeches given as…",
+      "source": "https://www.allencheng.com/poor-charlies-almanack-charlie-munger-book-summary-pdf/",
+      "domain": "www.allencheng.com",
+      "score": 1
+    },
+    {
+      "text": "下载积分: 3000 内容提示: Review of Poor Charlie’s Almanack– Abridged Version I was given a gift of Poor Charlie’s Almanack in late 2005。",
+      "source": "https://www.doc88.com/p-9495293733306.html",
+      "domain": "www.doc88.com",
+      "score": 1
+    },
+    {
+      "text": "Charlie Munger Daily Journal Annual Meeting 2023 Video ...。My Money Blog # Charlie Munger Daily Journal Annual Meeting 2023 Video,…",
+      "source": "https://www.mymoneyblog.com/charlie-munger-daily-journal-annual-meeting-2023-video-transcript-highlights.html",
+      "domain": "www.mymoneyblog.com",
+      "score": 1
+    },
+    {
+      "text": "My Money Blog # Charlie Munger Daily Journal Annual Meeting 2023 Video, Transcript, and Highlights Charlie Munger is now 99 years …",
+      "source": "https://www.mymoneyblog.com/charlie-munger-daily-journal-annual-meeting-2023-video-transcript-highlights.html",
+      "domain": "www.mymoneyblog.com",
+      "score": 1
+    },
+    {
+      "text": "[Transcript] Charlie Munger speaks at the Daily Journal Corporation Annual Shareholders Meeting 2023 - Steady Compounding Image 1:…",
+      "source": "https://steadycompounding.com/transcript/djco23/",
+      "domain": "steadycompounding.com",
+      "score": 1
+    },
+    {
+      "text": "Verbatim Transcript of Shareholders' Meeting The following web link is the verbatim transcript of Charlie Munger’s 2023 shareholde…",
+      "source": "https://www.facebook.com/groups/granitefirm/posts/1350926079272587/",
+      "domain": "www.facebook.com",
+      "score": 1
+    }
+  ],
+  "followUpQuestions": [
+    "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+    "Charlie Munger \"The Psychology of Human Misjudgment\" transcript site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+    "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+    "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021 site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+    "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+    "查理·芒格多元思维模型深度报告：建立首轮原始资料池，并回答其本质、形成路径、投资实践、本人如何阐述、普通人如何学习。 benchmark eval latency cost performance"
+  ],
+  "sources": [
+    "https://www.docin.com/p-220102819.html",
+    "https://www.doc88.com/p-458271602265.html",
+    "https://www.docin.com/p-97102922.html",
+    "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/",
+    "https://fs.blog/great-talks/psychology-human-misjudgment/",
+    "https://www.doc88.com/p-304514682032.html",
+    "https://www.zhihu.com/question/388024497/answer/2808531622",
+    "https://www.allencheng.com/poor-charlies-almanack-charlie-munger-book-summary-pdf/",
+    "https://www.doc88.com/p-9495293733306.html",
+    "https://www.mymoneyblog.com/charlie-munger-daily-journal-annual-meeting-2023-video-transcript-highlights.html",
+    "https://steadycompounding.com/transcript/djco23/",
+    "https://www.facebook.com/groups/granitefirm/posts/1350926079272587/"
+  ],
+  "reflection": {
+    "is_sufficient": false,
+    "knowledge_gap": [
+      "缺少benchmark_cost维度的有效证据",
+      "必需维度未覆盖：benchmark_cost"
+    ],
+    "follow_up_queries": [
+      "Charlie Munger \"A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business\" transcript pdf site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+      "Charlie Munger \"The Psychology of Human Misjudgment\" transcript site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+      "\"Poor Charlie's Almanack\" Charlie Munger speeches essays pdf site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+      "Charlie Munger Daily Journal annual meeting transcript 2023 2022 2021 site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com",
+      "Charlie Munger interview transcript latticework of mental models Berkshire annual meeting site:github.com OR site:docs.* OR site:npmjs.com OR site:anthropic.com OR site:nvidia.com"
+    ]
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "name": "博时可转债ETF",
+  "full_name": "博时中证可转债及可交换债券交易型开放式指数证券投资基金",
+  "code": "511380（主代码）",
+  "fund_type": "指数型-固收",
+  "manager": "博时基金",
+  "custodian": "招商银行",
+  "inception": "2020年03月06日 / 6.019亿份",
+  "latest_assets": "518.82亿元（截止至：2025年12月31日）",
+  "latest_shares": "37.9429亿份（截止至：2025年12月31日）",
+  "announcement_total": 322,
+  "latest_top_bond": {
+    "序号": "1",
+    "债券代码": "113052",
+    "债券名称": "兴业转债",
+    "占净值比例": "6.63%",
+    "持仓市值（万元）": "343989.66"
+  },
+  "tech": {
+    "since_inception_cagr": 0.05563141593507681,
+    "annualized_vol": 0.09560679412425944,
+    "max_drawdown": -0.15896214795960262,
+    "return_20d": -0.056696795398520905,
+    "return_60d": 0.02898117717358839,
+    "return_120d": 0.03144654088050314,
+    "return_250d": 0.12927289122059182,
+    "high_250d": 14.916,
+    "low_250d": 11.464,
+    "avg_turnover_20d": 19.325499999999998,
+    "avg_amount_20d": 12487189294.7,
+    "latest_close": 13.776,
+    "latest_date": "2026-03-19"
+  },
+  "intraday": {
+    "latest_day": "2026-03-19",
+    "minute_bars_count": 241,
+    "day_high": 13.92,
+    "day_low": 13.728,
+    "day_close": 13.776,
+    "day_vwap_from_minute": 13.803035247781194,
+    "tick_count": 4921,
+    "tick_vwap": 13.807337002147019,
+    "buy_vol": 6105847,
+    "sell_vol": 6193452,
+    "neutral_or_auction_vol": 403899,
+    "net_buy_minus_sell": -87605,
+    "buy_sell_ratio": 0.9858552225802347,
+    "large_trade_cut_volume": 7672,
+    "large_trade_count": 247,
+    "top10_ticks_by_volume": [
+      {
+        "time": "13:26:50",
+        "price": 13.775,
+        "volume": 42776,
+        "count": 174,
+        "side": 1
+      },
+      {
+        "time": "09:39:20",
+        "price": 13.842,
+        "volume": 27559,
+        "count": 114,
+        "side": 2
+      },
+      {
+        "time": "14:47:02",
+        "price": 13.75,
+        "volume": 23819,
+        "count": 163,
+        "side": 2
+      },
+      {
+        "time": "14:46:08",
+        "price": 13.74,
+        "volume": 22945,
+        "count": 75,
+        "side": 2
+      },
+      {
+        "time": "09:39:05",
+        "price": 13.85,
+        "volume": 22119,
+        "count": 118,
+        "side": 2
+      },
+      {
+        "time": "13:46:59",
+        "price": 13.752,
+        "volume": 19216,
+        "count": 111,
+        "side": 1
+      },
+      {
+        "time": "14:37:11",
+        "price": 13.761,
+        "volume": 18417,
+        "count": 49,
+        "side": 1
+      },
+      {
+        "time": "13:51:44",
+        "price": 13.774,
+        "volume": 18386,
+        "count": 125,
+        "side": 1
+      },
+      {
+        "time": "14:47:14",
+        "price": 13.75,
+        "volume": 17449,
+        "count": 86,
+        "side": 2
+      },
+      {
+        "time": "14:49:02",
+        "price": 13.759,
+        "volume": 16959,
+        "count": 108,
+        "side": 2
+      }
+    ],
+    "last50_ticks": [
+      {
+        "time": "14:57:38",
+        "price": 13.779,
+        "volume": 1210,
+        "count": 30,
+        "side": 2
+      },
+      {
+        "time": "14:57:41",
+        "price": 13.78,
+        "volume": 2180,
+        "count": 44,
+        "side": 2
+      },
+      {
+        "time": "14:57:44",
+        "price": 13.778,
+        "volume": 61,
+        "count": 6,
+        "side": 1
+      },
+      {
+        "time": "14:57:47",
+        "price": 13.779,
+        "volume": 451,
+        "count": 17,
+        "side": 2
+      },
+      {
+        "time": "14:57:50",
+        "price": 13.779,
+        "volume": 442,
+        "count": 11,
+        "side": 1
+      },
+      {
+        "time": "14:57:53",
+        "price": 13.777,
+        "volume": 7485,
+        "count": 73,
+        "side": 1
+      },
+      {
+        "time": "14:57:56",
+        "price": 13.776,
+        "volume": 646,
+        "count": 10,
+        "side": 1
+      },
+      {
+        "time": "14:57:59",
+        "price": 13.778,
+        "volume": 878,
+        "count": 16,
+        "side": 2
+      },
+      {
+        "time": "14:58:02",
+        "price": 13.776,
+        "volume": 328,
+        "count": 17,
+        "side": 1
+      },
+      {
+        "time": "14:58:05",
+        "price": 13.777,
+        "volume": 108,
+        "count": 10,
+        "side": 2
+      },
+      {
+        "time": "14:58:08",
+        "price": 13.777,
+        "volume": 680,
+        "count": 14,
+        "side": 2
+      },
+      {
+        "time": "14:58:11",
+        "price": 13.777,
+        "volume": 203,
+        "count": 6,
+        "side": 2
+      },
+      {
+        "time": "14:58:14",
+        "price": 13.777,
+        "volume": 55,
+        "count": 6,
+        "side": 1
+      },
+      {
+        "time": "14:58:17",
+        "price": 13.778,
+        "volume": 656,
+        "count": 16,
+        "side": 2
+      },
+      {
+        "time": "14:58:20",
+        "price": 13.777,
+        "volume": 85,
+        "count": 4,
+        "side": 1
+      },
+      {
+        "time": "14:58:23",
+        "price": 13.777,
+        "volume": 812,
+        "count": 13,
+        "side": 1
+      },
+      {
+        "time": "14:58:26",
+        "price": 13.777,
+        "volume": 1435,
+        "count": 26,
+        "side": 1
+      },
+      {
+        "time": "14:58:29",
+        "price": 13.777,
+        "volume": 1071,
+        "count": 13,
+        "side": 2
+      },
+      {
+        "time": "14:58:32",
+        "price": 13.778,
+        "volume": 1175,
+        "count": 18,
+        "side": 2
+      },
+      {
+        "time": "14:58:35",
+        "price": 13.777,
+        "volume": 398,
+        "count": 10,
+        "side": 2
+      },
+      {
+        "time": "14:58:38",
+        "price": 13.777,
+        "volume": 777,
+        "count": 7,
+        "side": 1
+      },
+      {
+        "time": "14:58:41",
+        "price": 13.777,
+        "volume": 691,
+        "count": 4,
+        "side": 2
+      },
+      {
+        "time": "14:58:44",
+        "price": 13.777,
+        "volume": 28,
+        "count": 3,
+        "side": 2
+      },
+      {
+        "time": "14:58:47",
+        "price": 13.777,
+        "volume": 1028,
+        "count": 24,
+        "side": 2
+      },
+      {
+        "time": "14:58:50",
+        "price": 13.777,
+        "volume": 1057,
+        "count": 25,
+        "side": 2
+      },
+      {
+        "time": "14:58:53",
+        "price": 13.776,
+        "volume": 466,
+        "count": 9,
+        "side": 1
+      },
+      {
+        "time": "14:58:56",
+        "price": 13.777,
+        "volume": 412,
+        "count": 6,
+        "side": 1
+      },
+      {
+        "time": "14:58:59",
+        "price": 13.777,
+        "volume": 41,
+        "count": 4,
+        "side": 1
+      },
+      {
+        "time": "14:59:02",
+        "price": 13.777,
+        "volume": 1040,
+        "count": 18,
+        "side": 1
+      },
+      {
+        "time": "14:59:05",
+        "price": 13.777,
+        "volume": 1397,
+        "count": 23,
+        "side": 1
+      },
+      {
+        "time": "14:59:08",
+        "price": 13.778,
+        "volume": 899,
+        "count": 16,
+        "side": 2
+      },
+      {
+        "time": "14:59:11",
+        "price": 13.777,
+        "volume": 1128,
+        "count": 25,
+        "side": 2
+      },
+      {
+        "time": "14:59:14",
+        "price": 13.776,
+        "volume": 159,
+        "count": 16,
+        "side": 1
+      },
+      {
+        "time": "14:59:17",
+        "price": 13.776,
+        "volume": 693,
+        "count": 10,
+        "side": 2
+      },
+      {
+        "time": "14:59:20",
+        "price": 13.774,
+        "volume": 754,
+        "count": 25,
+        "side": 1
+      },
+      {
+        "time": "14:59:23",
+        "price": 13.776,
+        "volume": 516,
+        "count": 10,
+        "side": 2
+      },
+      {
+        "time": "14:59:26",
+        "price": 13.776,
+        "volume": 387,
+        "count": 5,
+        "side": 2
+      },
+      {
+        "time": "14:59:29",
+        "price": 13.777,
+        "volume": 214,
+        "count": 9,
+        "side": 2
+      },
+      {
+        "time": "14:59:32",
+        "price": 13.777,
+        "volume": 676,
+        "count": 9,
+        "side": 2
+      },
+      {
+        "time": "14:59:35",
+        "price": 13.775,
+        "volume": 933,
+        "count": 23,
+        "side": 1
+      },
+      {
+        "time": "14:59:38",
+        "price": 13.775,
+        "volume": 218,
+        "count": 2,
+        "side": 2
+      },
+      {
+        "time": "14:59:41",
+        "price": 13.775,
+        "volume": 115,
+        "count": 13,
+        "side": 2
+      },
+      {
+        "time": "14:59:44",
+        "price": 13.775,
+        "volume": 25,
+        "count": 5,
+        "side": 2
+      },
+      {
+        "time": "14:59:47",
+        "price": 13.774,
+        "volume": 78,
+        "count": 4,
+        "side": 1
+      },
+      {
+        "time": "14:59:50",
+        "price": 13.775,
+        "volume": 49,
+        "count": 4,
+        "side": 2
+      },
+      {
+        "time": "14:59:53",
+        "price": 13.774,
+        "volume": 278,
+        "count": 14,
+        "side": 1
+      },
+      {
+        "time": "14:59:56",
+        "price": 13.773,
+        "volume": 393,
+        "count": 12,
+        "side": 1
+      },
+      {
+        "time": "14:59:59",
+        "price": 13.77,
+        "volume": 832,
+        "count": 38,
+        "side": 1
+      },
+      {
+        "time": "15:00:00",
+        "price": 13.775,
+        "volume": 37,
+        "count": 4,
+        "side": 2
+      },
+      {
+        "time": "15:00:00",
+        "price": 13.776,
+        "volume": 0,
+        "count": 0,
+        "side": 2
+      }
+    ]
+  }
+}

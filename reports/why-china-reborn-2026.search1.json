@@ -1,0 +1,743 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 8,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-05T02:57:00.776Z",
+  "results": [
+    {
+      "query": "China 2026 Two Sessions Government Work Report high-quality development",
+      "researchGoal": "policy priorities",
+      "category": "general",
+      "intentTokens": [
+        "two",
+        "sessions",
+        "government",
+        "work",
+        "high-quality",
+        "development",
+        "policy",
+        "priorities"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "China 2026 Two Sessions Government Work Report high-quality development"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0.375,
+        "maxDomainRatio": 0.25,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Upcoming 'two sessions' set stage for strong start to China's new five-year plan_英语频道_央视网(cctv.com)",
+          "url": "https://english.cctv.com/2026/03/03/ARTIjFYmDgzsRXV9WAoVF4Z9260303.shtml",
+          "snippet": "Tourists\nvisit\na\nfair\nin\nHaidian\nDistrict\nof\nBeijing,\ncapital\nof\nChina,\nFeb.\n19,\n2026.\n(Xinhua/Hu\nJingwen)BEIJING,\nMarch\n2\n(Xinhua)\n--\nAs\nthe\nannual\nnational\n\"two\nsessions\"\napproach,\nChina\nis\nexpected\nto\nsend\nstrong\nand\nfresh\nsignals\non\npushing\nhigh-quality\ndevelopment,\nleveraging\ngreater\npolicy\nand\nreform\nsupport\nto\nensure\nsteady\neconomic\ngrowth\nand\nsocial\nprogress.High\non\nthe\nagenda\nis\nthe\nreview\nof\na\nguiding\ndevelopment\nblueprint\nfor\nthe\nnew\nfive-year\nperiod\n(2026-2030).\nWith\nclear\nstrategies,\na\ngood\nrecord\nin\neffective\nimplementation,\nand\nan\nemphasis\non\nquality\nrather\nthan\njust\nspeed,\nthe\nworld's\nsecond-largest\neconomy\nhas\nbeen\nwell-positioned\nto\nsecure\na\nrobust\nstart\nto\nits\n15th\nFive-Year\nPlan\nperiod,\nwhich\nmarks\na\ncritical\nstage\nfor\nbasically\nrealizing\nsocialist\nmodernization\nby\n203",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.cctv.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.9533,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.9533,
+          "subQuery": "China 2026 Two Sessions Government Work Report high-quality development"
+        },
+        {
+          "title": "Expats attend Shanghai's 'two sessions' on-site_Latest",
+          "url": "https://english.shanghai.gov.cn/en-TwoSessionsLatest/20260207/777d2047f7934149a5312deecf9b09ac.html",
+          "snippet": "At\nthe\n2026\nShanghai\nTwo\nSessions,\nseveral\nlong-term\nexpatriate\nresidents\nof\nShanghai\nattended\nthe\ndelivery\nof\nthe\nShanghai\nGovernment\nWork\nReport\nas\nobservers.\nThrough\nthis\nwindow\ninto\nthe\nproceedings,\nthey\ngained\ninsight\ninto\nthe\nlogic\nof\nChina's\ndevelopment\nand\nfelt\nthe\npulse\nof\nShanghai's\ncontinuing\nopening-up.",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.shanghai.gov.cn",
+          "matchedTokens": 5,
+          "relevanceScore": 0.9533,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.9533,
+          "subQuery": "China 2026 Two Sessions Government Work Report high-quality development"
+        },
+        {
+          "title": "Xinhua Commentary: Upcoming 'two sessions' set stage for strong start to China's new five-year plan",
+          "url": "http://english.anhuinews.com/newscenter/headline/202603/t20260303_9127853.html",
+          "snippet": "BEIJING,\nMarch\n2\n(Xinhua)\n--\nAs\nthe\nannual\nnational\n\"two\nsessions\"\napproach,\nChina\nis\nexpected\nto\nsend\nstrong\nand\nfresh\nsignals\non\npushing\nhigh-quality\ndevelopment,\nleveraging\ngreater\npolicy\nand\nreform\nsupport\nto\nensure\nsteady\neconomic\ngrowth\nand\nsocial\nprogress.High\non\nthe\nagenda\nis\nthe\nreview\nof\na\nguiding\ndevelopment\nblueprint\nfor\nthe\nnew\nfive-year\nperiod\n(2026-2030).\nWith\nclear\nstrategies,\na\ngood\nrecord\nin\neffective\nimplementation,\nand\nan\nemphasis\non\nquality\nrather\nthan\njust\nspeed,\nthe\nworld's\nsecond-largest\neconomy\nhas\nbeen\nwell-positioned\nto\nsecure\na\nrobust\nstart\nto\nits\n15th\nFive-Year\nPlan\nperiod,\nwhich\nmarks\na\ncritical\nstage\nfor\nbasically\nrealizing\nsocialist\nmodernization\nby\n2035.Strategic\nand\ncomprehensive\nfive-year\nplans\nare\na\nhallmark\nof\nChina's\ngovernance.\nDespite\na\nhost\nof\nchal",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.anhuinews.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "China 2026 Two Sessions Government Work Report high-quality development"
+        },
+        {
+          "title": "Xinhua Commentary: Upcoming \"two sessions\" set stage for strong start to China's new five-year plan-Xinhua",
+          "url": "https://english.news.cn/20260302/fc79263a4d744511a6f1ee0a007aabc1/c.html",
+          "snippet": "Tourists\nvisit\na\nfair\nin\nHaidian\nDistrict\nof\nBeijing,\ncapital\nof\nChina,\nFeb.\n19,\n2026.\n(Xinhua/Hu\nJingwen)BEIJING,\nMarch\n2\n(Xinhua)\n--\nAs\nthe\nannual\nnational\n\"two\nsessions\"\napproach,\nChina\nis\nexpected\nto\nsend\nstrong\nand\nfresh\nsignals\non\npushing\nhigh-quality\ndevelopment,\nleveraging\ngreater\npolicy\nand\nreform\nsupport\nto\nensure\nsteady\neconomic\ngrowth\nand\nsocial\nprogress.High\non\nthe\nagenda\nis\nthe\nreview\nof\na\nguiding\ndevelopment\nblueprint\nfor\nthe\nnew\nfive-year\nperiod\n(2026-2030).\nWith\nclear\nstrategies,\na\ngood\nrecord\nin\neffective\nimplementation,\nand\nan\nemphasis\non\nquality\nrather\nthan\njust\nspeed,\nthe\nworld's\nsecond-largest\neconomy\nhas\nbeen\nwell-positioned\nto\nsecure\na\nrobust\nstart\nto\nits\n15th\nFive-Year\nPlan\nperiod,\nwhich\nmarks\na\ncritical\nstage\nfor\nbasically\nrealizing\nsocialist\nmodernization\nby\n2035",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.news.cn",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "China 2026 Two Sessions Government Work Report high-quality development"
+        },
+        {
+          "title": "Xinhua Commentary: Upcoming \"two sessions\" set stage for strong start to China's new five-year plan-Xinhua",
+          "url": "https://english.news.cn/20260302/dbb4be47e790436b954e545ebc5e66b2/c.html",
+          "snippet": "BEIJING,\nMarch\n2\n(Xinhua)\n--\nAs\nthe\nannual\nnational\n\"two\nsessions\"\napproach,\nChina\nis\nexpected\nto\nsend\nstrong\nand\nfresh\nsignals\non\npushing\nhigh-quality\ndevelopment,\nleveraging\ngreater\npolicy\nand\nreform\nsupport\nto\nensure\nsteady\neconomic\ngrowth\nand\nsocial\nprogress.\nHigh\non\nthe\nagenda\nis\nthe\nreview\nof\na\nguiding\ndevelopment\nblueprint\nfor\nthe\nnew\nfive-year\nperiod\n(2026-2030).\nWith\nclear\nstrategies,\na\ngood\nrecord\nin\neffective\nimplementation,\nand\nan\nemphasis\non\nquality\nrather\nthan\njust\nspeed,\nthe\nworld's\nsecond-largest\neconomy\nhas\nbeen\nwell-positioned\nto\nsecure\na\nrobust\nstart\nto\nits\n15th\nFive-Year\nPlan\nperiod,\nwhich\nmarks\na\ncritical\nstage\nfor\nbasically\nrealizing\nsocialist\nmodernization\nby\n2035.\nStrategic\nand\ncomprehensive\nfive-year\nplans\nare\na\nhallmark\nof\nChina's\ngovernance.\nDespite\na\nhost\nof\nch",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.news.cn",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "China 2026 Two Sessions Government Work Report high-quality development"
+        },
+        {
+          "title": "Upcoming \"two sessions\" set stage for strong start to China's new five-year plan--China Economic Net",
+          "url": "http://en.ce.cn/main/latest/202603/t20260303_2801133.shtml",
+          "snippet": "Tourists\nvisit\na\nfair\nin\nHaidian\nDistrict\nof\nBeijing,\ncapital\nof\nChina,\nFeb.\n19,\n2026.\n(Xinhua/Hu\nJingwen)\nBEIJING,\nMarch\n2\n(Xinhua)\n--\nAs\nthe\nannual\nnational\n\"two\nsessions\"\napproach,\nChina\nis\nexpected\nto\nsend\nstrong\nand\nfresh\nsignals\non\npushing\nhigh-quality\ndevelopment,\nleveraging\ngreater\npolicy\nand\nreform\nsupport\nto\nensure\nsteady\neconomic\ngrowth\nand\nsocial\nprogress.\nHigh\non\nthe\nagenda\nis\nthe\nreview\nof\na\nguiding\ndevelopment\nblueprint\nfor\nthe\nnew\nfive-year\nperiod\n(2026-2030).\nWith\nclear\nstrategies,\na\ngood\nrecord\nin\neffective\nimplementation,\nand\nan\nemphasis\non\nquality\nrather\nthan\njust\nspeed,\nthe\nworld's\nsecond-largest\neconomy\nhas\nbeen\nwell-positioned\nto\nsecure\na\nrobust\nstart\nto\nits\n15th\nFive-Year\nPlan\nperiod,\nwhich\nmarks\na\ncritical\nstage\nfor\nbasically\nrealizing\nsocialist\nmodernization\nby\n2",
+          "score": null,
+          "source": "bocha",
+          "domain": "en.ce.cn",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "China 2026 Two Sessions Government Work Report high-quality development"
+        },
+        {
+          "title": "Commentary: Upcoming \"two sessions\" set stage for strong start to China's new five-year plan-English-东北网",
+          "url": "https://english.dbw.cn/system/2026/03/03/001557283.shtml",
+          "snippet": "Tourists\nvisit\na\nfair\nin\nHaidian\nDistrict\nof\nBeijing,\ncapital\nof\nChina,\nFeb.\n19,\n2026.\n(Xinhua/Hu\nJingwen)\nAs\nthe\nannual\nnational\n\"two\nsessions\"\napproach,\nChina\nis\nexpected\nto\nsend\nstrong\nand\nfresh\nsignals\non\npushing\nhigh-quality\ndevelopment,\nleveraging\ngreater\npolicy\nand\nreform\nsupport\nto\nensure\nsteady\neconomic\ngrowth\nand\nsocial\nprogress.\nHigh\non\nthe\nagenda\nis\nthe\nreview\nof\na\nguiding\ndevelopment\nblueprint\nfor\nthe\nnew\nfive-year\nperiod\n(2026-2030).\nWith\nclear\nstrategies,\na\ngood\nrecord\nin\neffective\nimplementation,\nand\nan\nemphasis\non\nquality\nrather\nthan\njust\nspeed,\nthe\nworld's\nsecond-largest\neconomy\nhas\nbeen\nwell-positioned\nto\nsecure\na\nrobust\nstart\nto\nits\n15th\nFive-Year\nPlan\nperiod,\nwhich\nmarks\na\ncritical\nstage\nfor\nbasically\nrealizing\nsocialist\nmodernization\nby\n2035.\nStrategic\nand\ncomprehens",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.dbw.cn",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "China 2026 Two Sessions Government Work Report high-quality development"
+        },
+        {
+          "title": "Les \" deux sessions \" à venir préparent le terrain pour un démarrage en force du nouveau plan quinquennal de la Chine (COMMENTAIRE)_Politiques",
+          "url": "https://french.shanghai.gov.cn/fr-Policies/20260304/bf06ef870b684d3f92b8b55ecc62ebe0.html",
+          "snippet": "A\nl'approche\ndes\n«\ndeux\nsessions\n»\nnationales\nannuelles,\nla\nChine\ndevrait\nenvoyer\ndes\nsignaux\nforts\net\nnouveaux\nen\nfaveur\nd'un\ndéveloppement\nde\nhaute\nqualité,\nen\ns'appuyant\nsur\nun\nsoutien\naccru\nen\nmatière\nde\npolitiques\net\nde\nréformes\nafin\nde\ngarantir\nune\ncroissance\néconomique\nstable\net\ndes\nprogrès\nsociaux.\nL'examen\ndu\nplan\ndirecteur\nde\ndéveloppement\npour\nla\nnouvelle\npériode\nquinquennale\n(2026-2030)\nfigure\nen\ntête\nde\nl'ordre\ndu\njour.\nGrâce\nà\ndes\nstratégies\nclaires,\nà\nun\nbilan\nsolide\nen\nmatière\nde\nmise\nen\nœuvre\nefficace\net\nà\nl'accent\nmis\nsur\nla\nqualité\nplutôt\nque\nsur\nla\nrapidité,\nla\ndeuxième\néconomie\nmondiale\nest\nbien\nplacée\npour\nassurer\nun\ndémarrage\nrobuste\nde\nson\n15e\nplan\nquinquennal,\nqui\nmarque\nune\nétape\ncruciale\npour\nla\nréalisation\nfondamentale\nde\nla\nmodernisation\nsocialiste\nd'ici\n2035.",
+          "score": null,
+          "source": "bocha",
+          "domain": "french.shanghai.gov.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.2867,
+          "subQuery": "China 2026 Two Sessions Government Work Report high-quality development"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "World Bank China GDP growth history 1978 reform and opening",
+      "researchGoal": "economic transformation evidence",
+      "category": "general",
+      "intentTokens": [
+        "world",
+        "bank",
+        "gdp",
+        "growth",
+        "history",
+        "reform",
+        "and",
+        "opening",
+        "economic",
+        "transformation",
+        "evidence"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "World Bank China GDP growth history 1978 reform and opening"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0.25,
+        "maxDomainRatio": 0.125,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "The World Bank In China",
+          "url": "http://www.worldbank.org/cn",
+          "snippet": "Since China began to open up and reform its economy in 1978, GDP growth has averaged over 9 percent a year, and more than 800 million people have lifted themselves out of poverty. There have also been significant improvements in access to health, education, and other services over the same period.\nFeatured\nNew Report\nChina Economic Update - December 2024\nChina’s growth is estimated at 4.9 percent in 2024 and projected at 4.5 percent in 2025. \nChina Economic Update - December 2024\nPress Release\nNew World Bank Loan Supports Low-Carbon Transition of Urban Mobility in Yichang, China\nThe World Bank supports Yichang City in Hubei Province in shifting to a city-wide environmentally cleaner transportation system. \nNew World Bank Loan Supports Low-Carbon Transition of Urban Mobility in Yichang, Chi",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.worldbank.org",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "World Bank China GDP growth history 1978 reform and opening"
+        },
+        {
+          "title": "China’sreformandopening-uppolicy,whichstartedin197—智能组卷(涵盖高中各科精品题库)高考组卷网",
+          "url": "http://zujuan.ks5u.com/home.aspx?mod=home&ac=show&op=paper&pID=1927708",
+          "snippet": "阅读理解 报错 【试题ID=1927708】 上传用户: 132******51 | | 题型分类: 阅读理解 China’s reform and opening-up policy, which started in 1978, has become more effective. The success of reform and opening-up has transformed China from a low-income country to one of the wo rld’s largest economies today. In my view, the success of China’s development lies in the country greatly reducing the number of people living in poverty. According to the World Bank, hundreds of millions of Chinese people have been lifted out of extreme poverty. China is now one of the most powerful countries in the world politically, economically, and socially. China has contributed to the stability and balance of global economic development. China’s development is unique. It is not based on Western deve lopmental theories and experience, but on",
+          "score": null,
+          "source": "bocha",
+          "domain": "zujuan.ks5u.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "World Bank China GDP growth history 1978 reform and opening"
+        },
+        {
+          "title": "WB revises China's GDP growth forecast",
+          "url": "http://www.mwr.gov.cn/english/news/200605/t20060511_101743.html",
+          "snippet": "The World Bank said Wednesday that China 's stronger-than-expected economic growth in the first quarter prompted the bank to revise its forecast of economic growth for this year from 9.2 percent to 9.5 percent. This implies a slowdown in the remaining part of the year and into 2007, assuming that a moderate policy tightening can keep investment growth in check, and the current account surplus may rise again this year, although it should decline as a share of gross domestic product (GDP), the bank said in its China Quarterly Update made public on Wednesday. Louis Kuijs, a senior economist with the bank's China mission, and main author of the report, told reporters that sustained rapid growth is expected to go on in China , adding that global conditions and growth prospects remain favorable,",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.mwr.gov.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "World Bank China GDP growth history 1978 reform and opening"
+        },
+        {
+          "title": "World Bank ups forecast for growth",
+          "url": "http://www.ecns.cn/business/2017/10-05/276063.shtml",
+          "snippet": "Demand, external factors said to buoy expansion in 2017 and 2018 The World Bank on Wednesday raised China's growth forecast for 2017 and 2018, citing an improved external environment and strong domestic demand. [Special coverage] The bank now expects China's economy to expand by 6.7 percent in 2017, up from an April projection of 6.5 percent and, for 2018, 6.4 percent instead of 6.3 percent. \"(China's) GDP growth is revised upward in 2017 in light of better-than-expected performance in the first half of the year,\" the World Bank said in its latest East Asia and Pacific Economic Update. China's economy grew at 6.9 percent in the first half. The updated projection is part of a broader forecast for the region to grow 6.4 percent in 2017 and 6.2 percent in 2018, compared with the previously fo",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.ecns.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "World Bank China GDP growth history 1978 reform and opening"
+        },
+        {
+          "title": "World Bank ups forecast for growth",
+          "url": "http://english.www.gov.cn/news/top_news/2017/10/05/content_281475898626860.htm",
+          "snippet": "Updated: Oct 5,2017 7:09 AM China Daily The World Bank on Oct 4 raised China’s growth forecast for 2017 and 2018, citing an improved external environment and strong domestic demand. The bank now expects China’s economy to expand by 6.7 percent in 2017, up from an April projection of 6.5 percent and, for 2018, 6.4 percent instead of 6.3 percent. “(China’s) GDP growth is revised upward in 2017 in light of better-than-expected performance in the first half of the year,” the World Bank said in its latest East Asia and Pacific Economic Update. China’s economy grew at 6.9 percent in the first half. The updated projection is part of a broader forecast for the region to grow 6.4 percent in 2017 and 6.2 percent in 2018, compared with the previously forecast 6.2 percent in 2017 and 6.1 percent",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.www.gov.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "World Bank China GDP growth history 1978 reform and opening"
+        },
+        {
+          "title": "World Bank Lifts China GDP Growth Forecast for 2024, 2025",
+          "url": "https://www.yicaiglobal.com/news/world-bank-lifts-china-gdp-growth-forecast-for-2024-2025",
+          "snippet": "(Yicai) Dec. 26 -- The World Bank has raised its forecasts for China's economic growth this year and next, citing the effects of recent policy easing and near-term export resilience. The bank now",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.yicaiglobal.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "World Bank China GDP growth history 1978 reform and opening"
+        },
+        {
+          "title": "World Bank ups forecast for growth CCFGroup",
+          "url": "http://ccfgroup.com/newscenter/newsview.php?Class_ID=800000&Info_ID=20171010072",
+          "snippet": "Demand, external factors said to buoy expansion in 2017 and 2018 The World Bank on Wednesday raised China's growth forecast for 2017 and 2018, citing an improved external environment and strong domestic demand. The bank now expects China's economy to expand by 6.7 percent in 2017, up from an April projection of 6.5 percent and, for 2018, 6.4 percent instead of 6.3 percent. \"(China's) GDP growth is revised upward in 2017 in light of better-than-expected performance in the first half of the year,\" the World Bank said in its latest East Asia and Pacific Economic Update. China's economy grew at 6.9 percent in the first half. The updated projection is part of a broader forecast for the region to grow 6.4 percent in 2017 and 6.2 percent in 2018, compared with the previously forecast 6.2 percent",
+          "score": null,
+          "source": "bocha",
+          "domain": "ccfgroup.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "World Bank China GDP growth history 1978 reform and opening"
+        },
+        {
+          "title": "World Bank, others see GDP expansion - China - Chinadaily.com.cn",
+          "url": "https://www.chinadaily.com.cn/kindle/2017-06/07/content_29653314.htm",
+          "snippet": "International organizations and investment banks have remained upbeat about China's economic growth prospects, with analysts saying the country is set to achieve its annual growth target. The World Bank said in a report on Sunday that China's year-on-year GDP growth will reach 6.5 percent, unchanged from its prediction in January. China's fiscal support will offset the impact of its tightening monetary policy stance on grow-th and the country will contain financial risks, according to the World Bank. It said China will encourage its economy to tilt toward consumption to expand. China had set a GDP growth target of about 6.5 percent for the year. It achieved a higher-than-expected 6.9 percent GDP growth in the first quarter. Recent indicators, such as the purchasing managers index, a gauge",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.chinadaily.com.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "World Bank China GDP growth history 1978 reform and opening"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025",
+      "researchGoal": "Middle East war and trade disruptions",
+      "category": "general",
+      "intentTokens": [
+        "ocha",
+        "gaza",
+        "situation",
+        "red",
+        "sea",
+        "shipping",
+        "disruption",
+        "middle",
+        "east",
+        "war",
+        "and",
+        "trade"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.25,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "世界银行:2024可怕的海峡:红海航运危机的深远影响报告(英文版).pdf - 外唐智库",
+          "url": "https://www.waitang.com/report/47291436.html",
+          "snippet": "文件列表: 世界银行:2024可怕的海峡:红海航运危机的深远影响报告(英文版).pdf 资源简介 > This is the first of a new series of notes analyzing recent economic and social developments and special issues in Fragile, Conflict,and Violence (FCV) situations in the MiddleEast and North Africa (MENA).1The Red Sea, a vital maritime artery channeling 30percent of global container traffic, is in the middle ofan escalating shipping crisis with far-reaching consequences—and the impact is intensifying. The conflict inthe Middle East that led to attacks on commercial vesselsin recent mon 加载中... 已阅读到文档的结尾了",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.waitang.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025"
+        },
+        {
+          "title": "Situation in the Red Sea \" NHS Supply Chain",
+          "url": "https://www.supplychain.nhs.uk/news-article/situation-in-the-red-sea/",
+          "snippet": "Situation\nin\nthe\nRed\nSea\n9\nJuly\n2024\nWe\nare\ncontinuing\nto\nclosely\nmonitor\nthe\nongoing\nevents\nin\nthe\nRed\nSea,\nalongside\nthe\nDepartment\nfor\nHealth\nand\nSocial\nCare\n(DHSC).\nNo\nsignificant\nsupply\nconcerns\nhave\ndeveloped\nto\ndate.\nSince\nmid-December\nthere\nhas\nbeen\nsignificant\ndisruption\nto\nglobal\ncontainer\nship\ntraffic\ntravelling\nthrough\nthe\nRed\nSea\ndue\nto\nHouthi\nattacks\non\ncommercial\nvessels.\nThis\nis\ncausing\nshipping\nfirms\nto\ndivert\naround\nthe\nCape\nof\nGood\nHope,\nresulting\nin\nan\nincrease\nin\nlead\ntime\nof\naround\n10-12\ndays\nand\nincreased\nshipping\ncosts.\nWe\nand\nthe\nDHSC\nare\nclosely\nmonitoring\nthe\nsituation\nand\nthe\nimplications\nfor\nglobal\nsupply\nchains.\nWhilst\nthis\nmay\nmean\ndelays\nof\nshipments\nof\nmedical\nproducts\nto\nthe\nUK,\nwe\nwould\nexpect\nmost\ndelays\nto\nbe\nmanageable.\nWhilst\nwe\nhave\nheard\nfrom\nsuppl",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.supplychain.nhs.uk",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025"
+        },
+        {
+          "title": "Chart: Global Shipping's Chokepoints  Statista",
+          "url": "https://www.statista.com/chart/31489/shippings-chokepoints/",
+          "snippet": "Container Shipping Container shipping With more and more shipping companies extending full or partial closures of Red Sea shipping routes due to attacks by Yemeni rebels, global trade could be seriously affected. According to a new analysis based on 2019 data published in academic journal Communications in Transportation Research , 22-23 percent of maritime-traded goods between non-neighboring countries pass through the Red Sea, more specifically its chokepoints Bab-el-Mandeb and the Suez Canal. Other estimates even put the share of seaborne cargo passing through the area as high as 30 percent. The passage is also an important chokepoint for oil shipments - not as significant as the Strait of Hormuz or the Strait of Malacca - but still important. As a result of the situation, the global oi",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.statista.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025"
+        },
+        {
+          "title": "Red Sea shipping crisis pushes up food commodity and plastic prices, disrupts dairy trade_en-sjgle.com",
+          "url": "https://www.en-sjgle.com/news/show.php?itemid=34698",
+          "snippet": "Share The Red Sea shipping crisis is co ntinuing to hinder trade between Europe and Asia and impact the price and availability of key commodities in the co nsumer goods sector, including wheat and plastic, according to research by the British Chambers of Commerce. Following the outbreak of the Israel-Hamas war last year, the Houthi group in Yemen has been attacking shipping vessels in the Red Sea, causing upheaval in one of the world’s most im portant trading routes. Shipping companies have been forced to divert supplies away from the region and reroute around Africa, resulting in delays of up to four weeks as well as increased transportation costs. According to Ritesh Kumar, director of procurement and supply chain intelligence at The Smart Cube, the crisis is already causing negative rep",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.en-sjgle.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025"
+        },
+        {
+          "title": "Shanghai International Maritime Information and Documents Website",
+          "url": "http://www.simic.net.cn/en/news-show.php?id=269941",
+          "snippet": "News Room Red Sea containership traffic plunges amid attacks CONTAINER and dry cargo ship traffic in the Red Sea has substantially declined, with shipping companies either suspending voyages through this route or diverting them to the Cape of Good Hope, reports Turkey's Anadolu Agency. Data compiled by Anadolu from MarineTraffic, a ship tracking and maritime analytics provider, reveals that daily container vessel traffic through the Red Sea experienced a 50 per cent reduction from January 1 to 10 compared to the same period last year. The overall ship traffic decreased 25 per cent, notably in dry cargo ships. Houthi attacks on commercial ships in the Red Sea in response to Israel's actions in Gaza have led to this disruption. Last week, the US and UK conducted joint strikes on military tar",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.simic.net.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025"
+        },
+        {
+          "title": "UNCTAD《红海等航线中断对全球贸易的影响》报告(英文)",
+          "url": "https://www.wells.org.cn/home/Literature/detail/id/4095.html",
+          "snippet": "——Navigating troubled waters: Impact to global trade of disruption of shipping routes in the Red Sea, Black Sea and Panama Canal 作者/编者:联合国贸易和发展会议(UNCTAD) 作者单位: 创作年代:2024 出处/来源:联合国贸易和发展会议(UNCTAD) 学科分类:国际经济与贸易 文献语种:英文 摘要 2024年2月22日,联合国贸易和发展会议(UNCTAD)发布最新报告指出,世界首次面临全球两大海上贸易航道同时中断的情况,这对通货膨胀以及粮食和能源安全产生了深远影响。自2023年11月以来,红海船只遭受的袭击不断升级,加剧了乌克兰战争对黑海造成的破坏,以及气候变化引发的干旱对巴拿马运河造成的破坏。UNCTAD预计,苏伊士运河的过境量与其峰值相比减少了42%,每周集装箱船过境量下降了67%。与此同时,巴拿马运河的总过境量也呈现急剧下降,与峰值相比下降了49%。UNCTAD指出,不确定性增加和避开苏伊士运河绕道好望角的做法,既有经济成本,也有环境成本,带来了额外的经济压力。 关键词: UNCTAD 航运 航线 贸易 海上贸易 红海 黑海 苏伊士运河 正文",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.wells.org.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025"
+        },
+        {
+          "title": "Shipping Delays & Freight Cost Increases 2025  Freightos",
+          "url": "https://www.freightos.com/freight-resources/freight-2020/",
+          "snippet": "Red Sea Shipping Disruption News & Updates The global shipping industry remains significantly impacted by the Red Sea Crisis, which began in late 2023 and has persisted throughout the year. Houthi",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.freightos.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025"
+        },
+        {
+          "title": "Shipping Delays & Freight Cost Increases 2025  Freightos",
+          "url": "https://www.freightos.com/case-studies/tearrible-instincts/",
+          "snippet": "Red Sea Shipping Disruption News & Updates The global shipping industry remains significantly impacted by the Red Sea Crisis, which began in late 2023 and has persisted throughout the year. Houthi attrope and Asia-Mediterranean lanes, and higher prices across the board: as we reach the end of 2024, ocean rates are double pre-crisis levels. These disruptions also contributed to early peak seasons on both transpacific and Asia-Europe lanes. 2025 Red Sea Outlook While only time will tell whether Houthi attacks continue, Red Sea diversions are expected to persist for now, which means ocean rates will remain elevated. In addition, seasonal demand fluctuations will remain skewed, with early peaks and prolonged periods of high rates. Hopefully the crisis will end soon, which would likely cause an",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.freightos.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "UN OCHA Gaza situation report Red Sea shipping disruption 2024 2025"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "IEA World Energy Outlook China oil import Middle East Hormuz Malacca",
+      "researchGoal": "energy channel dependence",
+      "category": "general",
+      "intentTokens": [
+        "iea",
+        "world",
+        "energy",
+        "outlook",
+        "oil",
+        "import",
+        "middle",
+        "east",
+        "hormuz",
+        "malacca",
+        "channel",
+        "dependence"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "IEA World Energy Outlook China oil import Middle East Hormuz Malacca"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.25,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "China increasingly reliant on oil imports - IEA -- china.org.cn",
+          "url": "http://www.china.org.cn/environment/news/2008-11/19/content_16790574.htm",
+          "snippet": "Environment Adjust font size:  China's oil imports will account for almost 75 percent of its total oil consumption by 2030, according to the International Energy Agency (IEA). The Paris-based adviser to 28 oil-consuming nations also predicted that primary world energy demand would grow by 1.6 percent annually between 2006 and 2030 with a total increase of 45 percent. China and India are expected to account for over half of incremental energy demand by 2030. According to China Customs, the nation imported 159 million tons of crude oil in 2007 and produced 187 million tons, with its oil-import dependence reaching 50 percent for the first time. China imported 135 million tons of crude oil from January to October, and it is expected to import a total of 200 million tons this year. However, its",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.china.org.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "IEA World Energy Outlook China oil import Middle East Hormuz Malacca"
+        },
+        {
+          "title": "我国石油进口海陆统筹战略研究",
+          "url": "https://sjdlyj.ecnu.edu.cn/CN/abstract/abstract24.shtml",
+          "snippet": "摘要: 我国是世界上第二大石油消费国和进口国,石油进口安全问题不容忽视。从我国石油的供需状况出发,分析研究了我国石油进口的空间格局和运输线路,指出了中存在的问题:来源上过于依赖中东地区,线路上过于依赖海上运输和马六甲通道。本文提出了加快建设中缅油气管道、兴建中巴原油管道、扩容中哈和中俄原油管道、加快东海和南海油田的开发4 点建议,旨在改善我国石油进口的安全形势,打造我国的东北、西北、西南陆上和海上四大油气进口通道的战略格局,使石油运输渠道多元化,实现石油进口的海陆统筹。 关键词: Abstract: China is the world's second largest oil-consuming country and oil-importing country, so its security issues on oil importation should not be overlooked. Based on China's oil supply and demand, the spatial pattern of China's oil importation and transport routes are analyzed, and existing problems are pointed out as below: the source is over-relied on Middle East; the line is too dependent on maritime transportation and Malacca channel. In order to improve security situation of China爷s oil importation, this paper provides four recommendations:",
+          "score": null,
+          "source": "bocha",
+          "domain": "sjdlyj.ecnu.edu.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "IEA World Energy Outlook China oil import Middle East Hormuz Malacca"
+        },
+        {
+          "title": "Shared oil interests can push Sino-US cooperation in Middle East - People's Daily Online",
+          "url": "http://en.people.cn/n/2015/0115/c90883-8836320.html",
+          "snippet": "It went all but unnoticed, but in another milestone of its growing global role, in 2014 China surpassed the US as the world's largest importer of oil. As the US and China struggle to define what a \"new model of major power relationship\" actually means, one measure of it would be for the world's two largest powers to increase cooperation to strengthen the global order. And nowhere is the global order more challenged than by the multiple, overlapping ethnic, religious and sectarian conflicts raging in the Middle East. By most assessments, the Middle East is likely to be consumed by internecine conflict for a generation to come. Some 70 percent of Middle East oil exports go to Asia, and East Asia gets some 75 percent of its oil imports (in China's case, about 60 percent) from the Middle East.",
+          "score": null,
+          "source": "bocha",
+          "domain": "en.people.cn",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "IEA World Energy Outlook China oil import Middle East Hormuz Malacca"
+        },
+        {
+          "title": "World Energy Outlook 2002 – Analysis - IEA",
+          "url": "https://www.iea.org/reports/world-energy-outlook-2002?language=zh",
+          "snippet": "Sign In You are connecting via IP recognition from If you wish to proceed, click on Connect . If you prefer to log into your personal account, please sign in below. Connect OR Create an account Create a free IEA account to download our reports or subcribe to a paid service. Join for free Download PDF About this report The International Energy Agency’s World Energy Outlook has long beenrecognised as theauthoritative source for projections of global trends in energy supply and demand, trade and investment and carbon dioxide emissions. For the first time this year’s Outlook extends its projection horizon to the year 2030. Against the background of the re-emergence of energy security as a global concern, this Outlook highlights the rapidly expanding importance of China as a strategic buyer on",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.iea.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "IEA World Energy Outlook China oil import Middle East Hormuz Malacca"
+        },
+        {
+          "title": "China’s 50 percent Import Crude Oil Originated From Middle East Area",
+          "url": "http://www.e-to-china.com/comment/?keyid=landorcms-content-title-81502&verify=e5875bbc6b5d503b46d5d870faa67e17",
+          "snippet": "Home » Discover China Trade Information from Trusted Sources Hot Searches : Users Comments Most Viewed Announcement of the General Administration of Customs of P. R. Ch... Explanations on Compilation & Release of the \"China Export Leadin... GACC Announcement No.69, 2017 on Revised Specifications on Import... Entry-Exit Inspection and Quarantine of the People's Republic of ...",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.e-to-china.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "IEA World Energy Outlook China oil import Middle East Hormuz Malacca"
+        },
+        {
+          "title": "China becomes world’s largest oil importer",
+          "url": "http://www.ecns.cn/business/2018/02-07/291780.shtml",
+          "snippet": "Development of renewables, electric cars may ease foreign dependence With China having overtaken the U.S. to become the world's largest oil importer in 2017, experts forecast a marginal increase in 2018 with a cyclical peak possible in 2020 or shortly thereafter. China surpassed the U.S., the former No.1 crude importer, in annual gross crude oil imports in 2017, importing 8.4 million barrels per day (bpd) compared with 7.9 million bpd for the U.S., according to a report by the U.S. Energy Information Administration (EIA) published on Monday. The EIA said that the increase in imports was mainly due to added refinery capacity and strategic stockpiling, coupled with shrinking domestic oil production. Given the expected decline in China's crude oil output, the EIA report forecast China's crude",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.ecns.cn",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "IEA World Energy Outlook China oil import Middle East Hormuz Malacca"
+        },
+        {
+          "title": "China: oil imports by country 2023  Statista",
+          "url": "https://www.statista.com/statistics/1310953/oil-imports-by-country-china/",
+          "snippet": "In 2023, Russia became China's main crude oil supplier. That year, China imported around 107 million metric tons worth of crude oil from Russia. However, the majority of China's oil imports still originated from countries in the Middle East. Main suppliers of crude oil to China in 2022 and 2023 (in million metric tons) More information To download this statistic in XLS format you need a Statista Account To download this statistic in PNG format you need a Statista Account To download this statistic in PDF format you need a Statista Account To download this statistic in PPT format you need a Statista Account As a Premium user you get access to the detailed source references and background information about this statistic. As a Premium user you get access to background information and details",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.statista.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "IEA World Energy Outlook China oil import Middle East Hormuz Malacca"
+        },
+        {
+          "title": "Oil Market Report - November 2023 – Analysis - IEA",
+          "url": "https://www.iea.org/reports/oil-market-report-november-2023",
+          "snippet": "Sign In You are connecting via IP recognition from If you wish to proceed, click on Connect . If you prefer to log into your personal account, please sign in below. Connect OR Create an account Create a free IEA account to download our reports or subcribe to a paid service. Join for free Download PDF About this report The IEA Oil Market Report (OMR) is one of the world's most authoritative and timely sources of data, forecasts and anala and Chinese oil demand in September set another all-time high above 17 mb/d, fuelled by a booming petrochemical sector. Those gains have come to the detriment of petrochemical producers elsewhere, most notably in Europe and advanced economies in Asia and Oceania US sanctions on Venezuela in late October is expected to have only a marginal impact on supply,",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.iea.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "IEA World Energy Outlook China oil import Middle East Hormuz Malacca"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway",
+      "researchGoal": "continental connectivity",
+      "category": "general",
+      "intentTokens": [
+        "belt",
+        "and",
+        "road",
+        "initiative",
+        "white",
+        "paper",
+        "connectivity",
+        "eurasia",
+        "europe",
+        "railway",
+        "continental"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0.375,
+        "maxDomainRatio": 0.125,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "China Releases White Paper on Belt and Road Cooperation-Policy-EnglishChannel",
+          "url": "http://www.stdaily.com/English/Feature/202310/d66b40a5189a44638312d743509884aa.shtml",
+          "snippet": "By Staff Reporters China's State Council Information Office on Oct. 10 released a white paper titled \"The Belt and Road Initiative: A Key Pillar of the Global Community of Shared Future.\" The white paper will give the international community a better understanding of the value of the Belt and Road Initiative (BRI), facilitate high-quality cooperation under it, and ultimately deliver benefits to more countries and peoples. Since its launch, the Belt and Road Initiative has evolved from ideas into actions, from a vision into reality, and from a general framework into concrete projects. It has been welcomed by the international community both as a public good and a cooperation platform. A China-Europe freight train. (PHOTO: XINHUA) Over the past decade, BRI cooperation has delivered real gain",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.stdaily.com",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway"
+        },
+        {
+          "title": "China releases white paper on Belt and Road cooperation_ANHUI·CHINA",
+          "url": "http://english.ah.gov.cn/News/564269781.html",
+          "snippet": "BEIJING, Oct. 10 -- China's State Council Information Office on Tuesday released a white paper titled \"The Belt and Road Initiative: A Key Pillar of the Global Community of Shared Future.\" The white paper will give the international community a better understanding of the value of the Belt and Road Initiative (BRI), facilitate high-quality cooperation under it, and ultimately deliver benefits to more countries and peoples. Since its launch, the Belt and Road Initiative has evolved from ideas into actions, from a vision into reality, and from a general framework into concrete projects. It has been welcomed by the international community both as a public good and a cooperation platform. Over the past decade, BRI cooperation has delivered real gains to participating countries. It has contribu",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.ah.gov.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway"
+        },
+        {
+          "title": "China releases white paper on Belt and Road cooperation - BELT AND ROAD PORTAL",
+          "url": "https://eng.yidaiyilu.gov.cn/p/04HQL2PL.html",
+          "snippet": "BEIJING,\nOct.\n10\n(Xinhua)\n--\nChina's\nState\nCouncil\nInformation\nOffice\non\nTuesday\nreleased\na\nwhite\npaper\ntitled\n\"The\nBelt\nand\nRoad\nInitiative:\nA\nKey\nPillar\nof\nthe\nGlobal\nCommunity\nof\nShared\nFuture.\"The\nwhite\npaper\nwill\ngive\nthe\ninternational\ncommunity\na\nbetter\nunderstanding\nof\nthe\nvalue\nof\nthe\nBelt\nand\nRoad\nInitiative\n(BRI),\nfacilitate\nhigh-quality\ncooperation\nunder\nit,\nand\nultimately\ndeliver\nbenefits\nto\nmore\ncountries\nand\npeoples.Since\nits\nlaunch,\nthe\nBelt\nand\nRoad\nInitiative\nhas\nevolved\nfrom\nideas\ninto\nactions,\nfrom\na\nvision\ninto\nreality,\nand\nfrom\na\ngeneral\nframework\ninto\nconcrete\nprojects.\nIt\nhas\nbeen\nwelcomed\nby\nthe\ninternational\ncommunity\nboth\nas\na\npublic\ngood\nand\na\ncooperation\nplatform.Over\nthe\npast\ndecade,\nBRI\ncooperation\nhas\ndelivered\nreal\ngains\nto\nparticipating\ncountries.\nIt\nhas\nco",
+          "score": null,
+          "source": "bocha",
+          "domain": "eng.yidaiyilu.gov.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway"
+        },
+        {
+          "title": "GLOBALink | China releases white paper on Belt and Road cooperation_Xi Jinping and the Belt and Road_湖南·一带一路英文版",
+          "url": "https://hnydyl-en.rednet.cn/content/646754/55/13147019.html",
+          "snippet": "CLICK\nHERE\nTO\nWATCH\nTHE\nVIDEOChina's\nState\nCouncil\nInformation\nOffice\non\nTuesday\nreleased\na\nwhite\npaper\ntitled\n\"The\nBelt\nand\nRoad\nInitiative:\nA\nKey\nPillar\nof\nthe\nGlobal\nCommunity\nof\nShared\nFuture.\"The\nwhite\npaper\nwill\ngive\nthe\ninternational\ncommunity\na\nbetter\nunderstanding\nof\nthe\nvalue\nof\nthe\nBelt\nand\nRoad\nInitiative\n(BRI),\nfacilitate\nhigh-quality\ncooperation\nunder\nit,\nand\nultimately\ndeliver\nbenefits\nto\nmore\ncountries\nand\npeoples.\n来源:Xinhua\n编辑:谭婕倪",
+          "score": null,
+          "source": "bocha",
+          "domain": "hnydyl-en.rednet.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway"
+        },
+        {
+          "title": "GLOBALink | China releases white paper on Belt and Road cooperation",
+          "url": "http://english.anhuinews.com/newscenter/headline/202310/t20231011_7160094.html",
+          "snippet": "China's\nState\nCouncil\nInformation\nOffice\non\nTuesday\nreleased\na\nwhite\npaper\ntitled\n\"The\nBelt\nand\nRoad\nInitiative:\nA\nKey\nPillar\nof\nthe\nGlobal\nCommunity\nof\nShared\nFuture.\"The\nwhite\npaper\nwill\ngive\nthe\ninternational\ncommunity\na\nbetter\nunderstanding\nof\nthe\nvalue\nof\nthe\nBelt\nand\nRoad\nInitiative\n(BRI),\nfacilitate\nhigh-quality\ncooperation\nunder\nit,\nand\nultimately\ndeliver\nbenefits\nto\nmore\ncountries\nand\npeoples.Produced\nby\nXinhua\nGlobal\nService",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.anhuinews.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway"
+        },
+        {
+          "title": "白皮书 White Papers - China.org.cn",
+          "url": "http://www.china.org.cn/chinese/node_7245283.htm",
+          "snippet": "White Paper: The Belt and Road Initiative: A Key Pillar of the Global Community of Shared Future White Paper: A Global Community of Shared Future: China's Proposals and Actions White Paper: China's Law-Based Cyberspace Governance in the New Era White Paper: Moderate Prosperity in All Respects: Another Milestone Achieved in China's Human Rights White Paper: Poverty Alleviation: China's Experience and Contribution White Paper: Seeking Happiness for People: 70 Years of Progress on Human Rights in China White Paper: Equality, Development and Sharing: Progress of Women's Cause in 70 Years Since New China's Founding White Paper: China's Position on the China-US Economic and Trade Consultations White Paper: The Facts and China's Position on China-US Trade Friction White Paper: China's Policies an",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.china.org.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway"
+        },
+        {
+          "title": "外文文献中国的一带一路倡议与欧洲贸易 2016 - 道客巴巴",
+          "url": "https://www.doc88.com/p-0744910677566.html",
+          "snippet": "下载积分: 1900 内容提示: ABSTRACTT h e Belt and Road initiative, recently embarked on by China, aims to improve cross-border infrastructure in order to reduce transportation costs across a massive geographical area between China and Europe. We estimate how much trade might be created among Belt and Road countries as a consequence of the reduction in transportation costs (both railway and maritime) and fi nd that European Union countries, especially landlocked countries, should benef i t considerably. Th is is also true for eastern... 文档格式:PDF | 页数:0 | 浏览次数:11 | ABSTRACTT h e Belt and Road initiative, recently embarked on by China, aims to improve cross-border infrastructure in order to reduce transportation costs across a massive geographical area between China and Europe. We estimate how much tra",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway"
+        },
+        {
+          "title": "Full text: The Belt and Road Initiative: A Key Pillar of the Global Community of Shared Future",
+          "url": "http://en.cidca.gov.cn/2023-10/11/c_932108.htm",
+          "snippet": "BEIJING -- China's State Council Information Office on Tuesday released a white paper titled \"The Belt and Road Initiative: A Key Pillar of the Global Community of Shared Future.\" Please see the attachment for the document. The Belt and Road Initiative: A Key Pillar of the Global Community of Shared Future",
+          "score": null,
+          "source": "bocha",
+          "domain": "en.cidca.gov.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "Belt and Road Initiative white paper connectivity Eurasia China Europe Railway"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

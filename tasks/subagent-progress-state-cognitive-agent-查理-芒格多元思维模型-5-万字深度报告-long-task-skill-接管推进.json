@@ -1,0 +1,150 @@
+{
+  "ok": true,
+  "progress_version": "subagent-progress-runner-v1",
+  "launcher_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+  "queue_path": "/root/.openclaw/workspace-cognitive-agent/tasks/QUEUE.md",
+  "selected_title": "@cognitive-agent: 查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）",
+  "progress_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+  "session_state_path": "/root/.openclaw/workspace-cognitive-agent/SESSION-STATE.md",
+  "progress": {
+    "action": "append",
+    "current_milestone": "证据审计附录与来源映射回填",
+    "current_status": "completed",
+    "current_note": "已完成什么：在主报告追加第十一章“证据审计附录——核心命题、原始材料与写作边界”，把 clean 主线 / audit 扩展线、8 条核心命题与证据缺口集中落盘；同时在来源清单追加 v0.2“章节—来源映射与证据边界回填”，让主报告与来源索引重新对齐。正在做什么：下一轮应处理正文污染段并继续把总字数从约 4.69 万字推向 5 万字完成线。下一步是什么：优先清理主文档中的 Cursor 污染段，再补“中国直接语料分卷”或正文扩写。",
+    "updated_at": "2026-04-03T07:10:48.777155+08:00",
+    "history_count": 12,
+    "latest_event": {
+      "event_index": 12,
+      "milestone": "证据审计附录与来源映射回填",
+      "status": "completed",
+      "note": "已完成什么：在主报告追加第十一章“证据审计附录——核心命题、原始材料与写作边界”，把 clean 主线 / audit 扩展线、8 条核心命题与证据缺口集中落盘；同时在来源清单追加 v0.2“章节—来源映射与证据边界回填”，让主报告与来源索引重新对齐。正在做什么：下一轮应处理正文污染段并继续把总字数从约 4.69 万字推向 5 万字完成线。下一步是什么：优先清理主文档中的 Cursor 污染段，再补“中国直接语料分卷”或正文扩写。",
+      "updated_at": "2026-04-03T07:10:48.777155+08:00"
+    }
+  },
+  "broadcast": {
+    "ok": true,
+    "sent": true,
+    "mode": "chat-inject",
+    "signature": "progress:12:2026-04-03T07:10:48.777155+08:00",
+    "event_index": 12,
+    "pending_count": 1,
+    "message": "【进展同步】@cognitive-agent: 查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）\n- 前台 Owner：@cognitive-agent\n- 播报策略：Owner first（优先沿触发代理前台会话播报，必要时再做安全 relay）\n- 当前阶段：证据审计附录与来源映射回填\n- 阶段状态：completed\n- 本轮产出：已完成什么：在主报告追加第十一章“证据审计附录——核心命题、原始材料与写作边界”，把 clean 主线 / audit 扩展线、8 条核心命题与证据缺口集中落盘；同时在来源清单追加 v0.2“章节—来源映射与证据边界回填”，让主报告与来源索引重新对齐。正在做什么：下一轮应处理正文污染段并继续把总字数从约 4.69 万字推向 5 万字完成线。下一步是什么：优先清理主文档中的 Cursor 污染段，再补“中国直接语料分卷”或正文扩写。\n- 最终交付：默认优先写入飞书云文档，并先回 doc_url\n- 下一步：继续推进下一里程碑，完成后自动回执",
+    "reply_contract": {
+      "status": "error",
+      "mode": "assistant_note_only",
+      "reply_to_current": false,
+      "requires_external_relay": false,
+      "error": "[Errno 2] No such file or directory: '/root/.openclaw/agents/cognitive-agent/sessions/977f1b22-3e48-456a-9e87-2dc4c03e9758.jsonl'",
+      "instructions": [
+        "mixed-source reply contract 计算失败，已回退到 assistant note-only。"
+      ],
+      "owner_agent_id": "cognitive-agent",
+      "owner_label": "@cognitive-agent",
+      "visible_delivery_plan": {
+        "strategy": "owner_primary_with_reply_contract_fallback",
+        "owner_primary": true,
+        "owner": {
+          "label": "@cognitive-agent",
+          "agent_id": "cognitive-agent",
+          "session_key": "agent:cognitive-agent:main",
+          "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+          "source": "queue_meta"
+        },
+        "session_note_target": {
+          "session_key": "agent:cognitive-agent:main",
+          "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+          "source": "launcher-state"
+        },
+        "fallback_reply_target": {
+          "kind": null,
+          "session_event_id": null,
+          "external_message_id": null,
+          "source_kind": null,
+          "requires_external_relay": null
+        },
+        "reply_contract_mode": "assistant_note_only",
+        "requires_external_relay": false
+      }
+    },
+    "send_result": {
+      "ok": true,
+      "messageId": "7b08e9d2",
+      "delivery_scope": "session_note_only",
+      "reply_contract": {
+        "status": "error",
+        "mode": "assistant_note_only",
+        "reply_to_current": false,
+        "requires_external_relay": false,
+        "error": "[Errno 2] No such file or directory: '/root/.openclaw/agents/cognitive-agent/sessions/977f1b22-3e48-456a-9e87-2dc4c03e9758.jsonl'",
+        "instructions": [
+          "mixed-source reply contract 计算失败，已回退到 assistant note-only。"
+        ],
+        "owner_agent_id": "cognitive-agent",
+        "owner_label": "@cognitive-agent",
+        "visible_delivery_plan": {
+          "strategy": "owner_primary_with_reply_contract_fallback",
+          "owner_primary": true,
+          "owner": {
+            "label": "@cognitive-agent",
+            "agent_id": "cognitive-agent",
+            "session_key": "agent:cognitive-agent:main",
+            "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+            "source": "queue_meta"
+          },
+          "session_note_target": {
+            "session_key": "agent:cognitive-agent:main",
+            "session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+            "source": "launcher-state"
+          },
+          "fallback_reply_target": {
+            "kind": null,
+            "session_event_id": null,
+            "external_message_id": null,
+            "source_kind": null,
+            "requires_external_relay": null
+          },
+          "reply_contract_mode": "assistant_note_only",
+          "requires_external_relay": false
+        }
+      },
+      "external_delivery": {
+        "ok": true,
+        "sent": false,
+        "reason": "no supported external target resolved from reply_contract",
+        "reply_contract_mode": "assistant_note_only",
+        "reply_contract_version": null,
+        "delivery_plan_strategy": "owner_primary_with_reply_contract_fallback",
+        "owner_primary": true
+      }
+    },
+    "replayed": false,
+    "replay_mode": null,
+    "replay_reason": null,
+    "replay_policy": {
+      "policy_version": "subagent-intra-milestone-progress-v1",
+      "enabled": true,
+      "replay_via": "heartbeat_bridge",
+      "stale_after_seconds": 900,
+      "allowed_statuses": [
+        "in_progress"
+      ],
+      "history_mutation": "none"
+    }
+  },
+  "recommended_command_template": "python3 skills/orchestration-frontdoor/scripts/subagent_progress_runner.py --launcher-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --milestone '<milestone>' --status in_progress --note '<note>' --write --progress-state '/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json' --session-state '/root/.openclaw/workspace-cognitive-agent/SESSION-STATE.md'",
+  "writes": {
+    "launcher_state_updated": true,
+    "progress_state_written": true,
+    "session_state_updated": true
+  },
+  "task_ledger": {
+    "task_ledger_version": "task-ledger-v1",
+    "task_ledger_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-task-ledger-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "updated_at": "2026-04-03T07:10:51.369468+08:00",
+    "lifecycle_state": "in_progress",
+    "queue_state": "In Progress",
+    "current_milestone": "证据审计附录与来源映射回填",
+    "closeout_closed_out": false,
+    "visible_closeout_sent": false
+  }
+}

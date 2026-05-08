@@ -1,0 +1,298 @@
+{
+  "ok": true,
+  "task_ledger_version": "task-ledger-v1",
+  "updated_at": "2026-04-03T07:10:51.369468+08:00",
+  "identity": {
+    "title": "@cognitive-agent: 查理·芒格多元思维模型 5 万字深度报告（long-task-skill 接管推进）",
+    "agent_id": "cognitive-agent",
+    "runtime": "subagent",
+    "launcher_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "task_ledger_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-task-ledger-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "queue_path": "/root/.openclaw/workspace-cognitive-agent/tasks/QUEUE.md",
+    "parent_session_key": "agent:cognitive-agent:main",
+    "parent_session_id": "977f1b22-3e48-456a-9e87-2dc4c03e9758",
+    "child_session_key": "agent:cognitive-agent:subagent:015bf9c2-3cd8-4e3d-9b9e-644ec54026c7",
+    "child_session_id": "5a6cd2fe-71a4-4332-b9e0-8b735715eb6b",
+    "child_visible": true,
+    "run_id": "5fe40909-127c-4f8a-aadb-946705ee05fc"
+  },
+  "sources": {
+    "launcher_state": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-launcher-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "task_ledger": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-task-ledger-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "queue": "/root/.openclaw/workspace-cognitive-agent/tasks/QUEUE.md",
+    "progress_state": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "closeout_state": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+    "session_state": "/root/.openclaw/workspace-cognitive-agent/SESSION-STATE.md",
+    "runtime_registry": null,
+    "child_session_log": null,
+    "visible_progress_signature": "progress:12:2026-04-03T07:10:48.777155+08:00",
+    "visible_closeout_signature": null,
+    "surface_authority": null
+  },
+  "boundary": {
+    "rule": "queue/progress/closeout/runtime/visible remain independent write surfaces; task-ledger-v1 is the shared read-model / single readable truth source.",
+    "write_owner": "shared orchestration-frontdoor runners"
+  },
+  "current": {
+    "lifecycle_state": "in_progress",
+    "queue_state": "In Progress",
+    "current_milestone": "证据审计附录与来源映射回填",
+    "current_status": "completed",
+    "closeout_closed_out": false,
+    "runtime_effective_active": null,
+    "visible_progress_sent": true,
+    "visible_closeout_sent": false,
+    "authoritative_surface_state": null,
+    "stable_end_state": null,
+    "user_nudge_required": null
+  },
+  "signals": {
+    "queue": {
+      "path": "/root/.openclaw/workspace-cognitive-agent/tasks/QUEUE.md",
+      "current_state": "In Progress",
+      "launch_transition": "In Progress -> In Progress",
+      "closeout_transition": null,
+      "done_line": null
+    },
+    "progress": {
+      "current_milestone": "证据审计附录与来源映射回填",
+      "current_status": "completed",
+      "current_note": "已完成什么：在主报告追加第十一章“证据审计附录——核心命题、原始材料与写作边界”，把 clean 主线 / audit 扩展线、8 条核心命题与证据缺口集中落盘；同时在来源清单追加 v0.2“章节—来源映射与证据边界回填”，让主报告与来源索引重新对齐。正在做什么：下一轮应处理正文污染段并继续把总字数从约 4.69 万字推向 5 万字完成线。下一步是什么：优先清理主文档中的 Cursor 污染段，再补“中国直接语料分卷”或正文扩写。",
+      "history_count": 12,
+      "updated_at": "2026-04-03T07:10:48.777155+08:00",
+      "progress_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-progress-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json",
+      "intra_milestone_broadcast": {
+        "policy_version": "subagent-intra-milestone-progress-v1",
+        "enabled": true,
+        "replay_via": "heartbeat_bridge",
+        "stale_after_seconds": 900,
+        "allowed_statuses": [
+          "in_progress"
+        ],
+        "history_mutation": "none"
+      }
+    },
+    "closeout": {
+      "closed_out": false,
+      "closed_out_at": null,
+      "doc_url": null,
+      "closeout_state_path": "/root/.openclaw/workspace-cognitive-agent/tasks/subagent-closeout-state-cognitive-agent-查理-芒格多元思维模型-5-万字深度报告-long-task-skill-接管推进.json"
+    },
+    "runtime": {
+      "result": null,
+      "reason": null,
+      "reconciled": null,
+      "effective_runtime_active": null,
+      "registry_path": null,
+      "matched_run": null
+    },
+    "visible": {
+      "progress_sent": true,
+      "progress_last_announced_event_index": 12,
+      "progress_last_reply_mode": "assistant_note_only",
+      "progress_last_replay_mode": null,
+      "progress_last_replay_reason": null,
+      "progress_last_replay_elapsed_seconds": 0,
+      "closeout_sent": false,
+      "closeout_last_reply_mode": null,
+      "closeout_last_signature": null
+    },
+    "surface": {
+      "authoritative_state": null,
+      "stable_end_state": null,
+      "surface_note": null,
+      "user_nudge_required": null
+    }
+  },
+  "timeline": [
+    {
+      "event_type": "launch",
+      "occurred_at": "2026-03-27T14:36:08.859245+08:00",
+      "signal": "launcher_state",
+      "summary": "subagent launcher dispatched and queue moved into active execution",
+      "payload": {
+        "launch_requested": true,
+        "launch_method": "chat.send",
+        "queue_transition": "In Progress -> In Progress",
+        "child_session_key": "agent:cognitive-agent:subagent:015bf9c2-3cd8-4e3d-9b9e-644ec54026c7",
+        "child_session_id": "5a6cd2fe-71a4-4332-b9e0-8b735715eb6b",
+        "child_visible": true,
+        "run_id": "5fe40909-127c-4f8a-aadb-946705ee05fc",
+        "send_status": "started"
+      },
+      "event_index": 1
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T14:36:08.859245+08:00",
+      "signal": "progress",
+      "summary": "milestone=研究问题树与原始资料池 status=in_progress",
+      "payload": {
+        "event_index": 1,
+        "milestone": "研究问题树与原始资料池",
+        "status": "in_progress",
+        "note": "已启动 deep-research 工作流，开始构建问题树、首轮原始语料索引与目录骨架。"
+      },
+      "event_index": 2
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T14:47:59.972914+08:00",
+      "signal": "progress",
+      "summary": "milestone=正文扩写：本质篇与形成篇 status=in_progress",
+      "payload": {
+        "event_index": 2,
+        "milestone": "正文扩写：本质篇与形成篇",
+        "status": "in_progress",
+        "note": "已完成问题树、首轮原始资料池、目录骨架，并将可读版摘要同步到主文档与来源索引文档；下一阶段进入本质篇和形成篇扩写。"
+      },
+      "event_index": 3
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T15:18:30.533620+08:00",
+      "signal": "progress",
+      "summary": "milestone=正文扩写：本质篇与形成篇 status=in_progress",
+      "payload": {
+        "event_index": 3,
+        "milestone": "正文扩写：本质篇与形成篇",
+        "status": "in_progress",
+        "note": "新 child session 接力，开始深度研究并撰写正文"
+      },
+      "event_index": 4
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T15:50:19.783240+08:00",
+      "signal": "progress",
+      "summary": "milestone=本质篇：定义与三层结构 status=in_progress",
+      "payload": {
+        "event_index": 4,
+        "milestone": "本质篇：定义与三层结构",
+        "status": "in_progress",
+        "note": "已完成前言章节写入飞书，正在推进本质篇第一节：多元思维模型的定义与三层结构"
+      },
+      "event_index": 5
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T15:54:31.126741+08:00",
+      "signal": "progress",
+      "summary": "milestone=形成篇：生平/教育/阅读/法律训练 status=in_progress",
+      "payload": {
+        "event_index": 5,
+        "milestone": "形成篇：生平/教育/阅读/法律训练",
+        "status": "in_progress",
+        "note": "本质篇（定义+三层结构+关键模型+小结）已写入飞书，切换到形成篇：生平、教育、自学与法律训练"
+      },
+      "event_index": 6
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T15:55:09.073450+08:00",
+      "signal": "progress",
+      "summary": "milestone=建立研究框架与原始资料池 status=in_progress",
+      "payload": {
+        "event_index": 6,
+        "milestone": "建立研究框架与原始资料池",
+        "status": "in_progress",
+        "note": "已进入深度研究阶段，先建立问题树、原始资料池与文档骨架，并准备同步首版可读摘要到飞书。"
+      },
+      "event_index": 7
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T15:57:06.992838+08:00",
+      "signal": "progress",
+      "summary": "milestone=形成篇：与巴菲特合作后的方法跃迁 status=in_progress",
+      "payload": {
+        "event_index": 7,
+        "milestone": "形成篇：与巴菲特合作后的方法跃迁",
+        "status": "in_progress",
+        "note": "形成篇（生平/教育/法律训练/律师生涯/奥马哈基因）已写入飞书，切换到：与巴菲特合作后的方法跃迁+投资实践篇"
+      },
+      "event_index": 8
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T16:00:55.378529+08:00",
+      "signal": "progress",
+      "summary": "milestone=东方哲学映射：证据边界与双轨结构 status=in_progress",
+      "payload": {
+        "event_index": 8,
+        "milestone": "东方哲学映射：证据边界与双轨结构",
+        "status": "in_progress",
+        "note": "投资实践篇（护城河/逆向/集中/三大案例/晚年思想）已写入飞书，切换到：东方哲学映射与普通人学习路径"
+      },
+      "event_index": 9
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T16:15:37.142828+08:00",
+      "signal": "progress",
+      "summary": "milestone=东方哲学映射：证据边界与双轨结构 status=in_progress",
+      "payload": {
+        "event_index": 9,
+        "milestone": "东方哲学映射：证据边界与双轨结构",
+        "status": "in_progress",
+        "note": "已清理第五章残留污染段，当前继续推进：东方哲学映射、普通人学习路径与现实意义收束"
+      },
+      "event_index": 10
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T16:21:07.965893+08:00",
+      "signal": "progress",
+      "summary": "milestone=关键文档修复：第五章重复结构 status=completed",
+      "payload": {
+        "event_index": 10,
+        "milestone": "关键文档修复：第五章重复结构",
+        "status": "completed",
+        "note": "已删除第五章中部重复章标题与重复展开段，保留案例分析入口，结构更干净。已完成什么：修掉第五章一处明显重复结构；正在做什么：重写第八章后半段，建立芒格原意主线/东方哲学扩展线双轨结构；下一步是什么：补普通人训练路径与现实意义收束。"
+      },
+      "event_index": 11
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-03-27T16:24:24.436168+08:00",
+      "signal": "progress",
+      "summary": "milestone=东方哲学映射：证据边界与双轨结构 status=completed",
+      "payload": {
+        "event_index": 11,
+        "milestone": "东方哲学映射：证据边界与双轨结构",
+        "status": "completed",
+        "note": "已完成什么：第八章后半段已整体重写，明确区分“芒格原意主线”与“东方哲学比较扩展线”，并补了儒、道、佛三组映射及误读边界；正在做什么：核对尾部新结构是否落稳，并确认第九章训练路径衔接自然；下一步是什么：继续回写普通人学习路径与避坑清单的完成态。"
+      },
+      "event_index": 12
+    },
+    {
+      "event_type": "progress",
+      "occurred_at": "2026-04-03T07:10:48.777155+08:00",
+      "signal": "progress",
+      "summary": "milestone=证据审计附录与来源映射回填 status=completed",
+      "payload": {
+        "event_index": 12,
+        "milestone": "证据审计附录与来源映射回填",
+        "status": "completed",
+        "note": "已完成什么：在主报告追加第十一章“证据审计附录——核心命题、原始材料与写作边界”，把 clean 主线 / audit 扩展线、8 条核心命题与证据缺口集中落盘；同时在来源清单追加 v0.2“章节—来源映射与证据边界回填”，让主报告与来源索引重新对齐。正在做什么：下一轮应处理正文污染段并继续把总字数从约 4.69 万字推向 5 万字完成线。下一步是什么：优先清理主文档中的 Cursor 污染段，再补“中国直接语料分卷”或正文扩写。"
+      },
+      "event_index": 13
+    },
+    {
+      "event_type": "visible_progress",
+      "occurred_at": "2026-04-03T07:10:51.369468+08:00",
+      "signal": "visible.progress",
+      "summary": "progress milestone pushed to parent session / last-mile layer",
+      "payload": {
+        "sent": true,
+        "reply_mode": "assistant_note_only",
+        "event_index": 12,
+        "signature": "progress:12:2026-04-03T07:10:48.777155+08:00",
+        "replay_mode": null,
+        "replay_reason": null,
+        "replay_elapsed_seconds": 0
+      },
+      "event_index": 14
+    }
+  ]
+}

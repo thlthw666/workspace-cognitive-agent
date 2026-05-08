@@ -1,0 +1,50 @@
+{
+  "question": "人类心智模型与人工智能涌现智慧跨学科证据收集",
+  "mode": "deep",
+  "generatedAt": "2026-03-06T03:00:30.532Z",
+  "stats": {
+    "learningCount": 0,
+    "sourceCount": 0,
+    "coverage": {
+      "price": false,
+      "futures": false,
+      "supply": false,
+      "demand": false,
+      "cost": false,
+      "policy_trade": false
+    }
+  },
+  "learnings": [],
+  "followUpQuestions": [
+    "https://www.nature.com/articles/s41562-023-01643-2 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+    "https://www.nature.com/articles/s41562-023-01643-2 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "https://www.pnas.org/doi/10.1073/pnas.0703993104 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+    "https://www.pnas.org/doi/10.1073/pnas.0703993104 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "predictive processing review neuroscience 2023 2024 free energy principle 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+    "predictive processing review neuroscience 2023 2024 free energy principle site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "global neuronal workspace theory review 2024 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+    "global neuronal workspace theory review 2024 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+  ],
+  "sources": [],
+  "reflection": {
+    "is_sufficient": false,
+    "knowledge_gap": [
+      "缺少price维度的有效证据",
+      "缺少futures维度的有效证据",
+      "缺少supply维度的有效证据",
+      "缺少demand维度的有效证据",
+      "缺少cost维度的有效证据",
+      "缺少policy_trade维度的有效证据",
+      "learnings 数量不足（当前0，目标至少12）",
+      "来源多样性不足（当前0，目标至少4）",
+      "必需维度未覆盖：price, futures, supply, demand, policy_trade, cost"
+    ],
+    "follow_up_queries": [
+      "https://www.nature.com/articles/s41562-023-01643-2 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+      "https://www.nature.com/articles/s41562-023-01643-2 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "https://www.pnas.org/doi/10.1073/pnas.0703993104 官方 数据 最新 site:gov.cn OR site:stats.gov.cn",
+      "https://www.pnas.org/doi/10.1073/pnas.0703993104 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "predictive processing review neuroscience 2023 2024 free energy principle 官方 数据 最新 site:gov.cn OR site:stats.gov.cn"
+    ]
+  }
+}

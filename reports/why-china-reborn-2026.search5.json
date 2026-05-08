@@ -1,0 +1,1096 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 6,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-05T03:02:58.924Z",
+  "results": [
+    {
+      "query": "site:yidaiyilu.gov.cn 共建一带一路 十年 成果 白皮书",
+      "researchGoal": "陆海通道与欧亚互联互通",
+      "category": "general",
+      "intentTokens": [
+        "共建一带一路",
+        "十年",
+        "成果",
+        "白皮书",
+        "陆海通道与欧亚互联互通"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:yidaiyilu.gov.cn 共建一带一路 十年 成果 白皮书"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 1,
+        "maxDomainRatio": 1,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "新华时评·共建“一带一路”丨铺就造福世界的幸福之路 - 中国一带一路网",
+          "url": "https://www.yidaiyilu.gov.cn/p/0K34E744.html",
+          "snippet": "新华社北京10月10日电\n题:铺就造福世界的幸福之路\n新华社记者谢希瑶\n在共建“一带一路”倡议提出十周年之际,《共建“一带一路”:构建人类命运共同体的重大实践》白皮书10日发布。\n10月10日,国务院新闻办公室在北京举行新闻发布会,发布《共建“一带一路”:构建人类命运共同体的重大实践》白皮书,请国家发展改革委副主任丛亮、商务部副部长郭婷婷、外交部国际经济司司长李克新介绍白皮书有关情况,并答记者问。新华社记者\n金立旺\n摄\n翻开这本约2.8万字的白皮书:中国与五大洲150多个国家、30多个国际组织签署了200多份共建“一带一路”合作文件;与共建国家进出口总额年均增长6.4%;一批“小而美”“惠而实”的民生工程、民心工程为各国人民带来幸福感......鲜活的数据、生动的故事,印证十年来在各方共同努力下,共建“一带一路”从中国倡议走向国际实践,以构建人类命运共同体为最高目标,推动美好愿景不断落实落地,成为深受欢迎的国际公共产品和国际合作平台。\n“今年是我提出共建‘一带一路’倡议十周年。这个倡议的根本出发点和落脚点,就是探索远亲近邻共同发展的新办法,开拓造福各国、惠及世界的‘幸福路’。”在今年5月举行的欧亚经济联盟第二届欧亚经济论坛全会开幕式上,习近平主席一语道明中国倡议的初心。\n正如白皮书所强调,作为一个发展的倡议、合作的倡议、开放的倡议,共建“一带一路”追求的是发展、崇尚的是共赢、传递的是希望,目的是增进理解信任、加强全方位交流,进而促进共同发展、实现共同繁荣。\n十年来,共建“一带一路”始终坚持共商共建共享原则,秉持开放、绿色、廉洁理念,以高标准、可持续、惠民生为目标,成果实打实、沉甸甸,既有基础设施的“硬联通”、规则标准的“软联通”,也有共建国家人民的“心联通”。中老铁路、雅万高铁、匈塞铁路、比雷埃夫斯港等一批标志性项目陆续建成并投运;立足周边、辐射“一带一路”、面向全球的自贸",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.yidaiyilu.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.72,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.72,
+          "subQuery": "site:yidaiyilu.gov.cn 共建一带一路 十年 成果 白皮书"
+        },
+        {
+          "title": "新华全媒+丨推进高质量共建“一带一路”行稳致远--国新办发布会聚焦《共建“一带一路”:构建人类命运共同体的重大实践》白皮书 - 中国一带一路网",
+          "url": "https://www.yidaiyilu.gov.cn/p/0846RAEQ.html",
+          "snippet": "新华社北京10月10日电\n题:推进高质量共建“一带一路”行稳致远——国新办发布会聚焦《共建“一带一路”:构建人类命运共同体的重大实践》白皮书\n新华社记者陈炜伟、谢希瑶、邵艺博\n10月10日,国务院新闻办公室在北京举行新闻发布会,发布《共建“一带一路”:构建人类命运共同体的重大实践》白皮书,请国家发展改革委副主任丛亮、商务部副部长郭婷婷、外交部国际经济司司长李克新介绍白皮书有关情况,并答记者问。新华社记者\n金立旺\n摄\n今年是习近平主席提出共建“一带一路”倡议十周年。国务院新闻办公室10日发布《共建“一带一路”:构建人类命运共同体的重大实践》白皮书,并举行新闻发布会介绍和解读白皮书。\n成为深受欢迎的国际公共产品和国际合作平台\n白皮书约2.8万字,系统阐述共建“一带一路”的历史渊源、理念愿景、实现路径、实践成就和世界意义,全面介绍共建“一带一路”倡议提出十年来的丰硕成果。\n10月10日,国务院新闻办公室在北京举行新闻发布会,发布《共建“一带一路”:构建人类命运共同体的重大实践》白皮书,请国家发展改革委副主任丛亮、商务部副部长郭婷婷、外交部国际经济司司长李克新介绍白皮书有关情况,并答记者问。新华社记者\n金立旺\n摄\n国家发展改革委副主任丛亮在新闻发布会上介绍,“硬联通”方面,中老铁路、雅万高铁、匈塞铁路、比雷埃夫斯港等一批标志性项目陆续建成并投运,中欧班列开辟了亚欧陆路运输新通道,“丝路海运”国际航线网络遍及全球,“六廊六路多国多港”的互联互通架构基本形成。\n“软联通”方面,与共建国家持续深化规则标准等领域合作,《区域全面经济伙伴关系协定》(RCEP)已对15个签署国全面生效,中国与28个国家和地区签署了21份自贸协定,与65个国家标准化机构以及国际和区域组织签署了107份标准化合作文件,与112个国家和地区签署了避免双重征税协定。\n“心联通”方面,教育、文化、体育、旅游、考古等领域",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.yidaiyilu.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.72,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.72,
+          "subQuery": "site:yidaiyilu.gov.cn 共建一带一路 十年 成果 白皮书"
+        },
+        {
+          "title": "特稿:“一带一路”十年,这些亮点令外媒瞩目 - 中国一带一路网",
+          "url": "https://www.yidaiyilu.gov.cn/p/0N360BCQ.html",
+          "snippet": "新华社北京10月14日电\n题:“一带一路”十年,这些亮点令外媒瞩目新华社记者尚栩\n雷明宇\n杨骏国务院新闻办公室日前发布的《共建“一带一路”:构建人类命运共同体的重大实践》白皮书指出,截至2023年6月底,中国已与五大洲的150多个国家、30多个国际组织签署了200多份共建“一带一路”合作文件。十年来,在各方共同努力下,共建“一带一路”从中国倡议走向国际实践,从理念转化为行动,从愿景转变为现实,从谋篇布局的“大写意”到精耕细作的“工笔画”,成为深受欢迎的国际公共产品和国际合作平台,其成就与亮点受到越来越多外国媒体关注。开放包容广受欢迎古丝绸之路绵亘万里,延续千年,不仅是一条通商易货之路,也是一条文明交流之路,为人类社会发展进步作出重大贡献。共建“一带一路”倡议,创造性地传承弘扬古丝绸之路这一人类历史文明发展成果,并赋予其新的时代精神和人文内涵。十年来,共建“一带一路”倡议不断激发各国实现互联互通的热情。2017年第一届“一带一路”国际合作高峰论坛,29个国家的元首和政府首脑出席,140多个国家和80多个国际组织的1600多名代表参会,形成5大类、279项务实成果;2019年第二届“一带一路”国际合作高峰论坛,38个国家的元首和政府首脑及联合国秘书长、国际货币基金组织总裁等40位领导人出席圆桌峰会,超过150个国家、92个国际组织的6000余名代表参会,形成6大类、283项务实成果。“一带一路”朋友圈持续扩大,引发不少外国媒体关注。墨西哥《千年报》网站题为《中国与“一带一路”》的文章指出,“一带一路”倡议旨在促进要素有序自由流动、资源高效配置和市场深度融合。来自欧亚大陆、非洲、中东和亚洲的很多国家加入倡议。文章强调,中国不干涉他国内政,不强加意志于相关国家,不在投融资合作中附加政治条件,不谋取政治私利等。乌干达《新景报》网站今年1月刊文说,与其他地区相比,非洲国家更需要外国直接",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.yidaiyilu.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.72,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.72,
+          "subQuery": "site:yidaiyilu.gov.cn 共建一带一路 十年 成果 白皮书"
+        },
+        {
+          "title": "国务院新闻办公室发布《共建“一带一路”:构建人类命运共同体的重大实践》白皮书 - 中国一带一路网",
+          "url": "https://www.yidaiyilu.gov.cn/p/02R11Q75.html",
+          "snippet": "新华社北京10月10日电(记者陈炜伟、邹多为)为介绍共建“一带一路”10年来取得的成果,进一步增进国际社会的认识理解,推进共建“一带一路”高质量发展,让“一带一路”惠及更多国家和人民,国务院新闻办公室10日发布《共建“一带一路”:构建人类命运共同体的重大实践》白皮书。\n10月10日,国务院新闻办公室在北京举行新闻发布会,发布《共建“一带一路”:构建人类命运共同体的重大实践》白皮书,请国家发展改革委副主任丛亮、商务部副部长郭婷婷、外交部国际经济司司长李克新介绍白皮书有关情况,并答记者问。新华社记者\n金立旺\n摄\n白皮书说,2013年3月,习近平主席提出构建人类命运共同体理念;9月和10月,先后提出共建“丝绸之路经济带”和“21世纪海上丝绸之路”。共建“一带一路”倡议,创造性地传承弘扬古丝绸之路这一人类历史文明发展成果,并赋予其新的时代精神和人文内涵,为构建人类命运共同体提供了实践平台。\n10月10日,国务院新闻办公室在北京举行新闻发布会,发布《共建“一带一路”:构建人类命运共同体的重大实践》白皮书,请国家发展改革委副主任丛亮、商务部副部长郭婷婷、外交部国际经济司司长李克新介绍白皮书有关情况,并答记者问。新华社记者\n金立旺\n摄\n白皮书指出,10年来,在各方的共同努力下,共建“一带一路”从中国倡议走向国际实践,从理念转化为行动,从愿景转变为现实,从谋篇布局的“大写意”到精耕细作的“工笔画”,取得实打实、沉甸甸的成就,成为深受欢迎的国际公共产品和国际合作平台。\n10月10日,国务院新闻办公室在北京举行新闻发布会,发布《共建“一带一路”:构建人类命运共同体的重大实践》白皮书,请国家发展改革委副主任丛亮、商务部副部长郭婷婷、外交部国际经济司司长李克新介绍白皮书有关情况,并答记者问。新华社记者\n金立旺\n摄\n白皮书说,10年来,共建“一带一路”不仅给相关国家带来实实在在的利益,也为推进经济全",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.yidaiyilu.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.52,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.52,
+          "subQuery": "site:yidaiyilu.gov.cn 共建一带一路 十年 成果 白皮书"
+        },
+        {
+          "title": "一组数据看 “一带一路” 十年建设成果 - 中国一带一路网",
+          "url": "https://www.yidaiyilu.gov.cn/p/0QPLNOGC.html",
+          "snippet": "网站导航\n一组数据看\n“一带一路”\n十年建设成果\n十年来,\n“一带一路”倡议朋友圈不断壮大,合作硕果累累。\n世界银行测算,\n“一带一路”框架下有关交通项目的全部实施,\n到2030年有望使数千万人摆脱贫困。\n十年扬帆再起航,共话合作新机遇!\n编辑/视频制作:史靖\n海报设计:王晨曦\n编辑:唐云",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.yidaiyilu.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.52,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.52,
+          "subQuery": "site:yidaiyilu.gov.cn 共建一带一路 十年 成果 白皮书"
+        },
+        {
+          "title": "白皮书:推进高质量共建“一带一路”行稳致远 - 中国一带一路网",
+          "url": "https://www.yidaiyilu.gov.cn/p/03U42MPK.html",
+          "snippet": "新华社北京10月10日电(记者陈炜伟、韩佳诺)国务院新闻办公室10日发布的《共建“一带一路”:构建人类命运共同体的重大实践》白皮书说,10年来的实践充分证明,共建“一带一路”顺潮流、得民心、惠民生、利天下,是各国共同走向现代化之路,也是人类通向美好未来的希望之路,具有强劲的韧性、旺盛的生命力和广阔的发展前景。白皮书指出,从长远来看,世界多极化的趋势没有变,经济全球化的大方向没有变,和平、发展、合作、共赢的时代潮流没有变,各国人民追求美好生活的愿望没有变,广大发展中国家整体崛起的势头没有变,中国作为最大发展中国家的地位和责任没有变。尽管共建“一带一路”面临一些困难和挑战,但只要各国都能从自身长远利益出发、从人类整体利益出发,共同管控风险、应对挑战、推进合作,共建“一带一路”的未来就充满希望。白皮书说,作为负责任的发展中大国,中国将继续把共建“一带一路”作为对外开放和对外合作的管总规划,作为中国与世界实现开放共赢路径的顶层设计,实施更大范围、更宽领域、更深层次的对外开放,稳步扩大规则、规制、管理、标准等制度型开放,建设更高水平开放型经济新体制,在开放中实现高质量发展,以中国新发展为世界提供新机遇。白皮书指出,中国愿与各方一道,坚定信心、保持定力,继续本着共商、共建、共享的原则,推进共建“一带一路”国际合作,巩固合作基础,拓展合作领域,做优合作项目,共创发展新机遇、共谋发展新动能、共拓发展新空间、共享发展新成果,建设更加紧密的卫生合作伙伴关系、互联互通伙伴关系、绿色发展伙伴关系、开放包容伙伴关系、创新合作伙伴关系、廉洁共建伙伴关系,推动共建“一带一路”高质量发展,为构建人类命运共同体注入新的强大动力。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.yidaiyilu.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.52,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.52,
+          "subQuery": "site:yidaiyilu.gov.cn 共建一带一路 十年 成果 白皮书"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:nea.gov.cn 中国 能源安全 白皮书",
+      "researchGoal": "能源安全政策",
+      "category": "general",
+      "intentTokens": [
+        "能源安全",
+        "白皮书",
+        "能源安全政策"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:nea.gov.cn 中国 能源安全 白皮书"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 1,
+        "maxDomainRatio": 0.8333,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "《中国的能源转型》白皮书(全文)---国家能源局",
+          "url": "http://www.nea.gov.cn/2024-08/29/c_1310785406.htm",
+          "snippet": "发布时间:2024-08-29 来源:新华社 大 中 小 国务院新闻办公室8月29日发布《中国的能源转型》白皮书。全文如下: 中国的能源转型 (2024年8月) 中华人民共和国国务院新闻办公室 目录 前言 一、新时代中国能源转型之路 (一)能源转型是必由之路 (二)坚定不移加快能源转型 (三)中国能源转型发展取得显著成就 二、厚植能源绿色消费的底色 (一)强化节能降碳制度约束 (二)推动重点领域节能提效 (三)培育绿色能源消费新模式 三、加快构建能源供给新体系 (一)推动非化石能源高质量发展 (二)促进传统能源和新能源协同发展 (三)提升能源系统韧性 四、大力发展能源新质生产力 (一)健全能源科技创新体系 (二)加快能源转型科技创新 (三)打造能源产业升级新增长点 五、推进能源治理现代化 (一)构建公平开放、有效竞争的能源市场 (二)加强政府引导和服务 (三)加强能源转型法治保障 六、助力构建人类命运共同体 (一)中国为全球绿色发展提供新动能 (二)推动共建“一带一路”绿色能源合作 (三)共同促进全球能源可持续发展 结束语   前言 能源是人类赖以生存和发展的重要物质基础,能源低碳发展关乎人类未来。工业革命以来,化石能源大规模开发利用有力推动了人类文明进步,但也产生资源枯竭、气候变化、地缘政治冲突等问题。加快能源转型发展,实现能源永续利用,持续增进民生福祉,为世界经济提供不竭动力,已成为各国共识。 新中国成立75年来,能源事业加快发展,中国已成为世界上最大的能源生产国和消费国。党的十八大以来,中国能源进入高质量发展新阶段。2014年,习近平总书记提出推动能源消费革命、供给革命、技术革命、体制革命和全方位加强国际合作的“四个革命、一个合作”能源安全新战略,为新时代能源发展指明了前进方向、提供了根本遵循。在能源安全新战略指引下,中国走出了一条符合国情、顺应全",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.nea.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:nea.gov.cn 中国 能源安全 白皮书"
+        },
+        {
+          "title": "《中国的能源转型》白皮书（全文）",
+          "url": "https://www.nea.gov.cn/2024-08/29/c_1310785406.htm",
+          "snippet": "国务院新闻办公室8月29日发布《中国的能源转型》白皮书。全文如下: 中国的能源转型 (2024年8月) 中华人民共和国国务院新闻办公室 目录 前言 一、新时代中国能源转型之路 (一)能源转型是必由之路 (二)坚定不移加快能源转型 (三)中国能源转型发展取得显著成就 二、厚植能源绿色消费的底色 (一)强化节能降碳制度约束 (二)推动重点领域节能提效 (三)培育绿色能源消费新模式 三、加快构建能源供给新体系 (一)推动非化石能源高质量发展 (二)促进传统能源和新能源协同发展 (三)提升能源系统韧性 四、大力发展能源新质生产力 (一)健全能源科技创新体系 (二)加快能源转型科技创新 (三)打造能源产业升级新增长点 五、推进能源治理现代化 (一)构建公平开放、有效竞争的能源市场 (二)加强政府引导和服务 (三)加强能源转型法治保障 六、助力构建人类命运共同体 (一)中国为全球绿色发展提供新动能 (二)推动共建“ 一带一路 ”绿色能源合作 (三)共同促进全球能源可持续发展 结束语 前言 能源是人类赖以生存和发展的重要物质基础,能源低碳发展关乎人类未来。工业革命以来,化石能源大规模开发利用有力推动了人类文明进步,但也产生资源枯竭、气候变化、地缘政治冲突等问题。加快能源转型发展,实现能源永续利用,持续增进民生福祉,为世界经济提供不竭动力,已成为各国共识。 新中国成立75年来,能源事业加快发展,中国已成为世界上最大的能源生产国和消费国。党的十八大以来,中国能源进入高质量发展新阶段。2014年,习近平总书记提出推动能源消费革命、供给革命、技术革命、体制革命和全方位加强国际合作的“四个革命、一个合作”能源安全新战略,为新时代能源发展指明了前进方向、提供了根本遵循。在能源安全新战略指引下,中国走出了一条符合国情、顺应全球发展大势、适应时代要求的能源转型之路。 中国的能源转型,立足于高质量发展,加",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.nea.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:nea.gov.cn 中国 能源安全 白皮书"
+        },
+        {
+          "title": "国务院新闻办发布《新时代的中国能源发展》白皮书---国家能源局",
+          "url": "http://www.nea.gov.cn/2020-12/23/c_139612025.htm",
+          "snippet": "国务院新闻办公室于12月21日发表《新时代的中国能源发展》白皮书,并于当日下午举行新闻发布会。新华社记者 殷刚 摄 新华社北京12月21日电(记者刘羊旸)国务院新闻办公室21日发布《新时代的中国能源发展》白皮书。 白皮书说,中国坚定不移推进能源革命,能源生产和利用方式发生重大变革,能源发展取得历史性成就。能源生产和消费结构不断优化,能源利用效率显著提高,生产生活用能条件明显改善,能源安全保障能力持续增强,为服务经济高质量发展、打赢脱贫攻坚战和全面建成小康社会提供了重要支撑。 白皮书指出,中国坚持创新、协调、绿色、开放、共享的新发展理念,以推动高质量发展为主题,以深化供给侧结构性改革为主线,全面推进能源消费方式变革,构建多元清洁的能源供应体系,实施创新驱动发展战略,不断深化能源体制改革,持续推进能源领域国际合作,中国能源进入高质量发展新阶段。 白皮书说,面对气候变化、环境风险挑战、能源资源约束等日益严峻的全球问题,中国树立人类命运共同体理念,促进经济社会发展全面绿色转型,在努力推动本国能源清洁低碳发展的同时,积极参与全球能源治理,与各国一道寻求加快推进全球能源可持续发展新道路。新时代中国的能源发展,为中国经济社会持续健康发展提供有力支撑,也为维护世界能源安全、应对全球气候变化、促进世界经济增长作出积极贡献。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.nea.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:nea.gov.cn 中国 能源安全 白皮书"
+        },
+        {
+          "title": "《中国的能源状况与政策》白皮书---国家能源局",
+          "url": "http://www.nea.gov.cn/2011-08/22/c_131065968.htm",
+          "snippet": "能源是人类社会赖以生存和发展的重要物质基础。纵观人类社会发展的历史,人类文明的每一次重大进步都伴随着能源的改进和更替。能源的开发利用极大地推进了世界经济和人类社会的发展。 过去100多年里,发达国家先后完成了工业化,消耗了地球上大量的自然资源,特别是能源资源。当前,一些发展中国家正在步入工业化阶段,能源消费增加是经济社会发展的客观必然。 中国是当今世界上最大的发展中国家,发展经济,摆脱贫困,是中国政府和中国人民在相当长一段时期内的主要任务。20世纪70年代末以来,中国作为世界上发展最快的发展中国家,经济社会发展取得了举世瞩目的辉煌成就,成功地开辟了中国特色社会主义道路,为世界的发展和繁荣作出了重大贡献。 中国是目前世界上第二位能源生产国和消费国。能源供应持续增长,为经济社会发展提供了重要的支撑。能源消费的快速增长,为世界能源市场创造了广阔的发展空间。中国已经成为世界能源市场不可或缺的重要组成部分,对维护全球能源安全,正在发挥着越来越重要的积极作用。 中国政府正在以科学发展观为指导,加快发展现代能源产业,坚持节约资源和保护环境的基本国策,把建设资源节约型、环境友好型社会放在工业化、现代化发展战略的突出位置,努力增强可持续发展能力,建设创新型国家,继续为世界经济发展和繁荣作出更大贡献。 一、能源发展现状 能源资源是能源发展的基础。新中国成立以来,不断加大能源资源勘查力度,组织开展了多次资源评价。中国能源资源有以下特点: ——能源资源总量比较丰富。中国拥有较为丰富的化石能源资源。其中,煤炭占主导地位。2006年,煤炭保有资源量10345亿吨,剩余探明可采储量约占世界的13%,列世界第三位。已探明的石油、天然气资源储量相对不足,油页岩、煤层气等非常规化石能源储量潜力较大。中国拥有较为丰富的可再生能源资源。水力资源理论蕴藏量折合年发电量为6.19万亿千瓦时,经济可开发年发电量约1.7",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.nea.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:nea.gov.cn 中国 能源安全 白皮书"
+        },
+        {
+          "title": "国务院新闻办发布《新时代的中国能源发展》白皮书",
+          "url": "https://hunb.nea.gov.cn/dtyw/ywdd/202309/t20230913_65052.html",
+          "snippet": "国务院新闻办公室于12月21日发表《新时代的中国能源发展》白皮书,并于当日下午举行新闻发布会。国家发展改革委党组成员、国家能源局局长章建华,国家发展改革委秘书长赵辰昕,国家能源局法制和体制改革司司长朱明和国务院新闻办公室新闻发言人出席发布会,介绍和解读白皮书有关情况并答记者问。新华社记者 殷刚 摄 新华社北京12月21日电(记者刘羊旸)国务院新闻办公室21日发布《新时代的中国能源发展》白皮书。 白皮书说,中国坚定不移推进能源革命,能源生产和利用方式发生重大变革,能源发展取得历史性成就。能源生产和消费结构不断优化,能源利用效率显著提高,生产生活用能条件明显改善,能源安全保障能力持续增强,为服务经济高质量发展、打赢脱贫攻坚战和全面建成小康社会提供了重要支撑。 白皮书指出,中国坚持创新、协调、绿色、开放、共享的新发展理念,以推动高质量发展为主题,以深化供给侧结构性改革为主线,全面推进能源消费方式变革,构建多元清洁的能源供应体系,实施创新驱动发展战略,不断深化能源体制改革,持续推进能源领域国际合作,中国能源进入高质量发展新阶段。 白皮书说,面对气候变化、环境风险挑战、能源资源约束等日益严峻的全球问题,中国树立人类命运共同体理念,促进经济社会发展全面绿色转型,在努力推动本国能源清洁低碳发展的同时,积极参与全球能源治理,与各国一道寻求加快推进全球能源可持续发展新道路。新时代中国的能源发展,为中国经济社会持续健康发展提供有力支撑,也为维护世界能源安全、应对全球气候变化、促进世界经济增长作出积极贡献。",
+          "score": null,
+          "source": "bocha",
+          "domain": "hunb.nea.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:nea.gov.cn 中国 能源安全 白皮书"
+        },
+        {
+          "title": "国新办举行《中国的能源转型》白皮书新闻发布会---国家能源局",
+          "url": "http://www.nea.gov.cn/2024-08/29/c_1310785400.htm",
+          "snippet": "发布时间:2024-08-29 来源:国新网 大 中 小 国务院新闻办公室于2024年8月29日(星期四)上午10时举行新闻发布会,发布《中国的能源转型》白皮书,请国家能源局局长章建华、国家能源局副局长万劲松、国家能源局法制和体制改革司司长宋雯、国家能源局新能源和可再生能源司司长李创军和国务院新闻办公室新闻发言人出席,介绍白皮书有关情况并答记者问。 寿小丽(栾海军 摄) 国务院新闻办新闻局局长、新闻发言人 寿小丽: 女士们、先生们,上午好!欢迎大家出席国务院新闻办公室新闻发布会。 今天,中国国务院新闻办公室发布《中国的能源转型》白皮书,同时举行新闻发布会,介绍和解读白皮书的主要内容。 白皮书以习近平新时代中国特色社会主义思想为指导,深入贯彻习近平总书记关于能源高质量发展的重要论述,系统阐释总书记提出的“四个革命、一个合作”能源安全新战略指导下,中国推进能源转型的政策理念和实践做法,全面介绍中国推动形成能源绿色消费新模式、构建新型能源体系、发展能源新质生产力、推进能源治理现代化取得的积极成效,展示中国持续深化绿色能源国际合作、促进全球能源可持续发展的努力和贡献,呼吁国际社会共商能源合作大计,共同应对全球气候变化,共同推进人与自然和谐共生,共建清洁美丽地球家园。 白皮书由前言、正文和结束语三部分组成,约1.9万字。其中,正文六章:一、新时代中国能源转型之路;二、厚植能源绿色消费的底色;三、加快构建能源供给新体系;四、大力发展能源新质生产力;五、推进能源治理现代化;六、助力构建人类命运共同体。 白皮书以中、英、法、俄、德、西、阿、日等8个语种发布,由人民出版社、外文出版社分别出版,在全国新华书店发行。 为了帮助大家更好了解白皮书内容,今天我们非常高兴邀请到国家能源局局长章建华先生出席新闻发布会,介绍有关情况,并回答大家关心的问题。出席今天新闻发布会的还有:国家",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.nea.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:nea.gov.cn 中国 能源安全 白皮书"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:mofccom.gov.cn 中国与中东 双边贸易 数据",
+      "researchGoal": "经贸联系",
+      "category": "general",
+      "intentTokens": [
+        "中国与中东",
+        "双边贸易",
+        "经贸联系"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:mofccom.gov.cn 中国与中东 双边贸易 数据"
+      ],
+      "quality": {
+        "relevanceRatio": 0,
+        "relevantCount": 0,
+        "trustedDomainRatio": 0.5,
+        "maxDomainRatio": 0.5,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:mofccom.gov.cn 中国与中东 双边贸易 数据",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_empty -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "中国政府网_中央人民政府门户网站",
+          "url": "https://www.gov.cn/",
+          "snippet": "何立峰会见德国经济代表团 全国安全生产和森林草原防灭火视频会议召开 谌贻琴会见米兰冬奥会中国体育代表团 国务院任免国家工作人员 去年国务院部门采纳两会代表委员意见建议4900余条 更多 中办 …",
+          "score": 0.6,
+          "source": "searxng",
+          "domain": "www.gov.cn",
+          "matchedTokens": 0,
+          "relevanceScore": 0.12,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.12,
+          "subQuery": "site:mofccom.gov.cn 中国与中东 双边贸易 数据"
+        },
+        {
+          "title": "中华人民共和国_百度百科",
+          "url": "https://baike.baidu.com/item/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD/106554",
+          "snippet": "中华人民共和国（the People's Republic of China），简称“中国”，成立于1949年10月1日，位于亚洲东部，太平洋西岸，是工人阶级领导的、以工农联盟为基础的人民民主专政的社会主义国家，以五星红旗 …",
+          "score": 1.2,
+          "source": "searxng",
+          "domain": "baike.baidu.com",
+          "matchedTokens": 0,
+          "relevanceScore": 0,
+          "trustedDomain": false,
+          "noiseDomain": true,
+          "finalScore": 0,
+          "subQuery": "site:mofccom.gov.cn 中国与中东 双边贸易 数据"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:customs.gov.cn 中国 原油 进口 数据",
+      "researchGoal": "原油进口结构",
+      "category": "general",
+      "intentTokens": [
+        "原油",
+        "进口",
+        "原油进口结构"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:customs.gov.cn 中国 原油 进口 数据"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 1,
+        "maxDomainRatio": 0.6667,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "今年1-11月我国原油进口突破2亿吨",
+          "url": "http://fuzhou.customs.gov.cn/Portals/0/jcyj/%E4%BB%8A%E5%B9%B41-11%E6%9C%88%E6%88%91%E5%9B%BD%E5%8E%9F%E6%B2%B9%E8%BF%9B%E5%8F%A3%E7%AA%81%E7%A0%B42%E4%BA%BF%E5%90%A8.doc",
+          "snippet": "今年1-11月我国原油进口突破2亿吨 (进出口监测预警专题) 据海关统计,今年1-11月我国累计进口原油2.2亿吨,比去年同期(下同)增长19.8%;价值1223亿美元,增长57.9%,平均进口价格为每吨559.8美元,增长31.9%。 一、今年1-11月我国原油进口的主要特点 (一)11月份进口量同、环比双双增长。今年11月份我国进口原油2091万吨,同比增长22.1%,环比增长27.6%。进口平均价格为每吨576.8美元,同比上涨9%,环比上涨3.4%(下图)。 (二)一般贸易方式进口逾8成。今年1-11月我国以一般贸易方式进口原油1.8亿吨,增长23%,占同期我国原油进口总量的84%。同期,以加工贸易方式进口2273万吨,增长22.2%,占同期进口总量的10.4%。 (三)沙特阿拉伯、安哥拉和伊朗为前3大进口来源地。今年1-11月,我国自沙特阿拉伯进口原油4031万吨,增长9.7%;自安哥拉进口 3672万吨,增长30.7%;自伊朗进口1959万吨,下降9.6%,自上述3者合计占同期我国原油进口总量的44.2%(下表)。  1-11月我国进口原油前10大来源地统计表 进口国家 进口量(万吨) 同比 (+%) 比重(%)  沙特阿拉伯 4031 9.7 18.5 安哥拉 3672 30.7 16.8 伊朗 1959 -9.6 9.0 阿曼 1457 30.9 6.7 俄罗斯联邦 1385 -0.6 6.3 苏丹 1162 5.4 5.3 伊拉克 1005 52.1 4.6 科威特 929 39.3 4.3 哈萨克斯坦 922 77.0 4.2 巴西 768 102.8 3.5 (四)国有企业为进口最大力量。今年1-11月,国有企业进口原油2亿吨,增长17.5%,占同期我国原油进口总量的91.5%。此外,外商投资企业进口原油1389万吨,增长43.6%,占进口总量6.4%",
+          "score": null,
+          "source": "bocha",
+          "domain": "fuzhou.customs.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:customs.gov.cn 中国 原油 进口 数据"
+        },
+        {
+          "title": "今年1季度我国原油进口超5000万吨",
+          "url": "http://guangzhou.customs.gov.cn/Portals/0/jcyj/%E4%BB%8A%E5%B9%B41%E5%AD%A3%E5%BA%A6%E6%88%91%E5%9B%BD%E5%8E%9F%E6%B2%B9%E8%BF%9B%E5%8F%A3%E8%B6%855000%E4%B8%87%E5%90%A8.doc",
+          "snippet": "今年1季度我国原油进口超5000万吨 3月份进口均价同比上涨77% (进出口监测预警专题) 据海关统计,今年1季度我国进口原油5668万吨,比去年同期(下同)增长39%;价值313.8亿美元,增长1.5倍。 一、今年1季度我国原油进口的主要特点有: (一)3月份进口价格继续高位震荡。自2009年3月以来,我国进口原油价格呈稳步回升态势,3月份我国原油进口的平均价格为每吨550.3美元,同比上涨77.3%,继续在高位震荡(下图)。 (二)逾8成以一般贸易进口,加工贸易进口增长显著。1季度我国以一般贸易方式进口原油4624万吨,增长39.4%,占同期我国原油进口总量的81.6%;加工贸易项下进口730万吨,增长63.8%,占12.9%。 (三)安哥拉、沙特阿拉伯和伊朗为前3大进口来源地。1季度我国自安哥拉进口原油1050万吨,增长82.4%,占同期我国原油进口总量的18.5%;自沙特阿拉伯进口974.9万吨,增长12.2%,占17.2%;自伊朗进口475.3万吨,下降20.4%,占8.4%。 (四)国有企业进口为主。1季度我国国有企业进口原油5202吨,增长36.7%,占同期我国原油进口总量的91.8%。 二、今年1季度我国原油进口量增长的主要原因 (一)国内经济回暖明显加大原油需求。近期国内经济回升趋势日益明显,2009年第4季度以来,国内钢材、建材以及化工等行业的产量大幅回升,加上国内持续火爆的汽车销售情况,刺激国内原油进口需求扩张。此外,随着国家两期战略储备基地的启动,中石油、中石化也启动了各自的商业储备,短期也拉动了进口需求。 (二)政策利好增加企业进口意愿。从今年2月1日起,国家下调进口原油出入境检验检疫费用,对列入《出入境检验检疫机构实施检验检疫的进出境商品目录》的进口石油原油,其货物检验检疫费按每吨0.1元收取,同批货物检验检疫费超过5000元的,超过部分按80%",
+          "score": null,
+          "source": "bocha",
+          "domain": "guangzhou.customs.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:customs.gov.cn 中国 原油 进口 数据"
+        },
+        {
+          "title": "(5)2025年7月全国进口重点商品量值表",
+          "url": "http://www.customs.gov.cn/customs/302249/zfxxgk/2799825/302274/302275/6661629/index.html",
+          "snippet": "您的位置:首页\n>\n政务公开\n>\n政府信息公开专栏\n>\n法定主动公开内容\n>\n海关统计\n>\n统计快讯\n(5)2025年7月全国进口重点商品量值表\n发布时间:2025-08-07\n11:00\n文章来源:海关总署\n【字体:\n大\n中\n小】\n单位∶亿元人民币\n商品名称\n计量单位\n7月\n1至7月累计\n2024年1至7月累计\n累计比去年同期±%\n数量\n金额\n数量\n金额\n数量\n金额\n数量\n金额\n农产品*\n-\n-\n1,339.2\n-\n8,417.4\n-\n9,044.2\n-\n-6.9\n肉类(包括杂碎)\n万吨\n53.3\n147.3\n373.7\n977.9\n383.4\n950.5\n-2.5\n2.9\n干鲜瓜果及坚果\n万吨\n81.3\n124.9\n557.5\n845.3\n492.6\n864.0\n13.2\n-2.2\n粮食\n万吨\n1,405.7\n425.6\n7,681.8\n2,324.6\n9,799.2\n2,996.9\n-21.6\n-22.4\n大豆\n万吨\n1,166.6\n368.1\n6,103.5\n1,950.4\n5,833.5\n2,129.3\n4.6\n-8.4\n食用植物油\n万吨\n53.4\n47.7\n372.1\n327.1\n413.0\n293.0\n-9.9\n11.6\n铁矿砂及其精矿\n万吨\n10,462.3\n686.5\n69,656.9\n4,832.1\n71,304.7\n5,818.4\n-2.3\n-17.0\n铜矿砂及其精矿\n万吨\n256.0\n497.4\n1,731.4\n3,230.0\n1,602.5\n2,724.6\n8.0\n18.5\n煤及褐煤\n万吨\n3,560.9\n169.9\n25,730.5\n1,396.0\n29,569.2\n2,111.2\n-13.0\n-33.9\n原油\n万吨\n4,720.4\n1,712.6\n32,656.8\n12,347.0\n31,779.0\n13,756.9\n2.8\n-10.2\n成品",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.customs.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:customs.gov.cn 中国 原油 进口 数据"
+        },
+        {
+          "title": "(5)2024年4月全国进口重点商品量值表(人民币)",
+          "url": "http://fuzhou.customs.gov.cn/customs/302249/zfxxgk/2799825/302274/302275/5862556/index.html",
+          "snippet": "(5)2024年4月全国进口重点商品量值表(人民币) 发布时间:2024-05-09 10:02 文章来源:海关总署 下载 单位∶亿元人民币 商品名称 计量单位 4月 1至4月累计 2023年1至4月累计 累计比去年同期±% 数量 金额 数量 金额 数量 金额 数量 金额 农产品* - - 1,344.4 - 5,087.8 - 5,398.7 - -5.8 肉类(包括杂碎) 万吨 54.4 133.6 222.4 559.3 254.4 649.6 -12.6 -13.9 干鲜瓜果及坚果 万吨 84.9 113.0 296.3 487.8 269.4 457.5 10.0 6.6 粮食 万吨 1,460.2 446.6 5,301.6 1,622.1 4,851.2 1,824.1 9.3 -11.1 大豆 万吨 857.2 311.0 2,714.8 1,052.0 2,794.6 1,270.1 -2.9 -17.2 食用植物油 万吨 49.4 35.2 230.3 162.7 309.0 255.3 -25.5 -36.3 铁矿砂及其精矿 万吨 10,181.8 817.6 41,182.1 3,667.7 38,411.8 3,095.3 7.2 18.5 铜矿砂及其精矿 万吨 234.8 366.1 933.6 1,449.1 873.6 1,331.2 6.9 8.9 煤及褐煤 万吨 4,525.2 324.7 16,115.4 1,180.1 14,246.7 1,286.5 13.1 -8.3 原油 万吨 4,472.1 1,981.4 18,206.7 7,749.1 17,854.5 7,194.8 2.0 7.7 成品油 万吨 567.4 243.7 1,773.2 749.3 1,379.3 563.2 28.6 33.0 天然气 万吨 1",
+          "score": null,
+          "source": "bocha",
+          "domain": "fuzhou.customs.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:customs.gov.cn 中国 原油 进口 数据"
+        },
+        {
+          "title": "解读关于进口原油采信要求的公告",
+          "url": "http://fuzhou.customs.gov.cn/customs/302249/302270/302272/5596113/index.html",
+          "snippet": "为进一步提高贸易便利化水平,便利大宗商品进口,保障国内能源安全,海关总署于2023年12月25日发布海关总署公告〔2023〕193号(关于进口原油采信要求的公告),决定对进口原油检验实施采信管理,自2024年1月1日起施行。为帮助进口企业、检验机构更好地理解进口原油采信的各项要求,现就公告内容解读如下: 一、实施采信商品范围 实施采信的进口原油(HS编码2709000000),为进口法定检验商品。",
+          "score": null,
+          "source": "bocha",
+          "domain": "fuzhou.customs.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:customs.gov.cn 中国 原油 进口 数据"
+        },
+        {
+          "title": "海关总署公告2023年第193号(关于进口原油采信要求的公告)",
+          "url": "http://fuzhou.customs.gov.cn/customs/302249/2480148/5593110/index.html",
+          "snippet": "根据《中华人民共和国进出口商品检验法》、《中华人民共和国海关进出口商品检验采信管理办法》(以下简称《采信办法》),海关总署决定对进口原油检验实施采信管理。现就有关事项公告如下: 一、实施采信商品范围 根据进口原油质量安全风险评估结果,进口货物收货人或者其代理人进口的原油(HS编码2709000000),可以委托采信机构实施检验,海关依照《采信办法》对采信机构的检验结果实施采信。",
+          "score": null,
+          "source": "bocha",
+          "domain": "fuzhou.customs.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:customs.gov.cn 中国 原油 进口 数据"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:unhcr.org Syria refugees data",
+      "researchGoal": "中东难民和族群结构",
+      "category": "general",
+      "intentTokens": [
+        "syria",
+        "refugees",
+        "中东难民和族群结构"
+      ],
+      "engineUsed": [
+        "searxng"
+      ],
+      "subQueries": [
+        "site:unhcr.org Syria refugees data"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:unhcr.org Syria refugees data",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_domain_concentration:1"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Syria | Map, Civil War, Rebels, Religion, & History | Britannica",
+          "url": "https://www.britannica.com/place/Syria",
+          "snippet": "2 天之前 · Syria is a country located on the east coast of the Mediterranean Sea in southwestern Asia. The capital is Damascus. Find a geographical and historical treatment of Syria, including maps, …",
+          "score": 0.6,
+          "source": "searxng",
+          "domain": "www.britannica.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:unhcr.org Syria refugees data"
+        },
+        {
+          "title": "Syria | AP News",
+          "url": "https://apnews.com/hub/syria",
+          "snippet": "1 天前 · Keep informed with AP News. Get the latest news from Syria as it happens. From articles to the latest videos, all you need to know is here.",
+          "score": 0.39999999999999997,
+          "source": "searxng",
+          "domain": "apnews.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:unhcr.org Syria refugees data"
+        },
+        {
+          "title": "SANA – Syrian Arab News Agency | Syria News",
+          "url": "https://sana.sy/en/",
+          "snippet": "Syrian Arab News Agency – SANA: the official source for Syria News, providing reliable coverage of politics, economy, culture, sports and society",
+          "score": 0.3,
+          "source": "searxng",
+          "domain": "sana.sy",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:unhcr.org Syria refugees data"
+        },
+        {
+          "title": "In Focus: Syria - UN News",
+          "url": "https://news.un.org/en/focus-topic/syria",
+          "snippet": "2026年1月23日 · Syria’s fragile political transition has gained fresh momentum with a landmark agreement between Damascus and Kurdish authorities in the northeast, but renewed violence in the …",
+          "score": 0.24,
+          "source": "searxng",
+          "domain": "news.un.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:unhcr.org Syria refugees data"
+        },
+        {
+          "title": "Syria - The Telegraph",
+          "url": "https://www.telegraph.co.uk/syria/",
+          "snippet": "2026年1月30日 · Stay up to date with all the latest news on Syria with comprehensive reporting, analysis, video and photos from The Telegraph.",
+          "score": 0.19999999999999998,
+          "source": "searxng",
+          "domain": "www.telegraph.co.uk",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:unhcr.org Syria refugees data"
+        },
+        {
+          "title": "Syria - Syrian Arab Republic - Country Profile - Nations Online …",
+          "url": "https://www.nationsonline.org/oneworld/syria.htm",
+          "snippet": "5 天之前 · Syria facts, Syria internet resources, links to Syria. Official web sites of Syria, the capital of Syria, art, culture, history, cities, airlines, embassies, tourist boards and newspapers",
+          "score": 0.17142857142857143,
+          "source": "searxng",
+          "domain": "www.nationsonline.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:unhcr.org Syria refugees data"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:worldpopulationreview.com middle east ethnic groups",
+      "researchGoal": "族群结构参考",
+      "category": "general",
+      "intentTokens": [
+        "middle",
+        "east",
+        "ethnic",
+        "groups",
+        "族群结构参考"
+      ],
+      "engineUsed": [
+        "searxng"
+      ],
+      "subQueries": [
+        "site:worldpopulationreview.com middle east ethnic groups"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.8333,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:worldpopulationreview.com middle east ethnic groups",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_empty"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Middle East (中东)为什么叫Middle East，middle是以哪里而言 ...",
+          "url": "https://www.zhihu.com/question/482198335",
+          "snippet": "2021年8月26日 · 其实我们一直潜移默化的受到欧洲中心主义论的影响，才因此自称“东方人”。正如歌词所唱：“古老的东方有一条龙，它的名字就叫中国”。其实仔细想想还挺奇怪的，地球是圆的，我们也 …",
+          "score": 0.13333333333333333,
+          "source": "searxng",
+          "domain": "www.zhihu.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4,
+          "trustedDomain": false,
+          "noiseDomain": true,
+          "finalScore": 0.4,
+          "subQuery": "site:worldpopulationreview.com middle east ethnic groups"
+        },
+        {
+          "title": "“middle”和“medium”有什么区别 - 百度知道",
+          "url": "https://zhidao.baidu.com/question/60261379.html",
+          "snippet": "2008年7月13日 · 二、用法不同 1、middle：middle作为名词使用时表示中间，作为形容词使用时表示中间的。 2、medium：medium作为名词使用时表示手段，工具，作为形容词使用时表示中等的。 三、 …",
+          "score": 1.2,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:worldpopulationreview.com middle east ethnic groups"
+        },
+        {
+          "title": "mid、medium和middle的用法区别,_百度知道",
+          "url": "https://zhidao.baidu.com/question/2062050240305778787.html",
+          "snippet": "2022年12月4日 · mid、medium和middle的用法区别,这个问题我会，虽然本人英语口语不是很好，但是对英语四六级词汇还是很熟悉的~给大家总结了一个表格可以先粗略看一下：【含义】1、mid 英 …",
+          "score": 0.6,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:worldpopulationreview.com middle east ethnic groups"
+        },
+        {
+          "title": "last/first /middle /family/given name有什么区别？_百度知道",
+          "url": "https://zhidao.baidu.com/question/2065222566927065827.html",
+          "snippet": "2024年12月29日 · Middle name，顾名思义，指的是放在中间的名字，也是由人起的名字，但通常并不常用，很多时候可以省略不提。 Last name 则是姓氏，也就是 family name。 Given name 则包含了 …",
+          "score": 0.19999999999999998,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:worldpopulationreview.com middle east ethnic groups"
+        },
+        {
+          "title": "Secondary School ,High School , Middle School有什么不同？",
+          "url": "https://zhidao.baidu.com/question/70022933.html",
+          "snippet": "2019年10月7日 · 3、Middle School：意思是“中间，当中，中部”，既可用于空间，又可用于时间。 既可指物体两端或两边相等距离的中央或中间部分，也可指一段时间或行动始末的中间一段。 三、侧重 …",
+          "score": 0.17142857142857143,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:worldpopulationreview.com middle east ethnic groups"
+        },
+        {
+          "title": "in the middle of 和at the middle of 区别_百度知道",
+          "url": "https://zhidao.baidu.com/question/1873184139655589667.html",
+          "snippet": "2024年10月8日 · in the middle of 和at the middle of 区别在讨论“in the middle of”与“at the middle of”的区别前，我们先来了解这两个短语的基本含义。“in the middle of”通常用来表示在某个过程或动作进行 …",
+          "score": 0.15,
+          "source": "searxng",
+          "domain": "zhidao.baidu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.2,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.2,
+          "subQuery": "site:worldpopulationreview.com middle east ethnic groups"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:ourworldindata.org fossil fuel energy mix china",
+      "researchGoal": "中国能源结构长期趋势",
+      "category": "general",
+      "intentTokens": [
+        "fossil",
+        "fuel",
+        "energy",
+        "mix",
+        "中国能源结构长期趋势"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:ourworldindata.org fossil fuel energy mix china"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:ourworldindata.org fossil fuel energy mix china",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0 -> searx_low_relevance:0.1"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Fossil fuels - Our World in Data",
+          "url": "https://ourworldindata.org/fossil-fuels",
+          "snippet": "## What share of primary energy comes from fossil fuels?\n\nHow do fossil fuels fit in within the rest of the energy mix? What share of primary energy comes from fossil fuels?\n\nAround four-fifths of global primary energy comes from coal, oil, and gas. Over the coming decades, we must rapidly reduce this share by displacing them with low-carbon energy sources.\n\nIn the interactive chart, we see how this share varies across the world.\n\n## What share of electricity comes from fossil fuels?\n\nElectricity is one component of total energy consumption – the other two being transport and heating.\n\nGlobally, fossil fuels account for a much smaller share of electricity production than the energy system as a whole. [...] ## Fossil fuel consumption by type\n\nIn the sections above, we looked at the consumption of fossil fuels collectively. But it's important to look at the role of coal, oil, and gas individually – their impacts are not equal. Coal, for example, typically produces more CO2 and local air pollution per unit of energy see [our article on the relative safety and impacts of different energy sources].\n\nIn the interactive charts here, we show fossil fuel consumption disaggregated by type. This is shown as a stacked area chart – useful for seeing the relative contribution of each; but also as a line chart which allows us to see how the consumption of each is changing over time.\n\n# Fossil fuels in the energy and electricity mix\n\n## What share of primary energy comes from fossil fuels? [...] Its contribution is growing quickly in many countries as they substitute it for coal in the electricity mix. From a climate perspective, this transition is positive since gas typically emits less CO2 per unit of energy. But, we still ultimately want to shift away from gas towards low-carbon sources such as renewables and nuclear.\n\nThis interactive map shows the share of electricity that comes from gas worldwide.\n\n# Fossil fuel reserves\n\n## Coal reserves\n\nIn previous sections, we examined how much fossil fuels different countries produced or consumed. But where in the world do our existing reserves of fossil fuels remain?\n\nWhich countries have the potential to extract and sell them?\n\nIn the interactive chart, we see proven coal reserves across the world.",
+          "score": 0.99497885,
+          "source": "tavily",
+          "domain": "ourworldindata.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:ourworldindata.org fossil fuel energy mix china"
+        },
+        {
+          "title": "China - CO₂ and Greenhouse Gas Emissions Country Profile",
+          "url": "https://ourworldindata.org/profile/co2/china",
+          "snippet": "# What share of China’s CO₂ emissions are produced from different fuels?\n\nCO2 emissions are dominated by the burning of fossil fuels for energy production, and industrial production of materials such as cement.\n\nWhat is the contribution of each fuel source to the country’s CO2 emissions?\n\nThis interactive chart shows the breakdown of annual CO2 emissions by source: either coal, oil, gas, cement production or gas flaring. This breakdown is strongly influenced by the energy mix of a given country, and changes as a country shifts to or from a given energy source.\n\n# How are China’s CO₂ emissions from different fuels changing? [...] This metric monitors the second option. As we transition our energy mix towards lower-carbon sources (such as renewables or nuclear energy), the amount of carbon we emit per unit of energy should fall.\n\nThis chart shows carbon intensity – measured in kilograms of CO2 emitted per kilogram of oil equivalent consumed.\n\n# Has China’s economic growth decoupled from its CO₂ emissions?\n\nTo reduce emissions and achieve increasing prosperity at the same time, we have to decouple economic growth from CO2 emissions. Several countries have achieved this in recent years.\n\nThe chart here shows whether this country has achieved this by showing the change in GDP per capita, and annual per capita CO2 emissions over time. [...] The chart above allows us to see the breakdown of CO2 emissions by fuel type. But it makes it more difficult to see the absolute change in particular fuel sources over time.\n\nThis interactive chart shows the same data — CO2 emissions from coal, oil, gas, cement and flaring — but as individual lines to see clearly how each is changing over time.\n\nIn discussions on climate change, we tend to focus on carbon dioxide (CO2) – the most dominant greenhouse gas produced by the burning of fossil fuels, industrial production, and land use change.\n\nBut CO2 is not the only greenhouse gas that is driving global climate change. There are a number of others – methane, nitrous oxide, and trace gases such as the group of ‘F-gases’ – which have contributed a significant amount of warming to date.",
+          "score": 0.99457306,
+          "source": "tavily",
+          "domain": "ourworldindata.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:ourworldindata.org fossil fuel energy mix china"
+        },
+        {
+          "title": "Nuclear Energy - Our World in Data",
+          "url": "https://ourworldindata.org/nuclear-energy",
+          "snippet": "Unfortunately, the global electricity mix is still dominated by fossil fuels: coal, oil, and gas account for around 60%. If we want to stop climate change, we have a great opportunity: we can transition away from them to nuclear and renewables and reduce deaths from accidents and air pollution as a side effect.6\n\nThis transition will not only protect future generations but also have huge health benefits for the current one.\n\n## Methodology and notes\n\n### Global average death rates from fossil fuels are likely to be even higher than reported in the chart above [...] Note that this data is based on primary energy calculated by the 'substitution method', which attempts to correct for the inefficiencies in fossil fuel production. It does this by converting non-fossil fuel sources to their 'input equivalents': the amount of primary energy that would be required to produce the same amount of energy if it came from fossil fuels. Here, we describe this adjustment in more detail.\n\nIn 2019, just over 4% of global primary energy came from nuclear power.\n\nNote that this is based on nuclear energy's share in the energy mix. Energy consumption represents the sum of electricity, transport, and heating. We look at the electricity mix below.\n\n## What share of electricity comes from nuclear? [...] Some countries get no energy from nuclear — or aim to eliminate it completely — while others get most of their power from it.\n\nThis interactive chart shows the amount of nuclear energy generated by country. France, the USA, China, Russia, and South Korea all produce relatively large amounts of nuclear power.\n\n# Nuclear in the energy and electricity mix\n\n## What share of primary energy comes from nuclear?\n\nWe previously considered nuclear output in terms of energy units — how much each country produces in terawatt-hours. However, to understand how large a role nuclear plays in the energy system, we need to consider total energy consumption.\n\nThis interactive chart shows the share of primary energy that comes from nuclear sources.",
+          "score": 0.7892337,
+          "source": "tavily",
+          "domain": "ourworldindata.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:ourworldindata.org fossil fuel energy mix china"
+        },
+        {
+          "title": "Fossil fuel consumption per capita - Our World in Data",
+          "url": "https://ourworldindata.org/grapher/fossil-fuels-per-capita",
+          "snippet": "Oxford Martin School logo\nUniversity of Oxford logo\nGlobal Change Data Lab logo\n\n# Fossil fuel consumption per capita\n\n## What you should know about this indicator\n\n## Related research and writing\n\n### Fossil fuels\n\n### Energy Mix\n\n## Explore charts that include this data\n\nA thumbnail of the \"Per capita energy from fossil fuels, nuclear and renewables\" chart\nA thumbnail of the \"Per capita fossil energy consumption vs. GDP per capita\" chart\nA thumbnail of the \"CO₂ emissions per capita vs. fossil fuel consumption per capita\" chart\n\n## What you should know about this indicator\n\n## Sources and processing\n\n### This data is based on the following sources\n\n#### Energy Institute – Statistical Review of World Energy [...] ##### Notes on our processing step for this indicator\n\nPer capita figures are calculated by dividing by a population dataset that is built and maintained by Our World in Data, based on different sources.\n\n## Reuse this work\n\n### Citations\n\n#### How to cite this page\n\nTo cite this page overall, including any descriptions, FAQs or explanations of the data authored by Our World in Data, please use the following citation:\n\n`“Data Page: Fossil fuel consumption per capita”, part of the following publication: Hannah Ritchie, Pablo Rosado, and Max Roser (2023) - “Energy”. Data adapted from Energy Institute, Various sources. Retrieved from  [online resource] (archived on January 19, 2026).`\n\n#### How to cite this data [...] #### Energy Institute – Statistical Review of World Energy\n\nThe Energy Institute Statistical Review of World Energy analyses data on world energy markets from the prior year.\n\n`Energy Institute - Statistical Review of World Energy (2025).`\n\nThe Energy Institute Statistical Review of World Energy analyses data on world energy markets from the prior year.\n\n`Energy Institute - Statistical Review of World Energy (2025).`\n\n#### Various sources – Population\n\nOur World in Data builds and maintains a long-run dataset on population by country, region, and for the world, based on various sources.\n\nYou can find more information on these sources and how our time series is constructed on this page: \n\n`The long-run data on population is based on various sources, described on this page:",
+          "score": 0.5525397,
+          "source": "tavily",
+          "domain": "ourworldindata.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:ourworldindata.org fossil fuel energy mix china"
+        },
+        {
+          "title": "China - Energy Country Profile - Our World in Data",
+          "url": "https://ourworldindata.org/profile/energy/china",
+          "snippet": "# What sources does China get its energy from?\n\nWhere do countries get their energy from: coal, oil, gas, nuclear power or renewables? It’s usually some combination of some, if not all, of these sources.\n\nBut the energy mix — the balance of sources of energy in the supply — is becoming increasingly important as countries try to shift away from fossil fuels towards low-carbon sources of energy (nuclear or renewables including hydropower, solar and wind).\n\nThese interactive charts show the energy mix of the country.\n\nOne is presented as a stacked area chart, allowing us to see a full breakdown of the sources of energy in the supply. The line chart shows the percentage of total energy supplied by each source.\n\n# How much of China’s energy comes from fossil fuels? [...] But the burning of fossil fuels — coal, oil, and gas — is responsible for around three-quarters of global greenhouse gas emissions. They are also a major source of air pollution, which is responsible for at least five million premature deaths every year.\n\nFor both climate change and human health, we want to transition away from fossil fuels. But how quickly are we making progress on this?\n\nThis interactive chart shows the share of electricity that comes from fossil fuels.\n\n#### Share of electricity production from coal\n\n#### Share of electricity production from gas\n\n# How much of China’s electricity comes from low-carbon sources?\n\nTo reduce CO2 emissions and exposure to local air pollution, we want to transition our electricity away from fossil fuels towards low-carbon sources. [...] # How much of China’s energy comes from fossil fuels?\n\nSince the Industrial Revolution, fossil fuels have become the dominant energy source for most countries across the world.\n\nBut the burning of fossil fuels — coal, oil, and gas — is responsible for around three-quarters of global greenhouse gas emissions. They are also a major source of air pollution, which is responsible for at least five million premature deaths every year.\n\nFor both climate change and human health, we want to transition away from fossil fuels. But how quickly are we making progress on this?\n\nThis interactive chart shows the share of energy that comes from fossil fuels.\n\n#### Share of primary energy consumption from coal\n\nMeasured as a percentage of primary energy, using the substitution method.",
+          "score": 0.99939764,
+          "source": "tavily",
+          "domain": "ourworldindata.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:ourworldindata.org fossil fuel energy mix china"
+        },
+        {
+          "title": "Energy Mix - Our World in Data",
+          "url": "https://ourworldindata.org/energy-mix",
+          "snippet": "These charts show the breakdown of the energy mix by country. First is the higher-level breakdown by fossil fuels, nuclear, and renewables. Then the specific breakdown by source, including coal, gas, oil, nuclear, hydro, solar, wind, and other renewables (which include bioenergy, wave, and tidal).\n\nThis is given in terms of per capita consumption.\n\n## How much of global energy comes from low-carbon sources?\n\nAround three-quarters of global greenhouse gas emissions come from the burning of fossil fuels for energy.3 To reduce global emissions we need to shift our energy systems away from fossil fuels to low-carbon energy sources. We need to ‘decarbonize’.\n\nHow big is this challenge? How much of our energy currently comes from low-carbon sources? [...] ## Fossil fuels, nuclear, and renewables: how is the global energy mix changing?\n\nIn the chart, we see the share of global energy that comes from fossil fuels, renewables, and nuclear. The sum of the top two is what we want to increase.\n\nPart of this slow progress is due to the fact that much of the gains made in renewables have been offset by a decline in nuclear energy. Renewables have been growing while nuclear has been rolled back.8\n\nOverall, this means that the combined share from low-carbon sources has increased by less than we might have expected. Having renewables and nuclear pulling in the same direction would certainly have helped. But it wouldn’t be enough: the rate of progress would still have been slow. [...] Low-carbon energy is certainly growing across the world – undoubtedly a sign of progress.\n\nDecarbonization is happening. But not nearly fast enough. To achieve the necessary progress for the climate, we need to see its growth not only meet our new energy demands each year but also start displacing existing fossil fuels in the energy mix much faster.\n\n## Energy consumption by source\n\n### Fossil fuels: what share of energy comes from fossil fuels?\n\nFossil fuels are the sum of coal, oil, and gas. Combined, they are the largest source of global emissions of carbon dioxide (CO2). We therefore want to shift our energy systems away from fossil fuels towards low-carbon energy sources.",
+          "score": 0.99371004,
+          "source": "tavily",
+          "domain": "ourworldindata.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:ourworldindata.org fossil fuel energy mix china"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:wto.org China trade profile",
+      "researchGoal": "贸易体系位置",
+      "category": "general",
+      "intentTokens": [
+        "trade",
+        "profile",
+        "贸易体系位置"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:wto.org China trade profile"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.6667,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:wto.org China trade profile",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_empty -> searx_low_relevance:0.4167"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "China - Member profile - WTO Tariff & Trade Data",
+          "url": "https://ttd.wto.org/en/profiles/china",
+          "snippet": "5.2 %    129,474.6 million USD\n\n710812   Gold, incl. gold plated with platinum, unwrought, for non-monetary purposes (excl. gold in powder form)\n\n3.9 %    97,424.8 million USD\n\n854232   Electronic integrated circuits as memories\n\n3.0 %    74,559.5 million USD\n\n854239   Electronic integrated circuits (excl. such as processors, controllers, memories and amplifiers)\n\n2.9 %    71,628.0 million USD\n\n260300   Copper ores and concentrates\n\n2.7 %    67,348.7 million USD\n\n120190   Soya beans, whether or not broken (excl. seed for sowing)\n\n2.1 %    52,727.0 million USD\n\n271111   Natural gas, liquefied\n\n1.8 %    44,057.2 million USD\n\n270112   Bituminous coal, whether or not pulverised, non-agglomerated\n\n1.4 %    35,384.7 million USD\n\nRest of the products\n\n56.7 %    1,401,432.2 million USD [...] BETA version\n\nWTO logo WTO logo\n\n### WTO Tariff & Trade Data\n\nIntegrated Database and Consolidated Tariff Schedules\n\n# China\n\n## All products\n\n# Applied tariffs\n\nSimple average MFN applied  2025\n\n\\   7.5 %\n\nTrade-weighted MFN average  2024\n\n\\   3.0 %\n\nShare of MFN duty-free  2025\n\n9.7 %\n\n# Bound tariffs\n\nSimple average bound\n\n10.0 %\n\nBinding coverage\n\n100.0 %\n\nShare of bound duty-free\n\n6.6 %\n\n# Imports\n\nTotal imports: 2,472,711.9 million USD in 2024\n\n# Imports by partner\n\nEuropean Union\n\n10.9 %    270,220.3 million USD\n\nChinese Taipei\n\n8.8 %    217,900.1 million USD\n\nKorea, Republic of\n\n7.4 %    181,841.2 million USD\n\nUnited States of America\n\n6.7 %    164,852.3 million USD\n\nJapan\n\n6.3 %    156,485.7 million USD\n\nAustralia\n\n5.7 %    140,831.5 million USD\n\nRussian Federation [...] 5.7 %    140,831.5 million USD\n\nRussian Federation\n\n5.3 %    130,030.3 million USD\n\nBrazil\n\n4.7 %    116,180.6 million USD\n\nMalaysia\n\n4.5 %    110,983.3 million USD\n\nViet Nam\n\n4.0 %    99,054.3 million USD\n\nRest of the World\n\n35.8 %    884,332.3 million USD\n\nMore details\n\n# Imports by products HS 2022\n\n270900   Petroleum oils and oils obtained from bituminous minerals, crude\n\n13.2 %    325,288.2 million USD\n\n854231   Electronic integrated circuits as processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits\n\n7.0 %    173,387.0 million USD\n\n260111   Non-agglomerated iron ores and concentrates (excl. roasted iron pyrites)\n\n5.2 %    129,474.6 million USD",
+          "score": 0.67988104,
+          "source": "tavily",
+          "domain": "ttd.wto.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:wto.org China trade profile"
+        },
+        {
+          "title": "Trade Profiles 2023",
+          "url": "https://www.wto.org/english/res_e/publications_e/trade_profiles23_e.htm",
+          "snippet": "# WORLD TRADE ORGANIZATION\n\nHome  |  About WTO  |  News & events  |  Trade topics  |  WTO membership  |  Documents & resources  |  External relations\n\nContact us  |  Site map  |  A-Z  |  Search\n\nespaol  franais\n\nkey publications\n\n# Trade Profiles 2023\n\nTrade Profiles 2023 provides key data on merchandise trade and trade in commercial services for 197 economies. Each two-page profile provides a breakdown of the economy's major exports and imports and its main trading partners.\n\n#### See also: [...] #### See also:\n\nFor merchandise trade, top exports and imports are listed for both agricultural and non-agricultural products. For trade in services, data is provided for transport, travel and other commercial services. Statistics on intellectual property, such as patent and trademark applications, are also provided.\n\nThe profiles are available for all WTO members and observers as well as for other selected economies, providing a concise overview of global trade.\n\nPublished in 2023.\n\n## Share\n\nDownload full publication\n\nDownload\n\nOrder printed copy\n\nOrder\n\nProblems viewing this page? If so, please contact (javascript:emailWTO('webmaster@wto.org', 'WTO error - Problem with page')) giving details of the operating system and web browser you are using.",
+          "score": 0.30009955,
+          "source": "tavily",
+          "domain": "www.wto.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:wto.org China trade profile"
+        },
+        {
+          "title": "WTO | World Trade Statistics 2023",
+          "url": "https://www.sogou.com/link?url=hedJjaC291PKbKyHW05a48bZf_9z09IRpt-iKVqirijSypZ2ePR3Pz6M5-HJNcIEFM9BApWeXc0X_d7A6MPMfQ..",
+          "snippet": "In 2023, world trade in goods and commercial services fell on average by 2% to US$ 30.5 trillion, on a balance of payments basis. Trade in goods declined ...",
+          "score": 1,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:wto.org China trade profile"
+        },
+        {
+          "title": "[PDF] Trade Profiles 2022",
+          "url": "https://www.wto.org/english/res_e/booksp_e/trade_profiles22_e.pdf",
+          "snippet": "China: 13.3 Switzerland: 12.1 Iraq: 6 Other: 19.7 Russian Federation: 33.5 European Union: 17.4 China: 16.2 Iran: 8.2 Ukraine: 2.7 Other: 22 Armenia 18 World Trade Organization – Trade Profiles 2022 Value Million US$ 2021 1 643 1 237 2021 2021 0.03 0.02 Breakdown in economy's total exports Breakdown in economy's total imports Value FATS sales 2021 Inward (million US$) na Outward (million US$) na Value Million US$ 2021 Exports 306 Imports 509 Exports Value Imports Value Share (%) By sea (2021) 0 By sea (2021) 75 14.8 By air (2021) 52 By air (2021) 80 15.7 By other (2021) 254 By other (2021) 352 69.3 Value Million US$ 2021 Exports 720 Imports 378 Million US$ Value 2021 Other commercial services Exports 563 Imports 322 2021 Goods-related services Exports 54 Imports 29 Residents Total [...] Annual percentage change 2010-2021 2020 2021 1 -4 -15 Share in world total imports (%) By main commodity group, % (2020) Share in world total exports (%) 0% 20% 40% 60% HS2701 HS5701 HS2526 HS7806 HS5204 Exports 0% 5% 10% 15% HS2703 HS2710 HS6801 HS5309 HS9028 Imports 0% 10% 20% 30% HS1101 HS1518 HS1701 HS0902 HS1001 Imports 0% 10% 20% HS0806 HS1302 HS0802 HS0804 HS0703 Exports Agricultural products: 89.5 Fuels and mining products: 6.5 Manufactures: 3.5 Other: 0.4 Agricultural products: 37 Fuels and mining products: 3.5 Manufactures: 57.9 Other: 1.5 India: 47.1 Pakistan: 34.3 China: 3.6 Türkiye: 2.9 United Arab Emirates: 2.9 Other: 9.3 Iran: 14.6 China: 13.9 Pakistan: 12.9 United States of America: 9.1 Turkmenistan: 8.1 Other: 41.5 Afghanistan 6 World Trade Organization – Trade Profiles [...] Switzerland: 5.1 China: 2.9 United Kingdom: 2.7 Other: 14.6 European Union: 75.7 Switzerland: 5.1 China: 4.3 United States of America: 1.8 Viet Nam: 1.5 Other: 11.7 Austria 24 World Trade Organization – Trade Profiles 2022 Value Million US$ 2021 69 376 66 779 2021 2021 1.16 1.21 Breakdown in economy's total exports Breakdown in economy's total imports Value FATS sales 2019 Inward (million US$) 59 536 Outward (million US$) 36 297 Value Million US$ 2021 Exports 19 177 Imports 19 364 Exports Value Imports Value Share (%) By sea (2021) 599 By sea (2021) 1 752 9.0 By air (2021) 3 253 By air (2021) 2 613 13.5 By other (2021) 14 148 By other (2021) 14 491 74.8 Value Million US$ 2021 Exports 10 363 Imports 8 054 Million US$ Value 2021 Other commercial services Exports 36 620 Imports 35 157 2021",
+          "score": 0.7608822,
+          "source": "tavily",
+          "domain": "www.wto.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:wto.org China trade profile"
+        },
+        {
+          "title": "[PDF] Trade Profiles 2013",
+          "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/trade_profiles/CN_e.pdf",
+          "snippet": "31.8 42.9 35.3 11.2 10.6 Other business services ICTs Construction Other China 81 World Trade Organization – Trade Profiles 2023 [...] 416 886 HS8471 Automatic data-processing machines 210 062 HS2709 Petroleum oils, crude 365 512 HS8542 Electronic integrated circuits 156 305 HS2601 Iron ores and concentrates 128 097 HS8541 Diodes, transistors devices 65 483 HS2711 Petroleum gases 90 727 HS8507 Electric accumulators 57 228 HS7108 Gold 76 654 Share in economy's trade in non-agricultural products Value Million US$ 2022 2010-2022 2021 2022 Exports 3 478 302 7 30 7 Imports 2 490 527 5 30 1 By main commodity group, % (2021) By main destination, % (2022) By main origin, % (2022) Annual percentage change Annual percentage change China MERCHANDISE TRADE Agricultural Products Non-Agricultural Products Merchandise exports, f.o.b. [...] 6.8 United States of America: 6.6 Other: 60 China 80 World Trade Organization – Trade Profiles 2023 Value Million US$ 2022 422 333 461 450 2022 2022 6.00 7.09 Breakdown in economy's total exports Breakdown in economy's total imports Value FATS sales 2020 Inward (million US$) 1 218 515 Outward (million US$) 1 001 913 Value Million US$ 2022 Exports 148 761 Imports 168 829 Exports Value Imports Value Share (%) By sea (2021) 79 001 By sea (2021) 94 162 63.7 By air (2021) 38 930 By air (2021) 43 016 29.1 By other (2021) 6 205 By other (2021) 9 453 6.4 Value Million US$ 2022 Exports a 9 802 Imports a 117 683 Million US$ Value 2022 Other commercial services Exports 235 234 Imports 169 777 2022 Goods-related services Exports 28 536 Imports 5 162 Residents Total Residents Total Residents Total 1",
+          "score": 0.7316155,
+          "source": "tavily",
+          "domain": "www.wto.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:wto.org China trade profile"
+        },
+        {
+          "title": "[PDF] Trade Profiles 2020",
+          "url": "https://www.wto.org/english/res_e/booksp_e/trade_profiles20_e.pdf",
+          "snippet": "China: 3.8 Other: 18.9 Russian Federation: 16.8 European Union: 16 Turkey: 12.1 China: 10.5 Switzerland: 8.8 Other: 35.8 Azerbaijan 26 World Trade Organization – Trade Profiles 2020 Value Million US$ 2019 3 727 6 303 2019 2019 0.06 0.11 Breakdown in economy's total exports Breakdown in economy's total imports Value FATS sales 2019 Inward (million US$) na Outward (million US$) na Value Million US$ 2019 Exports 1 108 Imports 1 458 Exports Value Imports Value Share (%) By sea (2019) 130 By sea (2019) 60 4.1 By air (2019) 680 By air (2019) 442 30.3 By other (2019) 294 By other (2019) 954 65.4 Value Million US$ 2019 Exports 1 792 Imports 1 702 Million US$ Value 2019 Other commercial services Exports 813 Imports 3 078 2019 Goods-related services Exports 14 Imports 64 Residents Total Residents [...] 5 China: 2.9 United Kingdom: 2.9 Other: 16.5 European Union: 67.7 China: 6.2 United States of America: 4.5 Switzerland: 4.1 United Kingdom: 1.7 Other: 15.7 Austria 24 World Trade Organization – Trade Profiles 2020 Value Million US$ 2019 74 555 63 534 2019 2019 1.23 1.11 Breakdown in economy's total exports Breakdown in economy's total imports Value FATS sales 2017 Inward (million US$) 56 292 Outward (million US$) 39 722 Value Million US$ 2019 Exports 17 308 Imports 18 293 Exports Value Imports Value Share (%) By sea (2019) 525 By sea (2019) 1 432 7.8 By air (2019) 3 048 By air (2019) 3 737 20.4 By other (2019) 12 776 By other (2019) 12 674 69.3 Value Million US$ 2019 Exports 22 849 Imports 11 549 Million US$ Value 2019 Other commercial services Exports 31 628 Imports 29 810 2019 [...] United Kingdom: 4 United States of America: 3.8 Other: 32.1 China: 25.8 European Union: 15.9 United States of America: 11.9 Japan: 7 Thailand: 4.8 Other: 34.6 Australia 22 World Trade Organization – Trade Profiles 2020 Value Million US$ 2019 69 168 70 228 2019 2019 1.14 1.23 Breakdown in economy's total exports Breakdown in economy's total imports Value FATS sales 2019 Inward (million US$) na Outward (million US$) na Value Million US$ 2019 Exports 5 564 Imports 12 992 Exports Value Imports Value Share (%) By sea na By sea na na By air na By air na na By other na By other na na Value Million US$ 2019 Exports 45 373 Imports 35 909 Million US$ Value 2019 Other commercial services Exports 18 201 Imports 20 687 2019 Goods-related services Exports 31 Imports 640 Residents Total Residents Total",
+          "score": 0.72605723,
+          "source": "tavily",
+          "domain": "www.wto.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:wto.org China trade profile"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:worldbank.org indicator NY.GDP.MKTP.CD China",
+      "researchGoal": "长期GDP序列",
+      "category": "general",
+      "intentTokens": [
+        "indicator",
+        "ny.gdp.mktp.cd",
+        "长期gdp序列"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "site:worldbank.org indicator NY.GDP.MKTP.CD China"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.8333,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "GDP (current US) - Equatorial Guinea  Data",
+          "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GQ",
+          "snippet": "World Bank national accounts data, and OECD National Accounts data files. License : CC BY-4.0   Line Bar Map Also Show Share Details Label Selected Countries and Economies Country Most Recent Year Most Recent Value ( Thousands ) All Countries and Economies Country Most Recent Year Most Recent Value ( Millions )",
+          "score": null,
+          "source": "bocha",
+          "domain": "data.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:worldbank.org indicator NY.GDP.MKTP.CD China"
+        },
+        {
+          "title": "GDP (current US)  Data",
+          "url": "http://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+          "snippet": "World Bank national accounts data, and OECD National Accounts data files. License : CC BY-4.0   Line Bar Map Share Details Label All Countries and Economies Country Most Recent Year Most Recent Value",
+          "score": null,
+          "source": "bocha",
+          "domain": "data.worldbank.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:worldbank.org indicator NY.GDP.MKTP.CD China"
+        },
+        {
+          "title": "GDP per capita growth (annual %) - China  Data",
+          "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD.ZG?locations=CN",
+          "snippet": "World Bank national accounts data, and OECD National Accounts data files. License : CC BY-4.0   Line Bar Map Also Show Share Details Label Selected Countries and Economies Country Most Recent Year Most Recent Value All Countries and Economies Country Most Recent Year Most Recent Value",
+          "score": null,
+          "source": "bocha",
+          "domain": "data.worldbank.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:worldbank.org indicator NY.GDP.MKTP.CD China"
+        },
+        {
+          "title": "GDP per capita (current US) - Macao SAR, China  Data",
+          "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=MO",
+          "snippet": "World Bank national accounts data, and OECD National Accounts data files. License : CC BY-4.0   Line Bar Map Also Show Share Details Label Selected Countries and Economies Country Most Recent Year Most Recent Value All Countries and Economies Country Most Recent Year Most Recent Value",
+          "score": null,
+          "source": "bocha",
+          "domain": "data.worldbank.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:worldbank.org indicator NY.GDP.MKTP.CD China"
+        },
+        {
+          "title": "Gross capital formation (% of GDP) - China  Data",
+          "url": "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS?locations=CN",
+          "snippet": "World Bank national accounts data, and OECD National Accounts data files. License : CC BY-4.0   Line Bar Map Also Show Share Details Label Selected Countries and Economies Country Most Recent Year Most Recent Value All Countries and Economies Country Most Recent Year Most Recent Value",
+          "score": null,
+          "source": "bocha",
+          "domain": "data.worldbank.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:worldbank.org indicator NY.GDP.MKTP.CD China"
+        },
+        {
+          "title": "China GDP per capita in current US 2012 - 2016  WITS Data",
+          "url": "https://wits.worldbank.org/countryprofile/en/country/CHN/startyear/2012/endyear/2016/indicator/NY-GDP-PCAP-CD",
+          "snippet": "API documentation WITS manual Loading... , in current US$ 2012-2016 Country / Region Year / Range Indicator Please note the exports, imports and tariff data are based on reported data and not gap filled. Please check the Data Availability for coverage. Chart View Copy and paste the following code to your website : Table View Print All Print Selected Include Metadata . Show top records . Copy and paste the following code to your website : Page refreshed",
+          "score": null,
+          "source": "bocha",
+          "domain": "wits.worldbank.org",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:worldbank.org indicator NY.GDP.MKTP.CD China"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "site:csis.org china-brokered saudi iran deal 2023",
+      "researchGoal": "关键外交事件",
+      "category": "general",
+      "intentTokens": [
+        "china-brokered",
+        "saudi",
+        "iran",
+        "deal",
+        "关键外交事件"
+      ],
+      "engineUsed": [
+        "searxng+tavily"
+      ],
+      "subQueries": [
+        "site:csis.org china-brokered saudi iran deal 2023"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:csis.org china-brokered saudi iran deal 2023",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_empty -> searx_low_relevance:0"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "Saudi Arabia's Strategic Vision - CSIS",
+          "url": "https://www.csis.org/analysis/saudi-arabias-strategic-vision",
+          "snippet": "From an outsider’s perspective, this China-brokered deal may seem like an example of Saudi Arabia’s dependence on great powers. After all, the kingdom historically relied on foreign actors to protect its insecure regime. Even before 1932, the Ottomans shielded Arabia from Portuguese incursions in the Hijaz and Persian influence in al-Hasa.1 After the modern Kingdom of Saudi Arabia was established in the twentieth century, Great Britain and the United States played pivotal roles in safeguarding the regime from foreign invasions and internal revolutions, whether sponsored by Gamal Abdel Nasser’s Egypt, Saddam Hussein’s Iraq, or Ayatollah Ruhollah Khomeini’s Islamic Republic of Iran. [...] While MBS values a positive relationship with Washington, Saudi Arabia has shown a growing willingness to prioritize its national interests over its historical allegiances. In addition to pushing for China’s mediating role in the Iran-Saudi deal, Riyadh sometimes has collaborated with Moscow at the expense of U.S. interests.8 For example, in October 2022, Saudi Arabia agreed with Russia to slash oil production by 2 million barrels per day despite pleas from high-ranking U.S. officials to maintain oil production levels. The Biden administration interpreted the move not only as a betrayal but also as an effort to hurt President Biden before midterm elections, as well as a push to boost the Russian economy at a time when Russia’s invasion of Ukraine had pushed even China and India to [...] In preparation for its transition to alternative energy sources, Vision 2030 redefines Saudi Arabia’s economic relationships with great powers. Of course, oil is still a critical aspect of Saudi trade relationships. China is the country’s largest oil export market, and the kingdom’s strategic collaboration with Russia over oil production remains vital to Saudi economic interests. Beyond oil, however, Saudi Arabia is interested in using foreign direct investment from great powers to secure economic growth, innovation, and enhanced human capital. China is the kingdom’s most active foreign investor, accounting for 58 percent of new business investments in 2023, signaling a shift toward stronger Sino-Saudi economic collaboration.20 The United States is the second-largest source of foreign",
+          "score": 0.9887554,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.8,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8,
+          "subQuery": "site:csis.org china-brokered saudi iran deal 2023"
+        },
+        {
+          "title": "Experts React: Energy Implications of Escalating Middle East Conflict",
+          "url": "https://www.csis.org/analysis/experts-react-energy-implications-escalating-middle-east-conflict",
+          "snippet": "Third, the geopolitical climate in the Gulf has changed. A China-brokered agreement between Iran and Saudi Arabia in 2023 showed a new desire to contain tensions. Trust between the parties is limited and Iran can still cause trouble in the region through proxy forces and acts of sabotage. But the Arab Gulf states are urging de-escalation, and it is now less likely that Iran would respond to an Israeli attack on its oil facilities by lashing out at its neighbors and wreaking havoc on oil exports. The often-mooted scenario of the closure of the Strait of Hormuz—home to about 30 percent of the world’s seaborne oil transit—is overblown. [...] Naturally, the markets could be mistaken. A spectacular attack on Iran’s refineries or oil terminals could shake off the market’s complacency and send prices soaring. But if this doesn’t happen, oil prices will likely decline as yet another bullish narrative fizzles out.\n\nAdi Imsirovic\n\n#### Market Undercurrents Steering Oil Prices Amid Middle East Conflict\n\nAdi Imsirovic, Senior Associate (Non-resident), Energy Security and Climate Change Program",
+          "score": 0.9990746,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:csis.org china-brokered saudi iran deal 2023"
+        },
+        {
+          "title": "Middle East Notes and Comment: Saudi Arabia Steps Out - CSIS",
+          "url": "https://www.csis.org/analysis/middle-east-notes-and-comment-saudi-arabia-steps-out",
+          "snippet": "Jon also sat down with CNBC to discuss how Saudi Arabia was using the deal to push their own agenda in the region. He said that for Saudi Arabia, the deal was a signal that they are “in control of their own destiny.” (3/12/23)  \n  \nJon also spoke to The Wall Street Journal about China’s role in fostering the Saudi-Iran deal. He said the deal allows Chinese leaders “to advance perceptions of their own global role” while undermining the U.S. contention that a U.S.-led rules based order is the only way to advance security. (3/12/23) [...] New Analysis\n\nAfter Saudi Arabia and Iran announced they would resume diplomatic relations in a deal struck after days of secret talks mediated by Chinese diplomats in Beijing, Jon broke down why Saudi Arabia and Iran struck a deal now, what it means that China helped broker it, and what it all tells us about the U.S. role in the Gulf. You can read his Critical Questions here. [...] Jon spoke with The Washington Post about the United States’ reaction to the Saudi-Iran deal. He said that the Biden administration was “of two minds” because while it “wants the Saudis to take increasing responsibility for their own security,” the administration wants to blunt China’s influence in the region and doesn’t want Saudi Arabia “freelancing and undermining U.S. security strategies.” (3/10/23)   \n  \nJon told Reutersthat Beijing's involvement in the deal adds to a perception of growing Chinese power and influence and contributes to a narrative that the United States' global presence is shrinking. (3/10/23)",
+          "score": 0.99635005,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:csis.org china-brokered saudi iran deal 2023"
+        },
+        {
+          "title": "Iran's Regional Policy - CSIS",
+          "url": "https://www.csis.org/analysis/irans-regional-policy",
+          "snippet": "Transcript\n— April 4, 2023\n\n### Available Downloads\n\nJon Alterman: Ali Vaez is the Iran Project director and senior advisor to the president at the International Crisis Group, where he's worked for more than a decade. He is also an adjunct assistant professor at Georgetown University's Walsh School of Foreign Service, and I have guest lectured in his class. Ali, welcome to Babel.\n\nAli Vaez: Thank you, Jon, it's great to be back.\n\nJon Alterman: Were you surprised that China brokered a deal between Iran and Saudi Arabia in mid-March? [...] Ali Vaez: I was surprised but I wasn't shocked.  There were five rounds of negotiations facilitated by the Iraqis and Omanis prior to the announcement of this deal in Beijing, and I had a sense that the Saudi-Iranian geostrategic rivalry in the region had reached a phase of diminishing returns. If this deal had been announced in Baghdad or Oman, it would've been much less of a shock, but if you look at the set of motivations on both sides (and the Chinese side as well), all the stars had aligned perfectly to finalize this deal.\n\nJon Alterman: Was the fact that it was made in Beijing a reflection of Iran's China strategy? What is Iran's China strategy? [...] nuclear deal. For instance, if you put a 5 percent limit on enrichment level across the subregion, between Iran and the Gulf Cooperation Council (GCC), you basically permanently ensure that no country in that part of the world will reach the kind of capacity that Iran has right now, which is a major source of concern. The Iranians could agree to that because they are not being singled out, and the GCC wouldn’t really be giving up much because they don’t have the nuclear fuel cycle technology anyway. In return, economic incentives for Iran could come from the region, and not from the West. It would give the Saudis (or the Bahrainis, for instance) leverage over Iran that they currently don’t have. The Saudi finance ministry has already started talking about this. Iran would also benefit",
+          "score": 0.98998636,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:csis.org china-brokered saudi iran deal 2023"
+        },
+        {
+          "title": "China's Essential Role in the Gulf States' Energy Transitions - CSIS",
+          "url": "https://www.csis.org/analysis/chinas-essential-role-gulf-states-energy-transitions",
+          "snippet": "Underpinning this trend of deeper economic cooperation is a geopolitical context in which the Gulf states—having long expressed anxieties about U.S. commitment to the region—have adopted a more proactive foreign policy, courting China to secure a stronger position in the multipolar landscape taking shape. This strategy was strikingly evident when Saudi Arabia and Iran recently signed an agreement in Beijing to resume diplomatic ties six years after having closed their embassies. The symbolic value of the signing taking place in Beijing and the implicit role given to China as guarantor are more relevant than China’s actual role in facilitating the agreement. President Xi Jinping’s visit to Saudi Arabia in 2022 also came with a flurry of deal announcements worth an estimated $30 billion. [...] of deal announcements worth an estimated $30 billion. U.S. policymakers have increasingly scrutinized China’s investments and interest in the region in recent months. If Saudi Arabia is to receive the security guarantee it is seeking as part of an agreement, the administration is asking for an unwinding of these ties. [...] #### Introduction\n\nSaudi Arabia and Uzbekistan do not enjoy strong economic ties. Uzbekistan does not even feature in Saudi Arabia’s top 100 trading partners. Yet, a Saudi state-owned developer, ACWA Power, recently broke ground on central Asia’s largest wind project as part of a planned $7.5 billion investment in Uzbekistan. But this project reveals more about the strength of Saudi-Chinese ties than it does about Uzbekistan. A Saudi company may be the lead developer, but a Chinese manufacturer made the wind turbines, a Chinese company is set to install them, and China’s 49 percent stake in ACWA’s portfolio company helped make it happen.",
+          "score": 0.97134733,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:csis.org china-brokered saudi iran deal 2023"
+        },
+        {
+          "title": "Saudi Arabia Steps Out - CSIS",
+          "url": "https://www.csis.org/analysis/saudi-arabia-steps-out",
+          "snippet": "It would be uncharitable to say that all that China provided to the negotiating process was catering, but it is also hard to imagine that China did much either to reassure or to pressure either side. China’s diplomatic history in the Middle East is a record of seeking participation without deep involvement. China has sought to play a more active role in Arab-Israel diplomacy, where it encourages both sides to show mutual respect and pursue win-win solutions. It was a party to the Iran nuclear deal, where it similarly encouraged all sides to show mutual respect and pursue win-win solutions. Some have argued that since China represents about 30 percent of Iran’s global trade, China has leverage over Tehran. But China has no record of being willing to sacrifice its own interests in the [...] Commentary\nby \n\nJon B. Alterman\n\nPublished March 22, 2023\n\nIt should not be so surprising that much of Washington’s attention toward the Saudi-Iranian agreement on March 10 to restore diplomatic relations focused on China. After all, at a time when the U.S. security debate is increasingly centered on great power competition, China playing an unprecedented diplomatic role in the Middle East counts as big news. [...] The week’s worth of events and announcements were sequenced to have a particular effect. The most important was to show that Saudi Arabia has agency over its own future. It did more than hand a diplomatic victory to China, its leading oil customer. It bookended that victory with actions that were meant to appeal to the United States—its leading security provider—and put Israel—a prospective partner—on notice. The Boeing deal reinforced not only that Saudi Arabia is a serious economic player, but also that it is willing to act independently and without an entangling set of diplomatic negotiations and concessions.",
+          "score": 0.95362186,
+          "source": "tavily",
+          "domain": "www.csis.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.6,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6,
+          "subQuery": "site:csis.org china-brokered saudi iran deal 2023"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

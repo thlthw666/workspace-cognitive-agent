@@ -1,0 +1,608 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 6,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-09T04:43:59.725Z",
+  "results": [
+    {
+      "query": "2025 2026 AI时代 技术焦虑 历史视角 工业革命 自动化 失业 身份危机",
+      "researchGoal": "建立主问题框架：AI时代的焦虑并非单点情绪，而是历史上技术革命反复出现的结构性反应，需要找到共性机制与本轮特殊性。",
+      "category": "general",
+      "intentTokens": [
+        "ai时代",
+        "技术焦虑",
+        "历史视角",
+        "工业革命",
+        "自动化",
+        "失业",
+        "身份危机",
+        "建立主问题框架",
+        "ai时代的焦虑并非单点情绪",
+        "而是历史上技术革命反复出现的结构性反应",
+        "需要找到共性机制与本轮特殊性"
+      ],
+      "engineUsed": [
+        "grok"
+      ],
+      "subQueries": [
+        "2025 2026 AI时代 技术焦虑 历史视角 工业革命 自动化 失业 身份危机"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "The AI Self: Identity, Meaning, and the Emotional Cost of the Machine",
+          "url": "https://www.thebrink.me/the-ai-self-identity-meaning-and-the-emotional-cost-of-the-machine",
+          "snippet": "AI不止改变工作，更动摇自我认知，取代能力引发“能力危机”而非单纯失业。从FOMO转向FOBO（害怕变得过时），工业革命迫使人们离开传统，如今AI威胁人类独特价值，造成心理锚点丢失与广泛身份危机。",
+          "score": null,
+          "source": "grok",
+          "domain": "www.thebrink.me",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "2025 2026 AI时代 技术焦虑 历史视角 工业革命 自动化 失业 身份危机"
+        },
+        {
+          "title": "AI2028-AI2027-AI2026：巨变倒计时与普通人自救指南",
+          "url": "https://www.huxiu.com/article/4836370.html",
+          "snippet": "2026年当下，多份报告预测2027-2028年AI超预期发展将打破人类智能稀缺性，导致白领岗位大规模消解、消费经济崩溃及金融体系危机。文章从历史工业时代视角反思，用旧职业规划应对新AI媒介造成集体焦虑，提供普通人面对系统崩溃的自救指南，强调需直面技术失控逻辑和社会失序场景。",
+          "score": null,
+          "source": "grok",
+          "domain": "www.huxiu.com",
+          "matchedTokens": 0,
+          "relevanceScore": 0.35,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.35,
+          "subQuery": "2025 2026 AI时代 技术焦虑 历史视角 工业革命 自动化 失业 身份危机"
+        },
+        {
+          "title": "America Isn't Ready for What AI Will Do to Jobs",
+          "url": "https://www.theatlantic.com/magazine/2026/03/ai-economy-labor-market-transformation/685731",
+          "snippet": "文章从历史工业革命视角对比当前AI冲击，指出第二工业革命时期效率提升导致工人痛苦，类似今天AI可能造成10-20%失业率上升，白领入门岗位减半。71%美国人担忧AI永久取代工作，企业CEO警告白领岗位消失，社会尚未准备好应对劳动力市场剧变。",
+          "score": null,
+          "source": "grok",
+          "domain": "www.theatlantic.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.35,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.35,
+          "subQuery": "2025 2026 AI时代 技术焦虑 历史视角 工业革命 自动化 失业 身份危机"
+        },
+        {
+          "title": "Beyond Work: Identity in an Age of Automation and Change",
+          "url": "https://jmdevlabs.medium.com/beyond-work-identity-in-an-age-of-automation-and-change-7f1ddd04f2e5",
+          "snippet": "AI与自动化转型使以工作定义身份变得脆弱，失去职业可能引发存在危机。工业时代以来工作提供地位与结构，但AI时代技术变革威胁这一基础，导致人们质疑若机器取代工作，自我价值何在，引发深刻身份焦虑。",
+          "score": null,
+          "source": "grok",
+          "domain": "jmdevlabs.medium.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.35,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.35,
+          "subQuery": "2025 2026 AI时代 技术焦虑 历史视角 工业革命 自动化 失业 身份危机"
+        },
+        {
+          "title": "AI, automation, and human dignity: Reimagining work beyond the paycheck",
+          "url": "https://www.diplomacy.edu/blog/ai-automation-and-human-dignity-reimagining-work-beyond-the-paycheck215541213",
+          "snippet": "AI裁员威胁不止经济，更冲击人类尊严与意义。历史农业、工业、数字革命均取代旧工作但创造新机会，当前焦虑合法，但需超越失业数字，重塑工作意义，确保技术变革不剥夺劳动尊严与自我价值。",
+          "score": null,
+          "source": "grok",
+          "domain": "www.diplomacy.edu",
+          "matchedTokens": 1,
+          "relevanceScore": 0.35,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.35,
+          "subQuery": "2025 2026 AI时代 技术焦虑 历史视角 工业革命 自动化 失业 身份危机"
+        },
+        {
+          "title": "Nascent tech, real fear: how AI anxiety is upending career ambitions",
+          "url": "https://www.theguardian.com/technology/ng-interactive/2026/feb/20/ai-future-work-technology-white-collar",
+          "snippet": "AI焦虑已促使计算机学生转专业、白领改变职业路径。世界经济论坛预测2030年前AI取代9200万岗位，美国2025年AI相关裁员近5.5万。历史技术变革虽最终创造就业，但过渡期焦虑重塑职业规划与抱负。",
+          "score": null,
+          "source": "grok",
+          "domain": "www.theguardian.com",
+          "matchedTokens": 0,
+          "relevanceScore": 0.35,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.35,
+          "subQuery": "2025 2026 AI时代 技术焦虑 历史视角 工业革命 自动化 失业 身份危机"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "history of technology anxiety industrial revolution printing press electricity internet automation labor displacement social anxiety",
+      "researchGoal": "提取历史上技术革新引发焦虑的典型阶段，比较印刷术、工业革命、电气化、互联网与AI浪潮在就业、秩序、身份与认知层面的异同。",
+      "category": "general",
+      "intentTokens": [
+        "history",
+        "technology",
+        "anxiety",
+        "industrial",
+        "revolution",
+        "printing",
+        "press",
+        "electricity",
+        "internet",
+        "automation",
+        "labor",
+        "displacement"
+      ],
+      "engineUsed": [
+        "grok"
+      ],
+      "subQueries": [
+        "history of technology anxiety industrial revolution printing press electricity internet automation labor displacement social anxiety"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "The History of Technological Anxiety and the Future ...",
+          "url": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.29.3.31",
+          "snippet": "Technology drives economic progress but has sparked cultural anxiety throughout history. Key concerns include machines substituting for labor leading to technological unemployment and inequality short-term, dehumanization of work during the Industrial Revolution, and fears of work elimination today. The article examines these anxieties from the late 18th to early 20th century, comparing them to modern manifestations involving automation and AI.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.aeaweb.org",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "history of technology anxiety industrial revolution printing press electricity internet automation labor displacement social anxiety"
+        },
+        {
+          "title": "Learning From Automation Anxiety of the Past",
+          "url": "https://sloanreview.mit.edu/article/learning-from-automation-anxiety-of-the-past",
+          "snippet": "Today's automation fears echo the Industrial Revolution around 1770, when machinery boosted productivity but displaced workers like lamplighters. History shows justified anxiety over job losses, yet policy—not technology—addresses challenges. Past mechanization caused short-term pain but enabled growth; modern parallels suggest similar dynamics with current automation waves.",
+          "score": null,
+          "source": "grok",
+          "domain": "sloanreview.mit.edu",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "history of technology anxiety industrial revolution printing press electricity internet automation labor displacement social anxiety"
+        },
+        {
+          "title": "A short history of jobs and automation",
+          "url": "https://www.weforum.org/stories/2020/09/short-history-jobs-automation",
+          "snippet": "Mechanization has long caused anxiety and job difficulties. From Queen Elizabeth I rejecting automated knitting patents to protect knitters, to Luddites smashing machines during the Industrial Revolution, fears of displacement persist. Yet technology often creates more jobs than it destroys, with potential for millions of new roles despite risks to existing ones.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.weforum.org",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "history of technology anxiety industrial revolution printing press electricity internet automation labor displacement social anxiety"
+        },
+        {
+          "title": "Automation anxiety dates back to the late 16th century",
+          "url": "https://qz.com/1681832/the-history-of-the-future-of-work",
+          "snippet": "Fears of labor displacement began early, with Queen Elizabeth I denying patents for automated knitting machines to protect jobs. John Maynard Keynes coined 'technological unemployment' in 1930, predicting short-term issues but long-term leisure. Historical pessimists worried about inventions harming labor value, while optimists highlighted overall human condition improvements across eras.",
+          "score": null,
+          "source": "grok",
+          "domain": "qz.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "history of technology anxiety industrial revolution printing press electricity internet automation labor displacement social anxiety"
+        },
+        {
+          "title": "History suggests the AI backlash will fail",
+          "url": "https://www.transformernews.ai/p/history-suggests-the-ai-backlash-luddities-printing-press-jobs-displacement",
+          "snippet": "Opposition to technology spans history: Venetian monk Filippo de Strata attacked the printing press for moral and social disruption in the 1470s; Luddites smashed knitting frames in the 1810s over job threats. These backlashes rarely succeeded long-term, as innovations like printing and mechanization reordered society positively despite initial fears of displacement.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.transformernews.ai",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "history of technology anxiety industrial revolution printing press electricity internet automation labor displacement social anxiety"
+        },
+        {
+          "title": "Origins and Structure of Anxiety Culture about Technology",
+          "url": "https://www.europenowjournal.org/2018/07/01/origins-and-structure-of-anxiety-culture-about-technology",
+          "snippet": "Anxiety over technology replacing human activities emerged at the Industrial Revolution's start, fueling worker uprisings like Luddism—the most massive, bloody movement against machines. Workers feared job loss without protection, leading to violence. This deep concern questioned if technological power would steal professional roles, a fear recurring with new innovations.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.europenowjournal.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "history of technology anxiety industrial revolution printing press electricity internet automation labor displacement social anxiety"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "AI job displacement productivity polarization cognitive overload uncertainty status anxiety 2025 2026 research",
+      "researchGoal": "定位当代AI焦虑的直接诱因：岗位替代、能力折旧、比较优势流失、认知负荷上升、社会比较加剧与组织治理滞后。",
+      "category": "general",
+      "intentTokens": [
+        "job",
+        "displacement",
+        "productivity",
+        "polarization",
+        "cognitive",
+        "overload",
+        "uncertainty",
+        "status",
+        "anxiety",
+        "research",
+        "定位当代ai焦虑的直接诱因",
+        "岗位替代、能力折旧、比较优势流失、认知负荷上升、社会比较加剧与组织治理滞后"
+      ],
+      "engineUsed": [
+        "grok"
+      ],
+      "subQueries": [
+        "AI job displacement productivity polarization cognitive overload uncertainty status anxiety 2025 2026 research"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "In the workforce, AI is having the opposite effect it was supposed to, UC Berkeley researchers warn",
+          "url": "https://fortune.com/2026/02/10/ai-future-of-work-white-collar-employees-technology-productivity-burnout-research-uc-berkeley",
+          "snippet": "UC Berkeley study shows AI boosts productivity but leads to more tasks, nonstop work, blurred work-life boundaries, burnout, and cognitive fatigue. Workers fill breaks with AI prompting, increasing overload and anxiety. Companies must address fears to reduce uncertainty and status concerns in rapid change.",
+          "score": null,
+          "source": "grok",
+          "domain": "fortune.com",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "AI job displacement productivity polarization cognitive overload uncertainty status anxiety 2025 2026 research"
+        },
+        {
+          "title": "How will automation reshape worker well-being? Evidence from a highly automated economy",
+          "url": "https://www.nature.com/articles/s41599-025-06418-y",
+          "snippet": "Research on automation (including AI) in advanced economies like South Korea examines job displacement, wage polarization, and technostress. It highlights cognitive overload, adaptation difficulties, job security anxiety, skill obsolescence fears, and psychological distress from continuous change, linking to well-being declines despite productivity gains.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.nature.com",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "AI job displacement productivity polarization cognitive overload uncertainty status anxiety 2025 2026 research"
+        },
+        {
+          "title": "AI paradoxes: 5 contradictions to watch in 2026 and why AI's future isn't straightforward",
+          "url": "https://www.weforum.org/stories/2025/12/ai-paradoxes-in-2026",
+          "snippet": "World Economic Forum highlights AI contradictions in 2025-2030: net job growth (170M new vs 92M displaced) but displacement fears; productivity gains vs anxiety (41% Gen Z anxious about critical thinking harm). It notes polarization in impacts, uncertainty, and status concerns despite optimism for human-unique skills.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.weforum.org",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "AI job displacement productivity polarization cognitive overload uncertainty status anxiety 2025 2026 research"
+        },
+        {
+          "title": "How the anxiety over AI could fuel a new workers' movement",
+          "url": "https://www.theguardian.com/technology/ng-interactive/2026/feb/19/ai-work-future",
+          "snippet": "In 2026, AI anxieties about job displacement, dehumanization, and obsolescence crowd out prior labor momentum, affecting blue- and white-collar workers. Collective fears of replacement and status loss create polarization, but also potential for worker pushback amid affordability crises and instability.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.theguardian.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "AI job displacement productivity polarization cognitive overload uncertainty status anxiety 2025 2026 research"
+        },
+        {
+          "title": "The forgotten middle: How moderate self-efficacy amplifies the threat of AI through job insecurity",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12832723",
+          "snippet": "2026 study uses COR theory to show AI adoption promises productivity but triggers psychological strain via job insecurity and occupational obsolescence fears. It causes inconsistent performance, anxiety about replacement, and deeper status concerns, especially for those with moderate self-efficacy who feel amplified threats.",
+          "score": null,
+          "source": "grok",
+          "domain": "pmc.ncbi.nlm.nih.gov",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "AI job displacement productivity polarization cognitive overload uncertainty status anxiety 2025 2026 research"
+        },
+        {
+          "title": "Workers are facing an age of uncertainty",
+          "url": "https://www.apa.org/monitor/2026/01-02/trends-work-uncertainty",
+          "snippet": "Amid economic instability, policy changes, and AI-driven automation, workers report feeling disengaged, replaceable, and invisible. Job insecurity rises as AI reshapes workplaces, prompting layoffs in tech and other sectors (over 250,000 tech layoffs in 2024-2025 attributed to AI). This creates intensified anxieties about future work, value, and mental health impacts from constant uncertainty.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.apa.org",
+          "matchedTokens": 2,
+          "relevanceScore": 0.35,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.35,
+          "subQuery": "AI job displacement productivity polarization cognitive overload uncertainty status anxiety 2025 2026 research"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "psychology sociology of technological anxiety uncertainty control status identity meaning acceleration Hartmut Rosa research",
+      "researchGoal": "挖掘底层机制：不确定性厌恶、控制感丧失、地位焦虑、身份叙事崩塌、社会加速与意义结构松动。",
+      "category": "general",
+      "intentTokens": [
+        "psychology",
+        "sociology",
+        "technological",
+        "anxiety",
+        "uncertainty",
+        "control",
+        "status",
+        "identity",
+        "meaning",
+        "acceleration",
+        "hartmut",
+        "rosa"
+      ],
+      "engineUsed": [
+        "grok"
+      ],
+      "subQueries": [
+        "psychology sociology of technological anxiety uncertainty control status identity meaning acceleration Hartmut Rosa research"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.1667,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Social Acceleration: Ethical and Political Consequences of a Desynchronized High-Speed Society",
+          "url": "https://acceleratedclassroom.wordpress.com/wp-content/uploads/2011/03/social-acceleration.pdf",
+          "snippet": "Hartmut Rosa explores how social acceleration in late modernity leads to desynchronization, affecting identity, politics, and ethics. Technological acceleration, rapid social change, and accelerated pace of life create time scarcity, situational identities lacking direction, and a sense of frenetic standstill where frantic motion masks inertia. This results in anxiety from uncontrollability, loss of stable meaning, and diminished political agency in a high-speed society.",
+          "score": null,
+          "source": "grok",
+          "domain": "acceleratedclassroom.wordpress.com",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "psychology sociology of technological anxiety uncertainty control status identity meaning acceleration Hartmut Rosa research"
+        },
+        {
+          "title": "Social Acceleration: A New Theory of Modernity by Hartmut Rosa",
+          "url": "https://cup.columbia.edu/book/social-acceleration/9780231148344",
+          "snippet": "In this seminal work, Rosa identifies three forms of acceleration—technological (transport, communication), social change (institutions, relationships), and pace of life—forming a self-reinforcing loop. This dynamic stabilization requires constant growth and speed to maintain status quo, leading to alienation, time pressure, fluid identities, and problematic world relations. It fosters uncertainty, reduced control, and existential anxiety in late modernity.",
+          "score": null,
+          "source": "grok",
+          "domain": "cup.columbia.edu",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "psychology sociology of technological anxiety uncertainty control status identity meaning acceleration Hartmut Rosa research"
+        },
+        {
+          "title": "Hartmut Rosa's Social Acceleration Theory: A New Critical Theory of Modernity",
+          "url": "https://medium.com/@s-blog/hartmut-rosas-social-acceleration-theory-a-new-theory-of-modernity-ac8ef9fef799",
+          "snippet": "Rosa's theory describes a high-speed society where technological acceleration drives time pressures and inability to keep up, creating a hamster-wheel existence. Three dimensions include technological, social change, and pace of life acceleration. Paradoxically, tech intended to save time accelerates life, causing stress, anxiety, and challenges to identity, meaning, and control amid rapid, chaotic change.",
+          "score": null,
+          "source": "grok",
+          "domain": "medium.com",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "psychology sociology of technological anxiety uncertainty control status identity meaning acceleration Hartmut Rosa research"
+        },
+        {
+          "title": "Social acceleration, alienation, and resonance: Hartmut Rosa's writings applied to nursing",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/nin.12528",
+          "snippet": "Rosa argues modern societies require constant acceleration for dynamic stabilization, leading to self-propelling processes of technological, social, and life pace changes. This produces stress, anxiety from time scarcity, and inability to adapt to rapid shifts. Consequences transform subjectivity, identity, and politics, with alienation from accelerated world and loss of resonance or meaningful connections.",
+          "score": null,
+          "source": "grok",
+          "domain": "onlinelibrary.wiley.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "psychology sociology of technological anxiety uncertainty control status identity meaning acceleration Hartmut Rosa research"
+        },
+        {
+          "title": "Social Acceleration: A Challenge for Companies? Insights for Business Ethics from Resonance Theory",
+          "url": "https://link.springer.com/article/10.1007/s10551-023-05506-w",
+          "snippet": "Rosa's analysis shows corporations face acceleration imperatives for growth and innovation to sustain status. Technological acceleration causes technostress and anxiety, especially digitally induced. Vicious circle of accelerations erodes control, heightens uncertainty, and challenges identity and meaning. Resonance offers ethical alternative to alienation from fast-paced, uncontrollable world.",
+          "score": null,
+          "source": "grok",
+          "domain": "link.springer.com",
+          "matchedTokens": 9,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "psychology sociology of technological anxiety uncertainty control status identity meaning acceleration Hartmut Rosa research"
+        },
+        {
+          "title": "On Hartmut Rosa and the acceleration of social change in modernity",
+          "url": "https://www.jhiblog.org/2019/01/23/on-hartmut-rosa-and-the-acceleration-of-social-change-in-modernity",
+          "snippet": "Rosa traces modern problems to continuous social acceleration, pressuring adaptation to technological, economic shifts. Leads to frenetic standstill: constant motion without real change, loss of life direction, weakened democracy unable to control fast changes. Results in chaotic processes, surfing change waves, diminished meaning, identity instability, and pervasive anxiety from uncontrollability.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.jhiblog.org",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "psychology sociology of technological anxiety uncertainty control status identity meaning acceleration Hartmut Rosa research"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "OpenClaw AI agent open source framework docs GitHub multi agent messaging automation browser tool 2026",
+      "researchGoal": "把 OpenClaw 作为 AI 时代 agent infrastructure 的具体样本，提取其能力边界、工作流价值与对个体生产关系的启示。",
+      "category": "general",
+      "intentTokens": [
+        "openclaw",
+        "agent",
+        "open",
+        "source",
+        "framework",
+        "docs",
+        "github",
+        "multi",
+        "messaging",
+        "automation",
+        "browser",
+        "tool"
+      ],
+      "engineUsed": [
+        "grok"
+      ],
+      "subQueries": [
+        "OpenClaw AI agent open source framework docs GitHub multi agent messaging automation browser tool 2026"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 6,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.3333,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "OpenClaw — Personal AI Assistant",
+          "url": "https://github.com/openclaw/openclaw",
+          "snippet": "OpenClaw is an open-source personal AI assistant framework available on GitHub. It runs on any OS/platform, connects to messaging apps like WhatsApp, Telegram, Slack, Discord for multi-channel interaction, supports multi-agent routing with isolated workspaces, includes tools for browser automation, canvas, cron jobs, sessions, and enables automation tasks via skills/plugins. Features proactive execution, local-first design, and community-built extensions for messaging, automation, and browser control.",
+          "score": null,
+          "source": "grok",
+          "domain": "github.com",
+          "matchedTokens": 10,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "OpenClaw AI agent open source framework docs GitHub multi agent messaging automation browser tool 2026"
+        },
+        {
+          "title": "OpenClaw Official Website",
+          "url": "https://openclaw.ai/",
+          "snippet": "The official site for OpenClaw describes it as a personal AI that performs real actions like clearing inboxes, sending emails, managing calendars, and browser tasks via messaging apps. It's fully open-source, supports multi-agent setups, grows through community skills, and emphasizes local execution on user devices for privacy and control in 2026.",
+          "score": null,
+          "source": "grok",
+          "domain": "openclaw.ai",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "OpenClaw AI agent open source framework docs GitHub multi agent messaging automation browser tool 2026"
+        },
+        {
+          "title": "What Is OpenClaw? The Open-Source AI Agent That Actually Does Things",
+          "url": "https://www.mindstudio.ai/blog/what-is-openclaw-ai-agent",
+          "snippet": "OpenClaw (formerly Clawdbot/Moltbot) is a viral open-source autonomous AI agent framework launched late 2025, gaining massive GitHub stars by 2026. It runs locally, connects to messaging platforms, executes tasks like browser automation, file ops, email/calendar management. Supports multi-agent isolation, gateway for channels, and extensible skills for real-world automation beyond chat responses.",
+          "score": null,
+          "source": "grok",
+          "domain": "www.mindstudio.ai",
+          "matchedTokens": 10,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "OpenClaw AI agent open source framework docs GitHub multi agent messaging automation browser tool 2026"
+        },
+        {
+          "title": "OpenClaw Architecture and Multi-Agent Features",
+          "url": "https://docs.openclaw.ai/concepts/multi-agent",
+          "snippet": "OpenClaw documentation covers multi-agent routing for isolated agents/workspaces, per-agent sandboxes/tools, and shared gateway for multiple users/channels while maintaining data separation. It enables coordinated multi-agent collaboration, messaging integration, and automation workflows with browser and other tools in a secure, controllable framework.",
+          "score": null,
+          "source": "grok",
+          "domain": "docs.openclaw.ai",
+          "matchedTokens": 8,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "OpenClaw AI agent open source framework docs GitHub multi agent messaging automation browser tool 2026"
+        },
+        {
+          "title": "awesome-openclaw-skills Browser and Automation Category",
+          "url": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/main/categories/browser-and-automation.md",
+          "snippet": "Community-curated list of OpenClaw skills focused on browser automation and general automation. Includes tools like Rust-based headless browser CLI for AI agents, multi-channel outbound automation, advertising campaign tools, and orchestration for multi-agent teams, highlighting OpenClaw's extensibility for messaging, browser control, and workflow automation.",
+          "score": null,
+          "source": "grok",
+          "domain": "github.com",
+          "matchedTokens": 7,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "OpenClaw AI agent open source framework docs GitHub multi agent messaging automation browser tool 2026"
+        },
+        {
+          "title": "OpenClaw for Product Managers: Building Products in the AI Agent Era 2026 Guide",
+          "url": "https://medium.com/@mohit15856/openclaw-for-product-managers-building-products-in-the-ai-agent-era-2026-guide-71d18641200f",
+          "snippet": "Article on OpenClaw as an open-source AI agent framework by Peter Steinberger, redefining AI products in 2026. Covers its role in multi-agent systems, automation via messaging/browser tools, local/self-hosted deployment, and how it enables proactive task execution for personal/team use with growing community skills ecosystem.",
+          "score": null,
+          "source": "grok",
+          "domain": "medium.com",
+          "matchedTokens": 9,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "OpenClaw AI agent open source framework docs GitHub multi agent messaging automation browser tool 2026"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

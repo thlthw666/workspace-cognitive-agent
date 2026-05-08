@@ -1,0 +1,1432 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 8,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-05T02:58:30.218Z",
+  "results": [
+    {
+      "query": "中华人民共和国 宪法 发展历程 政府白皮书 现代化",
+      "researchGoal": "近代建国与国家能力演化",
+      "category": "general",
+      "intentTokens": [
+        "中华人民共和国",
+        "宪法",
+        "发展历程",
+        "政府白皮书",
+        "现代化",
+        "近代建国与国家能力演化"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "中华人民共和国 宪法 发展历程 政府白皮书 现代化"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0.25,
+        "maxDomainRatio": 0.125,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "中华人民共和国成立70年来宪法的发展历程 - 豆丁网",
+          "url": "https://www.docin.com/touch_new/preview_new.do?id=2599539777",
+          "snippet": "Doc-01EG3L;本文是“法律或法学”中“国家法/宪法”的的论文参考范文或相关资料文档。正文共2,337字,word格式文档。内容摘要:从中华人民共和国成立初期,年宪法,确认了我国社会主义过渡时期的总任务及其步骤,确认了国家制度,确认了我国社会主义过渡时期的经济制度,规定公民享有广泛的权利和自由,在法律面前人人平等,年宪法,年宪法,年宪法,确立四项基本原则是宪法总的指导思想,确立集中力量进行社会主义现代化.. 文档格式: .doc 文档大小: 26.5K 文档页数: 6 页 顶 /踩数: 收藏人数: 评论次数: 文档热度: 文档分类: 中华人民共和国成立70年来宪法的发展历程文档信息主题:关亍法律戒法学中的国家法/宪法”的参考范文。属性:Doc-01EG3L,doc格式,正文2337字。质优实惠,欢迎下载!适用:作为经济论文科目,编写学士学位论文、本科毕业论文戒发表期刊、评初级职称的参考文献;提供作写作参考,解决学术论文怎么写及格式等相关问题。目录目录.关键字:中华人民共和国;70年;宪法;发展历程1954年宪法.1975年宪法.1978年宪法.1982年宪法.1982年宪法历次修改.正文中华人民共和国成立70年来宪法的发展历程摘要:摘要:宪法是国家的根本法,是治国安邦的总章程,是全面依法治国的总依据。中华人民共和国成立70年以来我国宪法的发展历史,其实就是党领导人民治理国家,建设中国特色社会主义的奮斗史。中华人民共和国成立以来,我国共颁布了四部宪法。我国现行宪法是1982年12颁布的。戔至目前,随着我国经济社会的发展,全国人大对我国的现行宪法共作出五次修正,共通过五个宪法修正案。通过对中华人民共和国成立以来我国颁布的四部宪法迚行详细阐述,迚而对我国宪法的发展历程迚行全面、深层次的解读分析关键字:中华人民共和国;70年;宪法;发展历程中图分类号:D9文献标识码:Adoi",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.docin.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "中华人民共和国 宪法 发展历程 政府白皮书 现代化"
+        },
+        {
+          "title": "《中国特色社会主义法律体系》白皮书 - 道客巴巴",
+          "url": "https://www.doc88.com/p-586326731163.html",
+          "snippet": "下载积分: 800 内容提示: 《中国特色社会主义法律体系》白皮书缩编 中华人民共和国国务院新闻办公室 (2011 年10 月) 依法治国,建设社会主义法治国家,是中国共产党领导人民治理国家的基本方略。形成中国特色社会主义法律体系,保证国家和社会生活各方面有法可依,是全面落实依法治国基本方略的前提和基础,是中国发展进步的制度保障。 中华人民共和国成立 60 多年来特别是改革开放 30 多年来,中国共产党领导中国人民制定宪法和法律,经过各方面坚持不懈的共同努力,到2010 年底,一个立足中国国情和实际、适应改革开放和社会主义现代化建设需要、 集中体现中国共产党和中国... 文档格式:PDF | 页数:7 | 浏览次数:33 | 《中国特色社会主义法律体系》白皮书缩编 中华人民共和国国务院新闻办公室 (2011 年10 月) 依法治国,建设社会主义法治国家,是中国共产党领导人民治理国家的基本方略。形成中国特色社会主义法律体系,保证国家和社会生活各方面有法可依,是全面落实依法治国基本方略的前提和基础,是中国发展进步的制度保障。 中华人民共和国成立 60 多年来特别是改革开放 30 多年来,中国共产党领导中国人民制定宪法和法律,经过各方面坚持不懈的共同努力,到2010 年底,一个立足中国国情和实际、适应改革开放和社会主义现代化建设需要、 集中体现中国共产党和中国人民意志,以宪法为统帅,以宪法相关法、 民法商法等多个法律部门的法律为主干,由法律、行政法规、地方性法规等多个层次法律规范构成的中国特色社会主义法律体系已经形成,国家经济建设、政治建设、文化建设、社会建设以及生态文明建设的各个方面实现有法可依。 一、中国特色社会主义法律体系的形成 中国特色社会主义法律体系是在中国共产党领导下,适应中国特色社会主义建设事业的历史进程而逐步形成的。 建国初期,中国颁布实施了具有临时宪法性",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "中华人民共和国 宪法 发展历程 政府白皮书 现代化"
+        },
+        {
+          "title": "韩大元:中国式现代化的宪法逻辑-法治政府网",
+          "url": "https://fzzfyjy.cupl.edu.cn/info/1036/15794.htm",
+          "snippet": "内容提要: 现行宪法为推进中国式现代化提供了坚实的宪法依据、有机统一的宪法规范体系和宪法保障体系。从中华人民共和国成立初期 “社会主义工业化”“四个现代化”入宪,到改革开放后“社会主义现代化建设”入宪,再到形成以“社会主义现代化强国”为核心的宪法规范体系,现代化话语贯穿于我国宪法制定、修改与实施的历史进程。宪法序言中的历史叙事和对国家目标的表达,明确了中国式现代化的规范语境。",
+          "score": null,
+          "source": "bocha",
+          "domain": "fzzfyjy.cupl.edu.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "中华人民共和国 宪法 发展历程 政府白皮书 现代化"
+        },
+        {
+          "title": "《中国特色社会主义法律体系》白皮书.doc_淘豆网",
+          "url": "https://www.taodocs.com/p-235725484.html",
+          "snippet": "文档列表 文档介绍 螃芁莂《中国特色社会主义法律体系》白皮书薀膆肃中国特色社会主义法律体系蒃节聿(2011年10月)蚈薆膇中华人民共和国芄莄螃国务院新闻办公室肀羅薁目录羄膁袈前言腿蚈芇一、中国特色社会主义法律体系的形成螄芃膄二、中国特色社会主义法律体系的构成薁肈芃三、中国特色社会主义法律体系的特征蒅肀薇四、中国特色社会主义法律体系的完善虿薇莆结束语膅肁薅前言螈羇螁依法治国,建设社会主义法治国家,是中国共产党领导人民治理国家的基本方略。形成中国特色社会主义法律体系,保证国家和社会生活各方面有法可依,是全面落实依法治国基本方略的前提和基础,是中国发展进步的制度保障。羆膃蚀 1949年,中华人民共和国成立,实现了中国从几千年封建专制制度向人民民主制度的伟大跨越,彻底结束了旧中国半殖民地半封建社会的历史,人民成为国家、社会和自己命运的主人。60多年来特别是改革开放30多年来,中国共产党领导中国人民制定宪法和法律,经过各方面坚持不懈的共同努力,到2010年底,一个立足中国国情和实际、适应改革开放和社会主义现代化建设需要、集中体现中国共产党和中国人民意志,以宪法为统帅,以宪法相关法、民法商法等多个法律部门的法律为主干,由法律、行政法规、地方性法规等多个层次法律规范构成的中国特色社会主义法律体系已经形成,国家经济建设、政治建设、文化建设、社会建设以及生态文明建设的各个方面实现有法可依。膀莆蒆中国特色社会主义法律体系,是中国特色社会主义永葆本色的法制根基,是中国特色社会主义创新实践的法制体现,是中国特色社会主义兴旺发达的法制保障。它的形成,是中国社会主义民主法制建设的一个重要里程碑,体现了改革开放和社会主义现代化建设的伟大成果,具有重大的现实意义和深远的历史意义。蚆羀螂一、中国特色社会主义法律体系的形成艿螅蒃中国特色社会主义法律体系是在中国共产党领导下,适应中国特色社会主义建设事业的历史进",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.taodocs.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "中华人民共和国 宪法 发展历程 政府白皮书 现代化"
+        },
+        {
+          "title": "中华人民共和国成立70年来宪法的发展历程-学术点评",
+          "url": "https://www.xueshu.com.cn/xdsmgy/201935/43867311.html",
+          "snippet": "摘要: 宪法是国家的根本法,是治国安邦的总章程,是全面依法治国的总依据。中华人民共和国成立70年以来我国宪法的发展历史,其实就是党领导人民治理国家,建设中国特色社会主义的奋斗史。中华人民共和国成立以来,我国共颁布了四部宪法。我国现行宪法是1982年12月4日颁布的。截至目前,随着我国经济社会的发展,全国人大对我国的现行宪法共作出五次修正,共通过五个宪法修正案。通过对中华人民共和国成立以来我国颁布的四部宪法进行详细阐述,进而对我国宪法的发展历程进行全面、深层次的解读分析。 分类: 期刊 > 自然科学与工程技术 > 工程科技I > 综合科技A类综合 收录: 知网收录(中) 维普收录(中) 万方收录(中) 国家图书馆馆藏 上海图书馆馆藏 关键词: 中华人民共和国 70年 宪法 发展历程",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.xueshu.com.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "中华人民共和国 宪法 发展历程 政府白皮书 现代化"
+        },
+        {
+          "title": "中国宪法的发展",
+          "url": "https://m.renrendoc.com/paper/264147475.html",
+          "snippet": "上传人:学*** IP属地:安徽 上传时间:2023-05-12 格式:PPT 页数:7 大小:2.75MB 积分:8\n第1页 / 共7页\n第2页 / 共7页\n第3页 / 共7页\n第4页 / 共7页\n第5页 / 共7页\n文档描述\n《法学基础》课程地址:浙江省杭州市下沙高教园区二号大街邮政编码:310018学习内容Learningcontent02中国宪法的风雨历程01宪法的产生和发展8-1中国宪法的发展一、宪法的发展历程人类社会的发展是宪法产生和发展的基础\n二、中国宪法的风雨历程拨乱返正,中国特色社会主义宪法诞生1982年文革后期两部宪法1978年1975年1946年《中华民国宪法》(伪)1931年《中华民国训政时期约法》(伪)8月清王朝宣布“预备仿行立宪”,9月颁布《钦定宪法大纲》。1906年戊戌变法揭开了中国近代宪政运动的序幕1895年第一部社会主义宪法1954年1949年临时宪法性文件《共同纲领》历经1988、1993、1999、2004四次修正中国现行宪法:中华人民共和国全国人民代表大会公告(五届五次)\n《中华人民共和国宪法》已由中华人民共和国第五届全国人民代表大会第五次会议于1982年12月4日通过,现予公布施行。\n中华人民共和国第五届全国人民代表大会\n第五次会议主席团\n1982年12月4日于北京\n中国现行宪法的主要内容序言部分第一章:总纲(国家基本制度)\n国体、政体、经济、文化、军事、司法基本制度\n民主区域自治、特别行政区制度第二章:公民基本权利和义务第三章:国家机构第一节全国人民代表大会第二节中华人民共和国主席第三节国务院第四节中央军事委员会第五节地方各级人民代表大会和地方各级人民政府第六节民族自治地方的自治机关第七节人民法院和人民检察院第四章:国旗国徽国歌首都ThankYou地址:浙江省杭州市下沙高教园区二号大街邮政编码:310018",
+          "score": null,
+          "source": "bocha",
+          "domain": "m.renrendoc.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "中华人民共和国 宪法 发展历程 政府白皮书 现代化"
+        },
+        {
+          "title": "中华人民共和国宪法",
+          "url": "https://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/flfg/201702/t20170214_3990176.html",
+          "snippet": "目  录\n序 言\n第一章 总   纲\n第二章 公民的基本权利和义务\n第三章 国家机构\n第一节 全国人民代表大会\n第二节 中华人民共和国主席\n第三节 国务院\n第四节 中央军事委员会\n第五节 地方各级人民代表大会和地方各级人民政府\n第六节 民族自治地方的自治机关\n第七节 人民法院和人民检察院\n第四章 国旗、国歌、国徽、首都\n序    言\n  中国是世界上历史最悠久的国家之一。中国各族人民共同创造了光辉灿烂的文化,具有光荣的革命传统。\n  一八四○年以后,封建的中国逐渐变成半殖民地、半封建的国家。中国人民为国家独立、民族解放和民主自由进行了前仆后继的英勇奋斗。\n  二十世纪,中国发生了翻天覆地的伟大历史变革。\n  一九一一年孙中山先生领导的辛亥革命,废除了封建帝制,创立了中华民国。但是,中国人民反对帝国主义和封建主义的历史任务还没有完成。\n  一九四九年,以毛泽东主席为领袖的中国共产党领导中国各族人民,在经历了长期的艰难曲折的武装斗争和其他形式的斗争以后,终于推翻了帝国主义、封建主义和官僚资本主义的统治,取得了新民主主义革命的伟大胜利,建立了中华人民共和国。从此,中国人民掌握了国家的权力,成为国家的主人。\n  中华人民共和国成立以后,我国社会逐步实现了由新民主主义到社会主义的过渡。生产资料私有制的社会主义改造已经完成,人剥削人的制度已经消灭,社会主义制度已经确立。工人阶级领导的、以工农联盟为基础的人民民主专政,实质上即无产阶级专政,得到巩固和发展。中国人民和中国人民解放军战胜了帝国主义、霸权主义的侵略、破坏和武装挑衅,维护了国家的独立和安全,增强了国防。经济建设取得了重大的成就,独立的、比较完整的社会主义工业体系已经基本形成,农业生产显著提高。教育、科学、文化等事业有了很大的发展,社会主义思想教育取得了明显的成效。广大人民的生活有了较大的改善。\n  中国新民主主义革命的胜利和社会",
+          "score": null,
+          "source": "bocha",
+          "domain": "jyt.hunan.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4533,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.4533,
+          "subQuery": "中华人民共和国 宪法 发展历程 政府白皮书 现代化"
+        },
+        {
+          "title": "中华人民共和国宪法",
+          "url": "https://www.nwccw.gov.cn/2018/03/22/99338705.html",
+          "snippet": "2018-03-22 来源:光明日报 目录 序言 第一章总纲 第二章公民的基本权利和义务 第三章国家机构 第一节全国人民代表大会 第二节中华人民共和国主席 第三节国务院 第四节中央军事委员会 第五节地方各级人民代表大会和地方 各级人民政府 第六节民族自治地方的自治机关 第七节监察委员会 第八节人民法院和人民检察院 第四章国旗、国歌、国徽、首都 序言 中国是世界上历史最悠久的国家之一。中国各族人民共同创造了光辉灿烂的文化,具有光荣的革命传统。 一八四年以后,封建的中国逐渐变成半殖民地、半封建的国家。中国人民为国家独立、民族解放和民主自由进行了前仆后继的英勇奋斗。 二十世纪,中国发生了翻天覆地的伟大历史变革。 一九一一年孙中山先生领导的辛亥革命,废除了封建帝制,创立了中华民国。但是,中国人民反对帝国主义和封建主义的历史任务还没有完成。 一九四九年,以毛泽东主席为领袖的中国共产党领导中国各族人民,在经历了长期的艰难曲折的武装斗争和其他形式的斗争以后,终于推翻了帝国主义、封建主义和官僚资本主义的统治,取得了新民主主义革命的伟大胜利,建立了中华人民共和国。从此,中国人民掌握了国家的权力,成为国家的主人。 中华人民共和国成立以后,我国社会逐步实现了由新民主主义到社会主义的过渡。生产资料私有制的社会主义改造已经完成,人剥削人的制度已经消灭,社会主义制度已经确立。工人阶级领导的、以工农联盟为基础的人民民主专政,实质上即无产阶级专政,得到巩固和发展。中国人民和中国人民解放军战胜了帝国主义、霸权主义的侵略、破坏和武装挑衅,维护了国家的独立和安全,增强了国防。经济建设取得了重大的成就,独立的、比较完整的社会主义工业体系已经基本形成,农业生产显著提高。教育、科学、文化等事业有了很大的发展,社会主义思想教育取得了明显的成效。广大人民的生活有了较大的改善。 中国新民主主义革命的胜利和社会主义事",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.nwccw.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4533,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.4533,
+          "subQuery": "中华人民共和国 宪法 发展历程 政府白皮书 现代化"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "中国共产党 二十届三中全会 决定 全文 新华社",
+      "researchGoal": "制度改革与2026前政策主线",
+      "category": "general",
+      "intentTokens": [
+        "中国共产党",
+        "二十届三中全会",
+        "决定",
+        "全文",
+        "新华社",
+        "制度改革与2026前政策主线"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "中国共产党 二十届三中全会 决定 全文 新华社"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0.25,
+        "maxDomainRatio": 0.25,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "二十届三中全会《决定》全文PPT课件二十届三中全会公报划重点速读 - 道客巴巴",
+          "url": "https://www.doc88.com/p-10629844128353.html",
+          "snippet": "图案背景 纯色背景 下载 打印 视图 标记 批注 批注本地保存成功,开通会员云端永久保存 去开通 粉丝量:103 博观而约取,厚积而薄发 求助此文档 相关 目录 笔记 书签 暂无目录 点击鼠标右键菜单,创建目录 暂无笔记 选择文本,点击鼠标右键菜单,添加笔记 暂无书签 在左侧文档中,点击鼠标右键,添加书签 二十届三中全会《决定》全文PPT课件二十届三中全会公报划重点速读 下载积分: 0 内容提示: 关于进一步全面深化改革 推进中国式现代化的决定2024年7月18日中国共产党第二十届中央委员会第三次全体会议通过中共中央 文档格式:PPTX | 页数:143 | 浏览次数:184 | 关于进一步全面深化改革 推进中国式现代化的决定2024年7月18日中国共产党第二十届中央委员会第三次全体会议通过中共中央",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "中国共产党 二十届三中全会 决定 全文 新华社"
+        },
+        {
+          "title": "党的二十届三中全会公报一图读懂_侵权_新华社_版权",
+          "url": "https://www.sohu.com/a/794586011_121106822",
+          "snippet": "公报全文 中国共产党第二十届中央委员会第三次全体会议公报 信息来源:新华社 版权归原创所有,如有侵权请及时联系删除",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.sohu.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "中国共产党 二十届三中全会 决定 全文 新华社"
+        },
+        {
+          "title": "(转自中国共产党新闻网)一图全解二十届三中全会《决定》-三峡大学科技学院",
+          "url": "https://kjxy.ctgu.edu.cn/info/1102/125811.htm",
+          "snippet": "7月15日至18日,党的二十届三中全会在北京举行。全会审议通过了《中共中央关于进一步全面深化改革、推进中国式现代化的决定》。 《决定》全文有哪些要点?一图全解。",
+          "score": null,
+          "source": "bocha",
+          "domain": "kjxy.ctgu.edu.cn",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "中国共产党 二十届三中全会 决定 全文 新华社"
+        },
+        {
+          "title": "一图全解二十届三中全会《决定》",
+          "url": "https://www.sastind.gov.cn/n10086200/n10086361/n10584723/n10584706/c10587477/content.html",
+          "snippet": "一图全解二十届三中全会《决定》\n来源:\n央视新闻\n时间:2024-08-23\n7月15日至18日,党的二十届三中全会在北京举行。全会审议通过了《中共中央关于进一步全面深化改革、推进中国式现代化的决定》。\n《决定》全文有哪些要点?一图全解↓↓↓",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.sastind.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "中国共产党 二十届三中全会 决定 全文 新华社"
+        },
+        {
+          "title": "一图全解二十届三中全会《决定》",
+          "url": "https://www.gzzzb.gov.cn/ztzl/xxgcddesjszqhjs/20240919/20240919_859488.shtml",
+          "snippet": "7月15日至18日,党的二十届三中全会在北京举行。全会审议通过了《中共中央关于进一步全面深化改革、推进中国式现代化的决定》。\n《决定》全文有哪些要点?一图全解。",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.gzzzb.gov.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.62,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.62,
+          "subQuery": "中国共产党 二十届三中全会 决定 全文 新华社"
+        },
+        {
+          "title": " 二十届三中全会全面解读《决定》全面解读 - 道客巴巴 ",
+          "url": "https://www.doc88.com/p-78243833184493.html",
+          "snippet": "汇报人: 汇报时间:2 0 2 4 年7月18日中国共产党第二十届中央委员会第 三次全体会议通过中 共中央发布2025/1/5",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "中国共产党 二十届三中全会 决定 全文 新华社"
+        },
+        {
+          "title": "二十届三中全会决定全文公布",
+          "url": "https://www.chu.edu.cn/szb/2024/1219/c4544a189478/page.htm",
+          "snippet": "https://www.crntt.com/crn-webapp/touch/detail.jsp?coluid=7&kindid=0&docid=106957816",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.chu.edu.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "中国共产党 二十届三中全会 决定 全文 新华社"
+        },
+        {
+          "title": "一图全解二十届三中全会《决定》 - 学习贯彻党的二十届三中全会精神 - 宁德文明网",
+          "url": "http://ndwm.fjsen.com/2024-07/22/content_31766588.htm",
+          "snippet": "一图全解二十届三中全会《决定》\n2024-07-22\n11:15:00\n来源:央视新闻\n责任编辑:陈玲汇\n7月15日至18日,党的二十届三中全会在北京举行。全会审议通过了《中共中央关于进一步全面深化改革、推进中国式现代化的决定》。《决定》全文有哪些要点?一图全解↓↓↓\n[1]\n[2]\n[3]\n[...]\n[10]\n下一页",
+          "score": null,
+          "source": "bocha",
+          "domain": "ndwm.fjsen.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "中国共产党 二十届三中全会 决定 全文 新华社"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "国家统计局 中国 GDP 1978 2025 数据",
+      "researchGoal": "改革开放长期增长证据",
+      "category": "general",
+      "intentTokens": [
+        "国家统计局",
+        "gdp",
+        "改革开放长期增长证据"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "国家统计局 中国 GDP 1978 2025 数据"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0.125,
+        "maxDomainRatio": 0.25,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "1978—2005年中国历年的GNP和GDP_国内财经_财经纵横_新浪网",
+          "url": "https://finance.sina.com.cn/g/20060306/18272395109.shtml",
+          "snippet": "为保持GDP数据的历史可比性,国家统计局根据2005年12月最新经济普查数据,对1993〜2004年的GDP历史数据进行了修订。《小康》独家推出1978〜2005年中国GNP和GDP的增长对比表。 年份 GNP (亿元) 比上年增长 % GDP (亿元) 比上年增长 % 修订后 GDP (亿元) 修订后 GDP 增长率 % 说明 1978 3588.1 11.7 3624.1 11.7 人均 GDP190 美元 1979 3998.1 7.6 4038.2 7.6 1980 4470.0 7.9 4517.8 7.8 1981 4773.0 4.4 4862.4 5.2 1982 5193.0 8.8 5294.7 9.1 1983 5809.0 10.4 5934.5 10.9 1984 6962.0 14.7 7171.0 15.2 1985 8557.6 12.8 8964.4 13.5 1986 9696.3 8.1 10202.2 8.8 1987 11301.0 10.9 11962.5 11.6 1988 14068.2 11.3 14928.3 11.3 1989 15993.3 4.4 16909.2 4.1 1990 17695.3 4.1 18547.9 3.8 1991 20236.3 8.2 21617.8 9.2 1992 24036.2 13.0 26638.1 14.2 1993 34634.4 13.5 14.0 1994 46759.4 12.6 13.1 1995 58478.1 10.5 10.9 1996 67884.6 9.6 10.0 1997 74462.6 8.8 9.3 1998 78345.2 7.8 7.8 1999 82067.5 7.1 7.6 2000 89468.1 8.0 8.4 GDP 超 1 万亿美元 2",
+          "score": null,
+          "source": "bocha",
+          "domain": "finance.sina.com.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "国家统计局 中国 GDP 1978 2025 数据"
+        },
+        {
+          "title": "1978—2005年中国历年的GNP和GDP_【财经】_品牌总网",
+          "url": "http://news.ppzw.com/article_show_36385.html",
+          "snippet": "为保持GDP数据的历史可比性,国家统计局根据2005年12月最新经济普查数据,对1993〜2004年的GDP历史数据进行了修订。《小康》独家推出1978〜2005年中国GNP和GDP的增长对比表。 年份 GNP (亿元) 比上年增长 % GDP (亿元) 比上年增长 % 修订后 GDP (亿元) 修订后 GDP 增长率 % 说明 1978 3588.1 11.7 3624.1 11.7 人均 GDP190 美元 1979 3998.1 7.6 4038.2 7.6 1980 4470.0 7.9 4517.8 7.8 1981 4773.0 4.4 4862.4 5.2 1982 5193.0 8.8 5294.7 9.1 1983 5809.0 10.4 5934.5 10.9 1984 6962.0 14.7 7171.0 15.2 1985 8557.6 12.8 8964.4 13.5 1986 9696.3 8.1 10202.2 8.8 1987 11301.0 10.9 11962.5 11.6 1988 14068.2 11.3 14928.3 11.3 1989 15993.3 4.4 16909.2 4.1 1990 17695.3 4.1 18547.9 3.8 1991 20236.3 8.2 21617.8 9.2 1992 24036.2 13.0 26638.1 14.2 1993 34634.4 13.5 14.0 1994 46759.4 12.6 13.1 1995 58478.1 10.5 10.9 1996 67884.6 9.6 10.0 1997 74462.6 8.8 9.3 1998 78345.2 7.8 7.8 1999 82067.5 7.1 7.6 2000 89468.1 8.0 8.4 GDP 超 1 万亿美元 2",
+          "score": null,
+          "source": "bocha",
+          "domain": "news.ppzw.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "国家统计局 中国 GDP 1978 2025 数据"
+        },
+        {
+          "title": "2025年中国GDP公布!",
+          "url": "https://c.m.163.com/news/a/KJKLSQSS0530SFP3.html",
+          "snippet": "国家统计局1月19日发布数据,初步核算,2025年中国国内生产总值(GDP)达到1401879亿元,按不变价格计算,比上年增长5.0%。China's\ngross\ndomestic\nproduct\nexpanded\nby\n5\npercent\nto\nreach\n140.19\ntrillion\nyuan\nin\n2025,\nthe\nNational\nBureau\nof\nStatistics\nsaid\non\nMonday.面对国内外经济环境的复杂变化,国民经济运行顶压前行、向新向优,高质量发展取得新成效,经济社会发展主要目标任务圆满实现,“十四五”胜利收官。“十四五”期间,中国经济总量连续跨越110万亿元、120万亿元、130万亿元、140万亿元关口。来源:人民日报\n新华社\n中国日报网",
+          "score": null,
+          "source": "bocha",
+          "domain": "c.m.163.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "国家统计局 中国 GDP 1978 2025 数据"
+        },
+        {
+          "title": "中国GDP指数(1978年=100)",
+          "url": "https://m.gotohui.com/gdp/show-261988",
+          "snippet": "单位:% \n折线图 条形图\n 保存图片\n拖动时间范围: 1978  -  2023\n中国GDP指数(1978年=100) 数据如下: 下载数据 未来预测数据\n序号\n时间(年)\n数据(单位:%)\n1 2023 点击查看\n2 2022 点击查看\n3 2021 点击查看\n4 2020 点击查看\n5 2019 点击查看\n6 2018 点击查看\n7 2017 3486.90\n8 2016 3262.10\n9 2015 3055.10\n10 2014 2855.80\n11 2013 2657.50\n12 2012 2465.70\n13 2011 2286.10\n14 2010 2088.50\n15 2009 1888.40\n16 2008 1726.10\n17 2007 1573.90\n18 2006 1378.80\n19 2005 1223.70\n20 2004 1097.90\n21 2003 996.90\n22 2002 905.30\n23 2001 828.70\n24 2000 765.10\n25 1999 704.60\n26 1998 654.00\n27 1997 606.00\n28 1996 554.50\n29 1995 504.20\n30 1994 454.10\n31 1993 401.60\n32 1992 352.50\n33 1991 308.40\n34 1990 282.00\n35 1989 271.30\n36 1988 260.40\n37 1987 234.10\n38 1986 209.70\n39 1985 192.50\n40 1984 169.70\n41 1983 147.30\n42 1982 133.00\n43 1981 122.00\n44 1980 116.00\n45 1979 107.60\n46 1978 100.00\n元/人\n中国GDP增长拉动:货物和服务净",
+          "score": null,
+          "source": "bocha",
+          "domain": "m.gotohui.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "国家统计局 中国 GDP 1978 2025 数据"
+        },
+        {
+          "title": "中国历年GDP数据(1978-2017)-20230630144513.docx-原创力文档",
+          "url": "https://max.book118.com/html/2023/0630/6144002135005153.shtm",
+          "snippet": "中国历年GDP数据(1978-2017)中国历年GDP数据(1978-2017)1978年,中国的GDP为3645.2亿元,随着改革开放的推进,中国的经济开始腾飞。1979年和1980年,GDP分别增长了7.6%和7.8%。1981年,GDP增长了5.3%,1982年增长了9.0%,1983年增长了10.9%。1984年,GDP增长率达到了15.2%,1985年增长率为13.5%。",
+          "score": null,
+          "source": "bocha",
+          "domain": "max.book118.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "国家统计局 中国 GDP 1978 2025 数据"
+        },
+        {
+          "title": " 中国GDP数据(1979年至2009年) - 道客巴巴 ",
+          "url": "https://www.doc88.com/p-9867877530566.html",
+          "snippet": "中国 1978 至 2009 年 GDP 数据 年份 1978 1979 1980 1981 1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 ...",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "国家统计局 中国 GDP 1978 2025 数据"
+        },
+        {
+          "title": "中国历年GDP增长数据统计 - 道客巴巴",
+          "url": "https://www.doc88.com/p-098900187984.html",
+          "snippet": "下载积分: 80 内容提示: 中国历年 GDP 增长数据统计(1949-2008) (1977—2008) 年国内生产总值(GDP)的增长率: 1977 10.7% 1978 11.7% 1979 7.6% 1980 7.8% 1981 5.2% 1982 9.1% 1983 10.9% 1984 15.2% 1985 13.5% 1986 8.8% 1987 11.6% 1988 11.3% 1989 4.1% 1990 3.8% 1991 9.2% 1992 14.2% 1993 13.5% 1994 12.6% 1995 10.5% 1996 9.6% 1997 8.8% 1998 7.8% 1999 7.1% 2000 8.0% 2001 7.5% 文档格式:DOC | 页数:8 | 浏览次数:848 | 中国历年 GDP 增长数据统计(1949-2008) (1977—2008) 年国内生产总值(GDP)的增长率: 1977 10.7% 1978 11.7% 1979 7.6% 1980 7.8% 1981 5.2% 1982 9.1% 1983 10.9% 1984 15.2% 1985 13.5% 1986 8.8% 1987 11.6% 1988 11.3% 1989 4.1% 1990 3.8% 1991 9.2% 1992 14.2% 1993 13.5% 1994 12.6% 1995 10.5% 1996 9.6% 1997 8.8% 1998 7.8% 1999 7.1% 2000 8.0% 2001 7.5%",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "国家统计局 中国 GDP 1978 2025 数据"
+        },
+        {
+          "title": "(完整版)中国历年GDP数据(1978-2017)",
+          "url": "https://m.renrendoc.com/paper/281026832.html",
+          "snippet": "上传人:日*** IP属地:广东 上传时间:2023-07-07 格式:DOCX 页数:2 大小:36.50KB 积分:15\n文档描述\n(完整版)中国历年GDP数据(1978-2017)\n中国历年GDP数据(1978-2017)1978年,中国的GDP为3645.2亿元,随着改革开放的推进,中国的经济开始腾飞。1979年和1980年,GDP分别增长了7.6%和7.8%。1981年,GDP增长了5.3%,1982年增长了9.0%,1983年增长了10.9%。1984年,GDP增长率达到了15.2%,1985年增长率为13.5%。1986年和1987年,GDP增长率分别为8.9%和11.6%。1988年,GDP增长率为11.3%。1989年和1990年,GDP增长率分别为4.1%和3.8%。1991年至1993年,GDP增长率分别为9.2%、14.2%和14.0%。1994年至1996年,GDP增长率分别为13.1%、10.9%和10.0%。1997年至1999年,GDP增长率分别为9.3%、7.8%和7.6%。2000年至2002年,GDP增长率分别为8.4%、8.3%和9.1%。2003年至2005年,GDP增长率分别为10.0%、10.1%和10.2%。2006年至2008年,GDP增长率分别为11.6%、11.9%和9.0%。2009年和2010年,GDP增长率分别为9.1%和10.3%。2011年至2013年,GDP增长率分别为9.2%、7.8%和7.7%。2014年至2016年,GDP增长率分别为7.4%、6.9%和6.7%。2017年,GDP增长率为6.8%。从1978年到2017年,中国的人均GDP从381元增长到了60989元,经济发展取得了巨大的成就。通货膨胀率方面,1978年为6.0%,而2017年为2.4%。Sorry,thereisnoarticlep",
+          "score": null,
+          "source": "bocha",
+          "domain": "m.renrendoc.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "国家统计局 中国 GDP 1978 2025 数据"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "UNDP China Human Development Report",
+      "researchGoal": "社会发展和人类发展指标",
+      "category": "general",
+      "intentTokens": [
+        "undp",
+        "human",
+        "development",
+        "社会发展和人类发展指标"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "UNDP China Human Development Report"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.25,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": " 《联合国开发计划署中国人类发展报告》UNDP China National Human Development Report 2013 EN 1 - 道客巴巴 ",
+          "url": "https://www.doc88.com/p-3405046018362.html",
+          "snippet": "粉丝量:14 该文档贡献者很忙,什么也没留下。 下载此文档 相关 目录 笔记 书签 暂无目录 点击鼠标右键菜单,创建目录 暂无笔记 选择文本,点击鼠标右键菜单,添加笔记 暂无书签 在左侧文档中,点击鼠标右键,添加书签 下载积分: 1500 内容提示: China NationalHuman Development Report 2013Sustainable and Liveable Cities:Toward Ecological CivilizationUNDP fosters human development to empower women and men to build better lives in China. As the UN’s development network, UNDP draws on a world of experiences to assist China in developing its own solutions to the country’s development challenges. Through partnerships and innovation, UNDP works to achieve the rule of law, promoting environmental sustainability, and fighting HIV/AIDS.For copies or infor... 文档格式:PDF | 页数:100 | 浏览次数:21 | China NationalHuman Development Report 2013Sustainable and Liveable Cities:Toward Ecological CivilizationUNDP fosters human develop",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "UNDP China Human Development Report"
+        },
+        {
+          "title": "China has \"high level of human development\": UNDP- Xinhua  English.news.cn",
+          "url": "http://www.xinhuanet.com/english/2016-08/22/c_135625112.htm",
+          "snippet": "Services | Database | Markets | Weather | Site Index | RSS | Feedback BEIJING, Aug. 22 (Xinhua) -- China joined the group of countries with a high level of human development, according to a report released by the United Nations Development Program (UNDP) Monday. The China National Human Development Report 2016, which was initiated two years ago, shows that of the 47 countries classified as having a low level of human development in 1990, China is the only one that has now achieved a high level. China's Human Development Index (HDI) reached 0.727 in 2014, ranking 90th among 188 countries and regions, the report said. The report, which measures social and economic development since the HDI was adopted by the UNDP in 1990, is based upon three indicators: income, health and education. Accordin",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.xinhuanet.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "UNDP China Human Development Report"
+        },
+        {
+          "title": " 《联合国开发计划署中国人类发展报告》UNDP China National Human Development Report 2014 CH 3 - 道客巴巴 ",
+          "url": "https://www.doc88.com/p-4384839826589.html",
+          "snippet": "粉丝量:14 该文档贡献者很忙,什么也没留下。 下载此文档 相关 目录 笔记 书签 相关文档 暂无目录 点击鼠标右键菜单,创建目录 暂无笔记 选择文本,点击鼠标右键菜单,添加笔记 暂无书签 在左侧文档中,点击鼠标右键,添加书签 下载积分: 1500 内容提示: ———. 1989. “Convention on the Rights of the Child.” GA res. 44/25, an49) at 167, U.N. Doc. A/44/49 (1989). www.un.org/documents/ga/res/44/a44r025.htm. Accessed 20 March 2014.———. 1995. “Report of the Fourth World Conference on Women.” 4–15 September, Beijing. www.un.org/ womenwatch/daw/beijing/pdf/Beijing%20full%20 report%20E.pdf. Accessed 20 March 2014.———. 2000. “United Nations Millennium Declaration.” www.un.org/millennium/declaration/ares552e.49) at 167, U.N. Doc. A/44/49 (1989). www.un.org/documents/ga/res/44/a44r025.htm. Accessed 20 March 2014.———. 1995. “Report of the Fourth World Conference on Women.” 4–15 September, Beijing. www.un.or.pdf Accessed 20 M",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.doc88.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "UNDP China Human Development Report"
+        },
+        {
+          "title": "Unprecedented Pace of Urbanization Presents Challenges And Opportunities to China, says 2013 National Human Development Report - PR Newswire",
+          "url": "http://www.prnasia.com/story/84998-0.shtml",
+          "snippet": "--Sustainable and Liveable Cities: Toward Ecological Civilization BEIJING, Aug. 28, 2013 /PRNewswire/ -- China's accelerating urbanisation is approaching a critical stage, and how this is managed will have wide ramifications for the outcomes of many of China’s present development challenges, according to the United Nations Development Programme (UNDP) in China's 2013 National Human Development Report (NHDR), launched today in Beijing. \"The battle against climate change, the fight against inequalities, and the response to a rapidly ageing population - to mention a few - will depend on measures taken within the context of China’s burgeoning cities,\" argues the report, entitled Sustainable and Liveable Cities: Toward Ecological Civilisation. \"China is experiencing urbanisation at a speed and",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.prnasia.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "UNDP China Human Development Report"
+        },
+        {
+          "title": "UN Report Highlights China's Progress in Development -- china.org.cn",
+          "url": "http://www.china.org.cn/archive/2005-09/09/content_1141393.htm",
+          "snippet": "China now ranks 85th on the Human Development Index, comparedwith the 105th position it held in 1990.   This is revealed in the 2005 Human Development Report published worldwide by the UN Development Program (UNDP).   However, the report warns that China's economic advancement hasoutpaced social progress, meaning the country faces the challengeof ensuring that income growth is converted into sustained progressin non-income dimensions of human development.   The report also recognizes China's achievements in povertyrelief over the last 30 years, saying that if China'sachievements were not recorded, the world would have actuallyregressed in its progress toward poverty alleviation.   \"China has been the world's fastest growing economy over thepast two decades, with per capita incomes rising t",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.china.org.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "UNDP China Human Development Report"
+        },
+        {
+          "title": "Measurement of China's Human Development Index and Analysis of Its Influencing Factors from the Perspective of New Development Concept",
+          "url": "https://europepmc.org/article/PMC/PMC10078081",
+          "snippet": "Measurement of China's Human Development Index and Analysis of Its Influencing Factors from the Perspective of New Development Concept\nLiu Chengjun 1 , Tu Jingwen 1 , He Yong 1\nAuthor information\nAffiliations\n1. grid.254183.90000 0004 1800 3357School of Mathematics, Physics and Data Science, Chongqing University of Science and Technology, No. 20, University Town East Road, Shapingba District, Chongqing, 401331 China\nORCIDs linked to this article\nLiu Chengjun | 0000-0003-1248-2636\nSocial Indicators Research, 06 Apr 2023, 167:1-3\nhttps://doi.org/10.1007/s11205-023-03105-w\nPMCID: PMC10078081\nIntroduction\nIn its 1990 Human Development Report, UNDP points out that the goal of human development is to create an enabling environment for people to live long, healthy and creative lives. In",
+          "score": null,
+          "source": "bocha",
+          "domain": "europepmc.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "UNDP China Human Development Report"
+        },
+        {
+          "title": "Memorandum of Understanding Concluded between UNDP and China Institute for Development Planning (CIDP) at Tsinghua University-School of Public Policy and Management of Tsinghua University",
+          "url": "https://www.sppm.tsinghua.edu.cn/english/info/1032/1592.htm",
+          "snippet": "On\nFebruary\n28,\n2018,\nthe\nUnited\nNations\nDevelopment\nProgram\n(UNDP)\nsigned\ntwo\nMemorandums\nof\nUnderstanding\n(MOUs),\nthat\nis,\none\nbetween\nthe\nUNDP\nand\nthe\nState\nInformation\nCenter\nand\nthe\nother\nbetween\nthe\nUNDP\nand\nthe\nChina\nInstitute\nfor\nDevelopment\nPlanning\n(CIDP)\nat\nTsinghua\nUniversity.\nThe\ntwo\nMOUs\nare\naimed\nat\nstrengthening\nthe\nresearch\ncapacity\nfor\nthe\nChina\nNational\nHuman\nDevelopment\nReport\n(NHDR),\na\nspecial\nedition\nthat\nmarks\nthe\n40th\nanniversary\nof\nthe\nopening\nup\nand\nreform\nand\nthe\n20th\nanniversary\nof\nhuman\ndevelopment\nreport\nlocalization\nin\nChina.\nThis\nreport\nwill\nbe\npublished\nin\nDecember\n2018.\nNicholas\nRosellini,\nUN\nResident\nCoordinator\nand\nUNDP\nResident\nRepresentative\nfor\nChina;\nXue\nLan,\nDean\nof\nSchool\nof\nPublic\nPolicy\nand\nManagement\n(SPPM),\nTsinghua\nUniversity;\nand\nCheng\nXiaob",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.sppm.tsinghua.edu.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "UNDP China Human Development Report"
+        },
+        {
+          "title": "国連、「2016年中国人間開発報告書」を発表 「中国は人間開発高水準国の仲間入り」--人民網日本語版--人民日報",
+          "url": "http://j.people.com.cn/n3/2016/0824/c94475-9104741.html",
+          "snippet": "国連開発計画(UNDP)が22日に発表した「2016年中国人間開発報告書(China\nNational\nHuman\nDevelopment\nReport\n2016)」によると、中国の人々の発展においてここ数年で目覚ましい進歩を遂げ、すでに人間開発高水準国の仲間入りを果たしたという。新華社が報じた。\n報告書によると、2014年、中国の人間開発指数は0.727で、188カ国・地域中第90位と、すでに人間開発高水準国の一員となった。1990年時点で人間開発レベルが低水準だった47カ国のうち、中国は唯一、高水準国へと発展した国となった。\n報告書では、人間開発指数に基づき、所得・保健・教育という人間開発の3つの指標を通して、中国の経済社会の発展状況に対する系統立った分析と評価が行われた。\nまた、報告書では、経済のスピード成長は、中国の人々の発展・進歩に極めて需要な役割を果たしたとの見解が示された。1980年から2010年までの30年間、中国の人々の所得伸び幅は世界トップで、人間開発指数の上昇に対する経済成長の寄与率は56.26%に達した。うち1980年から1990年の寄与率は65.53%に上った。\nこのほか、報告書では、社会政策の探求と革新分野で中国が発揮したプラスの作用について肯定的な評価を下した。その作用とは、例えば、中国政府が各種政策や措置を講じ、各人が住む土地に応じた施策を打ち、著しい貧困削減効果が得られたことだ。さらに、数年前から推し進めている、ターゲットを絞った貧困扶助政策と特色ある農村貧困扶助政策は、その的を絞った的確なやり方が功を奏し、多面的な貧困削減効果が生まれた。\n同報告書は、UNDP駐中国代表処と国務院発展研究センターによる2年間に及ぶ編纂作業を経て完成した。(編集KM)\n「人民網日本語版」2016年8月24日",
+          "score": null,
+          "source": "bocha",
+          "domain": "j.people.com.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.75,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.75,
+          "subQuery": "UNDP China Human Development Report"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024",
+      "researchGoal": "红海危机对航运影响",
+      "category": "general",
+      "intentTokens": [
+        "unctad",
+        "review",
+        "maritime",
+        "transport",
+        "red",
+        "sea",
+        "suez",
+        "disruptions",
+        "红海危机对航运影响"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.125,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "Maritime trade navigating troubled waters: UNCTAD - The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/maritime-trade-navigating-troubled-waters-unctad/article67929123.ece",
+          "snippet": "SENSEX 81,748.57 NIFTY 24,668.25 CRUDEOIL 6,027.00 GOLD 77,076.00 SILVER 91,219.00 SENSEX 81,748.57 NIFTY 24,668.25 NIFTY 24,668.25 CRUDEOIL 6,027.00 CRUDEOIL 6,027.00 GOLD 77,076.00 Impact to global trade of disruption of shipping routes in the Red Sea, Black Sea and Panama Canal Comments Share READ LATER For the first time, the world is facing simultaneous disruptions in two major global maritime trade waterways - Suez and Panama canals | Photo Credit: thitivong Ship transits through the Suez and Panama canals are down by 40 per cent compared with their peaks. In January, 1,338 ships passed through the Suez Canal from a peak of 2,318 ships in May 2023. the number of ships transiting through the Panama canal dropped to 676 in January 2024 versus a peak of 1,321 in January 2021. For the fi",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.thehindubusinessline.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024"
+        },
+        {
+          "title": "Review of Maritime Transport  UN Trade and Development (UNCTAD)",
+          "url": "http://www.unctad.org/en/Pages/Publications/Review-of-Maritime-Transport-(Series).aspx",
+          "snippet": "Toggle navigation UNCTAD at a Glance Review of Maritime Transport 2024 (Overview) English Français Español العربية 简体中文 Русский Review of Maritime Transport 2024 Navigating maritime chokepoints",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.unctad.org",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024"
+        },
+        {
+          "title": "2024年海运评述报告",
+          "url": "https://www.fxbaogao.com/detail/4569199",
+          "snippet": "Review of Maritime Transport 2024: Navigating Maritime Chokepoints\nForeword\nThe Review of Maritime Transport 2024, prepared by the United Nations Conference on Trade and Development (UNCTAD), provides an in-depth analysis of global maritime trade. This report covers data and events from January 2023 to July 2024. It aims to foster transparency in maritime markets and analyze relevant developments.\nAbbreviations\nNot provided explicitly but typically includes common maritime abbreviations such as M/T (metric ton), N/mile (nautical mile), and TEU (twenty-foot equivalent unit).\nChapter I: International Maritime Trade\nA. Maritime Trade Flows: The Big Picture\nModerate Volume Growth and Longer Distances in 2023 : The year saw moderate growth in maritime trade volumes, with longer distances travel",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.fxbaogao.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024"
+        },
+        {
+          "title": "Maritime Security Risks 2025: Escalating Threats in Key Maritime Fronts (Red Sea, Black Sea, Persian Gulf) - Container News",
+          "url": "https://container-news.com/maritime-security-risks-2025/",
+          "snippet": "Home CN Premium Articles Maritime Security Risks 2025: Escalating Threats in Key Maritime Fronts (Red Sea,... Suez Canal / Source: SCA Maritime security risks are shaped by a combination of geopolitical tensions, and the current situation indicates a trend of escalating threats. This makes it essential for shipping stakeholders to strengthen their vigilance and preparedness. The recent developments are highly alarming for the global maritime trade. This content is locked If you liked this post, please consider donating Previous article Port Houston receives US$25 million grant for hydrogen fueling station construction Next article Kalmar and Maputo Port Development Company strengthen partnership with major equipment order RELATED ARTICLES Mitsui O.S.K. Lines (MOL) announced that, following",
+          "score": null,
+          "source": "bocha",
+          "domain": "container-news.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024"
+        },
+        {
+          "title": "UNCTAD《红海等航线中断对全球贸易的影响》报告(英文)",
+          "url": "https://www.wells.org.cn/home/Literature/detail/id/4095.html",
+          "snippet": "——Navigating troubled waters: Impact to global trade of disruption of shipping routes in the Red Sea, Black Sea and Panama Canal 作者/编者:联合国贸易和发展会议(UNCTAD) 作者单位: 创作年代:2024 出处/来源:联合国贸易和发展会议(UNCTAD) 学科分类:国际经济与贸易 文献语种:英文 摘要 2024年2月22日,联合国贸易和发展会议(UNCTAD)发布最新报告指出,世界首次面临全球两大海上贸易航道同时中断的情况,这对通货膨胀以及粮食和能源安全产生了深远影响。自2023年11月以来,红海船只遭受的袭击不断升级,加剧了乌克兰战争对黑海造成的破坏,以及气候变化引发的干旱对巴拿马运河造成的破坏。UNCTAD预计,苏伊士运河的过境量与其峰值相比减少了42%,每周集装箱船过境量下降了67%。与此同时,巴拿马运河的总过境量也呈现急剧下降,与峰值相比下降了49%。UNCTAD指出,不确定性增加和避开苏伊士运河绕道好望角的做法,既有经济成本,也有环境成本,带来了额外的经济压力。 关键词: UNCTAD 航运 航线 贸易 海上贸易 红海 黑海 苏伊士运河 正文",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.wells.org.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024"
+        },
+        {
+          "title": "Transport maritime : importantes perturbations dues aux conflits géopolitiques et au changement climatique (CNUCED) | ONU Info",
+          "url": "https://news.un.org/fr/story/2024/10/1149951",
+          "snippet": "Selon\nl’ONU\nCommerce\net\nDéveloppement\n(CNUCED),\nl’économie\nmondiale,\nla\nsécurité\nalimentaire\net\nl’approvisionnement\nen\nénergie\nsont\nde\nplus\nen\nplus\nmenacés\npar\nles\nvulnérabilités\ndes\nprincipales\nroutes\nmaritimes.L’Étude\nsur\nles\ntransports\nmaritimes\n2024\nde\nla\nCNUCED\nrévèle\nque\nles\npassages\nmaritimes\ncritiques\n-\ntels\nque\nle\ncanal\nde\nPanama\n(reliant\nles\nocéans\nPacifique\net\nAtlantique),\nla\nmer\nRouge\net\nle\ncanal\nde\nSuez\n(reliant\nla\nmer\nMéditerranée\nà\nl’océan\nIndien\nvia\nla\npéninsule\narabique),\net\nla\nmer\nNoire\n(une\nplaque\ntournante\nimportante\npour\nles\nexportations\nde\ncéréales)\n-\nsont\nsoumis\nà\nde\nfortes\ntensions.Mais\nselon\nle\nrapport,\nle\ncommerce\nmaritime,\nqui\na\naugmenté\nde\n2,4%\nen\n2023\npour\natteindre\n12.292\nmillions\nde\ntonnes,\na\ncommencé\nà\nse\nredresser\naprès\nune\ncontraction\nen\n2022.\nIl\ndevrait\ne",
+          "score": null,
+          "source": "bocha",
+          "domain": "news.un.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024"
+        },
+        {
+          "title": "2022年海运回顾报告-195页 - 豆丁网",
+          "url": "https://www.docin.com/p-4579680259.html",
+          "snippet": "UNITEDNATIONSCONFERENCEONTRADEANDDEVELOPMENT UNCTAD UNITEDNATIONS REVIEWOFMARITIMETRANSPORT2022 ReviewofMaritimeTransport2022: unctad/rmt Email:rmt@unctad ForfurtherinformationonUNCTADwork ontradelogistics,pleasevisitunctad/ttl Toreadmoreandtosubscribeto theUNCTADTransportNewsletter, pleasevisit: unctad/transportnews 2022 REVIEW OFMARITIME TRANSPORT Navigating stormywaters UNITEDNATIONSCONFERENCEONTRADEANDDEVELOPMENT UNCTAD UNITEDNATIONS REVIEWOFMARITIMETRANSPORT2022 ReviewofMaritimeTransport2022: unctad/rmt Email:rmt@unctad ForfurtherinformationonUNCTADwork ontradelogistics,pleasevisitunctad/ttl Toreadmoreandtosubscribeto theUNCTADTransportNewsletter, pleasevisit: unctad/transportnews 2022 REVIEW OFMARITIME TRANSPORT Navigating stormywaters Geneva,2022 UNITEDNATIONSCONFERENCEONTRADEANDDEV",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.docin.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024"
+        },
+        {
+          "title": "世界银行:2024可怕的海峡:红海航运危机的深远影响报告(英文版).pdf - 外唐智库",
+          "url": "https://www.waitang.com/report/47291436.html",
+          "snippet": "文件列表: 世界银行:2024可怕的海峡:红海航运危机的深远影响报告(英文版).pdf 资源简介 > This is the first of a new series of notes analyzing recent economic and social developments and special issues in Fragile, Conflict,and Violence (FCV) situations in the MiddleEast and North Africa (MENA).1The Red Sea, a vital maritime artery channeling 30percent of global container traffic, is in the middle ofan escalating shipping crisis with far-reaching consequences—and the impact is intensifying. The conflict inthe Middle East that led to attacks on commercial vesselsin recent mon 加载中... 已阅读到文档的结尾了",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.waitang.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "UNCTAD Review of Maritime Transport Red Sea Suez disruptions 2024"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "IMF World Economic Outlook 2025 China growth forecast",
+      "researchGoal": "外部机构对中国增长评估",
+      "category": "financial",
+      "intentTokens": [
+        "imf",
+        "world",
+        "economic",
+        "outlook",
+        "growth",
+        "forecast",
+        "外部机构对中国增长评估"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "IMF World Economic Outlook 2025 China growth forecast",
+        "IMF World Economic Outlook 2025 China growth forecast site:tradingeconomics.com",
+        "IMF World Economic Outlook 2025 China growth forecast site:chemanalyst.com",
+        "IMF World Economic Outlook 2025 China growth forecast site:procurementresource.com"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0.5,
+        "maxDomainRatio": 0.25,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "IMF raises China's economic growth forecast_英语频道_央视网(cctv.com)",
+          "url": "https://english.cctv.com/2026/01/20/ARTINRRmW7VyrjFiTvZk7mGo260120.shtml",
+          "snippet": "The\nInternational\nMonetary\nFund\n(IMF)\nreleased\nits\nupdated\nWorld\nEconomic\nOutlook\non\nJanuary\n19,\n2026./\nIMFThe\nInternational\nMonetary\nFund\n(IMF)\nraised\nits\nforecast\nfor\nChina's\neconomic\ngrowth\nin\n2025\nand\n2026\nto\n5.0\nand\n4.5\npercent,\nrespectively,\nin\nits\nupdated\nWorld\nEconomic\nOutlook\non\nMonday.\nThis\nupward\nrevision\nreflects\nstronger\nactivity\nsupported\nby\nstimulus\nmeasures\nand\nadditional\ninvestment\nfinancing\nfrom\npolicy\nbanks,\nwhich\nhave\nhelped\nsustain\ndomestic\ndemand\nand\nbolster\nconfidence\namid\nexternal\npressures,\naccording\nto\nthe\noutlook.According\nto\nthe\nIMF,\nthe\nglobal\neconomy\nis\nexpected\nto\nremain\nrelatively\nresilient\ndespite\ntrade\ndisruptions\nand\ngeopolitical\nuncertainties.\nThe\nFund\nprojects\nglobal\ngrowth\nof\nabout\n3.3\npercent\nin\n2026,\nan\nupward\nadjustment\nof\n0.2\npercentage\npoints\nfro",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.cctv.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "IMF World Economic Outlook 2025 China growth forecast"
+        },
+        {
+          "title": "China economy to stay growing, IMF forecasts_news_english_QiluNet",
+          "url": "https://english.iqilu.com/news/news/2025/1015/5859319.shtml",
+          "snippet": "Pierre-Olivier\nGourinchas,\nIMF\neconomic\ncounselor\nand\ndirector\nof\nthe\nresearch\ndepartment,\nspeaks\nat\na\nmedia\nbriefing\non\nthe\nrelease\nof\nthe\nWorld\nEconomic\nOutlook\nat\nthe\nIMF\nheadquarters\nin\nWashington\non\nTuesday.\n[Photo\nby\nZhao\nHuanxin/\nChina\nDaily]The\nInternational\nMonetary\nFund\nhas\npredicted\nthat\nChina's\neconomy\nwill\ngrow\n4.8\npercent\nthis\nyear,\nup\n0.3\npercentage\npoints\nfrom\nwhat\nwas\nforecast\na\nyear\nago,\nsaying\nit\nexpects\nthe\nworld\neconomy\nto\nslow\nfurther\nin\nthe\ncoming\nyears.Global\ngrowth\nwas\nprojected\nat\n3.2\npercent\nthis\nyear\nand\n3.1\npercent\nnext\nyear,\na\ncumulative\n0.2\npercentage\npoint\ndowngrade\nsince\nforecasts\na\nyear\nearlier,\nthe\nIMF\nsaid\nin\nits\nOctober\nWorld\nEconomic\nOutlook,\npublished\non\nTuesday\nat\nthe\nstart\nof\nthe\nannual\nIMF/World\nBank\nautumn\nmeetings.The\nIMF's\nprojection\nfor\nChina,",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.iqilu.com",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "IMF World Economic Outlook 2025 China growth forecast site:tradingeconomics.com"
+        },
+        {
+          "title": "Why the IMF is Correct to Bet on China's Economic Pivot--China Economic Net",
+          "url": "http://en.ce.cn/Insight/202601/t20260122_2720948.shtml",
+          "snippet": "BY\nHASAN\nMUHAMMADEditor's\nNote:\nThe\nwriter\nis\na\nfreelance\ncolumnist\non\ninternational\naffairs\nbased\nin\nKarachi,\nPakistan.\nThe\narticle\nreflects\nthe\nauthor's\nopinions\nand\nnot\nnecessarily\nthe\nviews\nof\nChina\nEconomic\nNet.The\nglobal\neconomic\nlandscape\nhas\nspent\nthe\nlast\ntwo\nyears\ndefined\nby\na\nsingular,\nlooming\nanxiety:\nthe\nprospect\nof\na\nfragmented\nworld\norder.\nFrom\nthe\nvantage\npoint\nof\nearly\n2026,\nthe\nrhetoric\nof\ndecoupling\nand\nthe\nfriction\nof\ntariff\nshocks\nappeared,\nat\ntimes,\nto\nbe\nthe\nnew\npermanent\ngravity\nof\ninternational\ntrade.\nYet,\nthe\nInternational\nMonetary\nFund’s\nJanuary\n2026\nWorld\nEconomic\nOutlook\nupdate\noffers\na\ndifferent,\nmore\nnuanced\nreality.\nBy\nraising\nits\n2026\ngrowth\nforecast\nfor\nChina\nto\n4.5\npercent\nand\nfor\nthe\nglobal\neconomy\nto\n3.3\npercent,\nthe\nFund\nis\nacknowledging\na\nprofound\nada",
+          "score": null,
+          "source": "bocha",
+          "domain": "en.ce.cn",
+          "matchedTokens": 6,
+          "relevanceScore": 1,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 1,
+          "subQuery": "IMF World Economic Outlook 2025 China growth forecast site:tradingeconomics.com"
+        },
+        {
+          "title": "IMF raises China's 2025 economic growth forecast to 5.0%_英语频道_央视网(cctv.com)",
+          "url": "https://english.cctv.com/2025/12/11/ARTIdQY64bV0vePBe4t8GjpH251211.shtml",
+          "snippet": "The\nIMF\nhas\nrevised\nup\nits\nforecast\nof\nChina's\neconomic\ngrowth\nto\n5\npercent\nin\n2025,\nthanks\nto\nthe\nremarkable\nresilience\nit\nhas\nshown,\nsaid\nKristalina\nGeorgieva,\nthe\nIMF's\nmanaging\ndirector,\nat\na\npress\nconference\nin\nBeijing\non\nWednesday.The\nimproved\noutlook,\n0.2\npercentage\npoint\nhigher\nthan\nthe\nprevious\nestimate,\nwas\ndriven\nby\nwelcome\nmacroeconomic\npolicy\nstimulus\nmeasures\nand\nlower-than-expected\ntariffs\non\nChina's\nexports,\naccording\nto\nIMF.It\nalso\nraised\nits\nforecast\nof\nGDP\ngrowth\nto\n4.5\npercent\nin\n2026,\nup\n0.3\npercentage\npoints.However\nimbalances\nin\nthe\neconomy\nstill\npersists,\nincluding\nthe\nprolonged\nproperty\nsector\nadjustment,\nweak\ndomestic\ndemand\nand\ndeflationary\npressures,\nthe\nIMF\nsaid\nin\na\npress\nrelease.Speaking\nabout\nChina's\n15th\nFive-Year\nPlan\nrecommendations,\nshe\nemphasized\nthat",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.cctv.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.9533,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.9533,
+          "subQuery": "IMF World Economic Outlook 2025 China growth forecast"
+        },
+        {
+          "title": "海外之声 | IMF总裁最新演讲:中国经济需加快转向消费驱动增长_腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20260111A043YL00",
+          "snippet": "We\nhave\nupgraded\nour\nprojections\nfor\nChina's\ngrowth\nto\n5\npercent\nin\n2025\nand\n4.5\npercent\nin\n2026.\nThese\nare\nupward\nrevisions\nof\n0.2\nand\n0.3\npercentage\npoints,\nrespectively,\nfrom\nour\nOctober\nWorld\nEconomic\nOutlook.\nThey\nreflect\nboth\nstrong\nexports\nand\nwelcome\nfiscal\nstimulus.\nThis\nresilient\ngrowth\nhas\nsupported\nhousehold\nincomes,\nwhich\nis\nparticularly\nimportant\nat\na\ntime\nwhen\nconsumer\nconfidence\nis\nweak.\nChina\nis\ncontributing\nabout\n30\npercent\nto\nglobal\ngrowth.This\noutlook\nprovides\na\nconducive\nenvironment\nfor\nthe\nChinese\nauthorities\nto\naddress\nthe\nsignificant\nand\npressing\nchallenges\nthe\neconomy\nfaces.\nThe\nauthorities\nrecognize\nthese\nchallenges\nand\nare\ntaking\nsteps\nin\nthe\nright\ndirection.\nWe\nare\nencouraging\nthem\nto\nmove\nmore\nforcefully\nand\nwith\ngreater\nurgency.Domestic\ndemand\nin\nChina\nhas\nbee",
+          "score": null,
+          "source": "bocha",
+          "domain": "news.qq.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "IMF World Economic Outlook 2025 China growth forecast"
+        },
+        {
+          "title": "Guan Tao:GDP goal for 2025 may stay at around 5%",
+          "url": "https://new.qq.com/rain/a/20250220A05MKB00",
+          "snippet": "Editor's note:This article was published in China Daily. The author is the global chief economist at BOC International (China).      The latest forecast from the International Monetary Fund suggests global economic growth will remain steady, with a projected growth rate of 3.2 percent in 2025.      Growth rates for developed economies and emerging markets are expected to be 1.8 percent and 4.2 percent, respectively, unchanged from the previous year.      However, the IMF also highlighted significant downside risks to the economic outlook, including the escalation of geopolitical conflicts that could further disrupt energy markets, the adoption of harmful trade and industrial policies by various countries, prolonged tightening of monetary policy, and the possibility of a sudden tightening o",
+          "score": null,
+          "source": "bocha",
+          "domain": "new.qq.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "IMF World Economic Outlook 2025 China growth forecast site:tradingeconomics.com"
+        },
+        {
+          "title": "IMF revises up China growth forecast for 2025 on policy support",
+          "url": "https://www.ehangzhou.gov.cn/2025-12/11/c_295918.htm",
+          "snippet": "The\nInternational\nMonetary\nFund\n(IMF)\non\nDec\n10\nraised\nits\nforecast\nfor\nChina's\neconomic\ngrowth\nin\n2025\nto\n5\npercent\nyear-on-year,\nup\nby\n0.2\npercentage\npoints\nfrom\nits\nprevious\nestimate\nin\nOctober.The\nupgrade\nfollowed\nthe\nconclusion\nof\nthe\nIMF's\n2025\nArticle\nIV\nConsultation\nmission\nto\nChina.\nAn\nIMF\nteam,\nled\nby\nMission\nChief\nfor\nChina\nSonali\nJain-Chandra,\nconducted\nvisits\nto\nBeijing\nand\nShanghai\nfrom\nDec\n1\nto\n10,\naccording\nto\nan\nIMF\nstatement.The\nteam\nheld\nconstructive\ndiscussions\nwith\nsenior\nofficials\nfrom\nthe\ngovernment,\nthe\nPeople's\nBank\nof\nChina,\nprivate\nsector\nrepresentatives,\nand\nacademics\non\neconomic\ndevelopments,\nrisks,\nand\npolicy\npriorities,\nit\nsaid.\"China's\neconomy\nhas\nshown\nnotable\nresilience\ndespite\nfacing\nmultiple\nshocks\nin\nrecent\nyears,\"\nsaid\nJain-Chandra.\nShe\nnoted\nthat\nthe",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.ehangzhou.gov.cn",
+          "matchedTokens": 4,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "IMF World Economic Outlook 2025 China growth forecast"
+        },
+        {
+          "title": "IMF revises up China growth forecast for 2025 on policy support",
+          "url": "https://english.www.gov.cn/news/202512/10/content_WS69397d02c6d00ca5f9a08071.html",
+          "snippet": "BEIJING,\nDec.\n10\n--\nThe\nInternational\nMonetary\nFund\n(IMF)\non\nWednesday\nraised\nits\nforecast\nfor\nChina's\neconomic\ngrowth\nin\n2025\nto\n5\npercent\nyear\non\nyear,\nup\nby\n0.2\npercentage\npoints\nfrom\nits\nprevious\nestimate\nin\nOctober.\nThe\nupgrade\nfollowed\nthe\nconclusion\nof\nthe\nIMF's\n2025\nArticle\nIV\nConsultation\nmission\nto\nChina.\nAn\nIMF\nteam,\nled\nby\nMission\nChief\nfor\nChina\nSonali\nJain-Chandra,\nconducted\nvisits\nto\nBeijing\nand\nShanghai\nfrom\nDec.\n1\nto\n10,\naccording\nto\nan\nIMF\nstatement.\nThe\nteam\nheld\nconstructive\ndiscussions\nwith\nsenior\nofficials\nfrom\nthe\ngovernment,\nthe\nPeople's\nBank\nof\nChina,\nprivate\nsector\nrepresentatives,\nand\nacademics\non\neconomic\ndevelopments,\nrisks,\nand\npolicy\npriorities,\nit\nsaid.\n\"China's\neconomy\nhas\nshown\nnotable\nresilience\ndespite\nfacing\nmultiple\nshocks\nin\nrecent\nyears,\"\nsaid\nJain-",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.www.gov.cn",
+          "matchedTokens": 4,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "IMF World Economic Outlook 2025 China growth forecast"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "IEA World Energy Outlook 2024 China energy security",
+      "researchGoal": "能源通道和转型",
+      "category": "general",
+      "intentTokens": [
+        "iea",
+        "world",
+        "energy",
+        "outlook",
+        "security",
+        "能源通道和转型"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "IEA World Energy Outlook 2024 China energy security"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0.125,
+        "maxDomainRatio": 0.125,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "China",
+          "url": "https://www.iea.org/countries/china",
+          "snippet": "World Energy Outlook 2024\n Flagship report — October 2024 \n China’s growing energy needs are increasingly met by renewables, natural gas and electricity. The scale of China’s future electricity demand and the challenge of decarbonising the power supply help explain why global investment in electricity overtook that of oil and gas for the first time in 2016, and why electricity security is moving firmly up the policy agenda. That said, cost reductions for renewables are not sufficient on their own to secure efficient decarbonisation or reliable supply. \n Between 2019 and 2024, China will account for 40% of global renewable capacity expansion, driven by improved system integration, lower curtailment rates and enhanced competitiveness of both solar PV and onshore wind. During the same period,",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.iea.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "IEA World Energy Outlook 2024 China energy security"
+        },
+        {
+          "title": "IEA国际能源署:2024年世界能源展望报告(英文版).pdf - 外唐智库",
+          "url": "https://www.waitang.com/report/73219581.html",
+          "snippet": "The IEA's flagship World Energy Outlook, published every year, is the most authoritative global source of energy analysis and projections. It identifies and explores the biggest trends in energy demand and supply, as well as what they mean for energy security, emissions and economic development.This year’s Outlook comes against a backdrop of escalating risks in the Middle East and heightened geopolitical tensions globally, and explores a range of energy security issues that decision maker",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.waitang.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "IEA World Energy Outlook 2024 China energy security"
+        },
+        {
+          "title": "World Energy Outlook 2024",
+          "url": "https://m.sohu.com/sa/828476512_121676001",
+          "snippet": "今天分享的是:World Energy Outlook 2024\n报告共计:398页\n《世界能源展望2024》由国际能源署(IEA)发布,对全球能源形势进行了全面分析与展望,主要内容包括:\n1. 能源市场现状与趋势\n- 能源需求与供应变化:2023年全球能源需求增长2.1%,化石燃料满足了67%的需求增长。未来能源需求增长将放缓,2023 - 2035年全球能源需求年均增长0.7%,2035 - 2050年降至0.4%。可再生能源发展迅速,其在能源供应中的占比不断提高,2023 - 2035年全球可再生能源供应年均增长6.4%,2035 - 2050年为4.3%。\n- 能源价格走势:预计未来石油和天然气价格将呈下降趋势,煤炭价格也将有所降低。这主要是由于市场供需关系变化、能源转型加速以及技术进步等因素导致。如美国原油产量增加、天然气市场供应增加以及可再生能源对煤炭的替代作用增强等。\n2. 能源转型进展与挑战\n- 可再生能源发展:太阳能和风能装机容量增长显著,2023年太阳能光伏新增装机容量425GW,风能新增装机容量116GW。但可再生能源发展面临电网整合、储能等挑战,如中国太阳能光伏装机容量增长迅速,但电网整合面临一定压力。",
+          "score": null,
+          "source": "bocha",
+          "domain": "m.sohu.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "IEA World Energy Outlook 2024 China energy security"
+        },
+        {
+          "title": "国际能源署《2024年世界能源展望》报告(英文)",
+          "url": "https://www.wells.org.cn/home/Literature/detail/id/4490.html",
+          "snippet": "——World Energy Outlook 2024 创作年代:2024 文献语种:英文 摘要 2024年10月16日,国际能源署(IEA)发布最新的《2024年世界能源展望》报告。国际能源署称,随着各国政府在本世纪末加速向清洁能源转型,化石燃料可能很快就会变得更加便宜和更加丰富。世界能源监管机构已发出信号,宣布一个新能源时代已经到来,在这个时代,各国可以获得比经济增长所需更多的石油、天然气和煤炭,从而降低家庭和企业需要支付的价格。 关键词: 国际能源署 IEA 能源 新能源 化石能源 化石燃料 电力 正文",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.wells.org.cn",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "IEA World Energy Outlook 2024 China energy security"
+        },
+        {
+          "title": "2024年世界能源展望 World Energy Outlook - 豆丁网",
+          "url": "https://www.docin.com/p-4767958705.html",
+          "snippet": "2024-11-18 上传 WorldEnergyOutlook2024INTERNATIONALENERGYAGENCYIEAmembercountries:AustraliaAustriaBelgiumCanadaCzechRepublicDenmarkEstoniaFinlandFranceGermanyGreeceHungaryIrelandItalyJapanKoreaLithuaniaLuxembourgMexicoNetherlandsNewZealandNorwayPolandPortugalSlovakRepublicSpainSwedenSwitzerlandRepublicofTürkiyeUnitedKingdomUnitedStatesTheEuropeanCommissionalsoparticipatesintheworkoftheIEAIEAassociationcountries:ArgentinaBrazilChinaEgyptIndiaIndonesiaKenyaMoroccoSenegalSingaporeSouthAfricaThailandUkraineTheIEAexaminestheullspectrumoenergyissuesincludingoil,gasandcoalsupplyanddemand,renewableenergytechnologies,electricitymarkets,energyeiciency,accesstoenergy,demandsidemanagementandmuchmore.Throughitswork,theIEAadvocatespoliciesthatwillenhancethereliability,aordabilityandsustainabilityo",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.docin.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "IEA World Energy Outlook 2024 China energy security"
+        },
+        {
+          "title": "Nation set to boost energy security",
+          "url": "http://english.www.gov.cn/news/202412/14/content_WS675ce85ac6d0868f4e8edf3d.html",
+          "snippet": "China is set to further enhance its energy self-sufficiency and expand its renewable energy dominance in the coming years, according to a report released during the International Energy Executive Forum 2024 held in Beijing on Wednesday. China's energy self-sufficiency rate has climbed to an impressive 85 percent, or 5 billion metric tons of standard coal equivalent, in 2024, a five percentage point increase compared to a decade ago, according to the report released by the China National Petroleum Corp Economics and Technology Research Institute. This is expected to further rise to 6 billion tons of standard coal equivalent, climbing to 95 percent by 2060, driven by accelerated innovation in exploration and the scaling up of renewable energy systems, it said. China has made significant stri",
+          "score": null,
+          "source": "bocha",
+          "domain": "english.www.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.4533,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.4533,
+          "subQuery": "IEA World Energy Outlook 2024 China energy security"
+        },
+        {
+          "title": "Institutional Repository of Peking University: China's 2024 Energy Law: an integrated approach to energy security",
+          "url": "https://ir.pku.edu.cn/handle/20.500.11897/756860",
+          "snippet": "AbstractThis\nArticle\nexamines\nChina's\n2024\nEnergy\nLaw\nthrough\nfour\ndimensions\nof\nenergy\nsecurity:\navailability,\naccessibility,\naffordability,\nand\nacceptability.\nAs\nChina's\nfirst\ncomprehensive\nenergy\nlegislation,\nthe\nlaw\nestablishes\nan\nintegrated\nlegal\nframework\nthat\ncoordinates\npreviously\nfragmented\nsector-specific\nregulations,\naddressing\ncontemporary\nchallenges\nof\nclimate\nchange\nand\nenergy\nsecurity.\nThe\nanalysis\nreveals\nhow\nthe\nlaw\nestablishes\nmarket-oriented\nreforms\nwhile\nmaintaining\nnecessary\nregulatory\noversight,\nparticularly\nthrough\nits\npricing\nmechanisms\nand\nanti-monopoly\nprovisions.\nThe\nlegislation\nadvances\nChina's\ntransition\nto\nclean\nenergy\nby\nincorporating\ncarbon\nneutrality\nobjectives,\nestablishing\nGreen\nElectricity\nCertificate\nsystems,\nand\nmandating\ncleaner\nuse\nof\nfossil\nfuels,\nw",
+          "score": null,
+          "source": "bocha",
+          "domain": "ir.pku.edu.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "IEA World Energy Outlook 2024 China energy security"
+        },
+        {
+          "title": "Nation set to boost energy security - Chinadaily.com.cn",
+          "url": "https://global.chinadaily.com.cn/a/202412/14/WS675ccc7ba310f1265a1d2ddb.html",
+          "snippet": "Report pegs self-sufficiency rate at 85% this year, 95% by 2060 By Zheng Xin | China Daily | Updated: 2024-12-14 08:08 Technicians install solar panels in Golmud, Qinghai province. WANG LEI/CHINA NEWS SERVICE China is set to further enhance its energy self-sufficiency and expand its renewable energy dominance in the coming years, according to a report released during the International Energy Executive Forum 2024 held in Beijing on Wednesday. China's energy self-sufficiency rate has climbed to an impressive 85 percent, or 5 billion metric tons of standard coal equivalent, in 2024, a five percentage point increase compared to a decade ago, according to the report released by the China National Petroleum Corp Economics and Technology Research Institute. This is expected to further rise to 6",
+          "score": null,
+          "source": "bocha",
+          "domain": "global.chinadaily.com.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "IEA World Energy Outlook 2024 China energy security"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "OPEC annual statistical bulletin China crude imports",
+      "researchGoal": "中国与中东能源联系",
+      "category": "general",
+      "intentTokens": [
+        "opec",
+        "annual",
+        "statistical",
+        "bulletin",
+        "crude",
+        "imports",
+        "中国与中东能源联系"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "OPEC annual statistical bulletin China crude imports"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.125,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "China’s crude oil imports surpassed 10 million barrels per day in 2019_信德海事网-专业海事信息咨询服务平台",
+          "url": "https://xindemarinenews.com/en/COMMODITIES/2020/0324/19225.html",
+          "snippet": "2020-03-24 10:49 By: xinde marine news China’s annual crude oil imports in 2019 increased to an average of 10.1 million barrels per day (b/d), an increase of 0.9 million b/d from the 2018 average. China remains the world’s top crude oil importer, surpassing the United States in 2017. China’s new refinery capacity and strategic inventory stockpiling, combined with flat domestic oil production, were the major factors contributing to the increase in China’s crude oil imports in 2019. In 2019, 55% of China’s crude oil imports came from countries within the Organization of the Petroleum Exporting Countries (OPEC), the smallest share since at least 2005. China’s crude oil imports from Saudi Arabia increased by more than 0.5 million b/d in 2019 to 1.7 million b/d, or 16% of total crude oil",
+          "score": null,
+          "source": "bocha",
+          "domain": "xindemarinenews.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "OPEC annual statistical bulletin China crude imports"
+        },
+        {
+          "title": "EIA: More Chinese crude oil imports coming from non-OPEC countries",
+          "url": "http://www.hydrocarbonprocessing.com/news/2017/04/eia-more-chinese-crude-oil-imports-coming-from-non-opec-countries",
+          "snippet": "China is the world’s largest net importer of crude oil, and in recent years, China’s crude oil imports have increasingly come from countries outside the Organization of the Petroleum Exporting Countries (OPEC). While OPEC countries still made up most (57%) of China’s 7.6 MMbpd of crude oil imports in 2016, crude oil from non-OPEC countries made up 65% of the growth in China’s imports between 2012 and 2016. Leading non-OPEC suppliers included Russia (14% of total imports), Oman (9%), and Brazil (5%). Courtesy of EIA. On an average annual basis, China’s crude oil imports increased by 2.2 MMbpd between 2012 and 2016, and the non-OPEC countries’ share increased from 34% to 43% over the period. Market shares for China’s top three non-OPEC suppliers (Russia, Oman, and Brazil), all increased over",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.hydrocarbonprocessing.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "OPEC annual statistical bulletin China crude imports"
+        },
+        {
+          "title": "What Can We Tell from China's Crude Oil Imports? Petro Online",
+          "url": "https://www.petro-online.com/news/measurement-and-testing/14/breaking-news/what-can-we-tell-from-china39s-crude-oil-imports/44163",
+          "snippet": "As the biggest crude guzzler on the planet, China is a major influencer when it comes to the global oil market. So what can we tell from the latest data on China's crude oil imports? According to analysts there are some big winners and losers, with the statistics offering a picture of which exporters are doing the heavy lifting in terms of reducing supplies, and which countries are reaping the benefits of OPEC's efforts to rebalance the market. China imports soar by 12.3% In the first eight months of 2017 China imported over 281 million tonnes of crude, a figure that equates to around 8.44 million barrels per day (bpd). This represents a huge 12.3% jump on last year's statistics , and confirms that China will be a major contributor to the International Energy Agency prediction that world o",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.petro-online.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "OPEC annual statistical bulletin China crude imports"
+        },
+        {
+          "title": "China imports of US oil increase at unprecedented speed - People's Daily Online",
+          "url": "http://en.people.cn/n3/2017/0709/c90000-9239203.html",
+          "snippet": "China imported nearly 100,000 barrels of crude oil per day from the US in the first five months of 2017, 10 times the average in 2016, according to data by the Chinese customs. The upward trend seems to be picking up speed. In April and May, imports surged to more than 180,000 barrels per day on average. In February, China became the biggest buyer of US crude oil, surpassing Canada, at a time when OPEC was scaling back its output, according to Bloomberg. China's own falling production, political uncertainty in the Middle East – on which China has long depended for fuel – and the cheaper price of US oil have contributed to the increase in imports. US oil producers have welcomed China's demand, as opening the taps helps pull them out of a nearly three-year-long price slump that has hurt the",
+          "score": null,
+          "source": "bocha",
+          "domain": "en.people.cn",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "OPEC annual statistical bulletin China crude imports"
+        },
+        {
+          "title": "Crude oil import up 11% in first half",
+          "url": "https://www.chinadaily.com.cn/bizchina/2008-07/11/content_6837576.htm",
+          "snippet": "Economy Markets Industries Insights Reports Events Slides Photos Related Oil imports up 12.7% in first 5 months China Jan-Apr oil import volume up 10% China imports record 163m tons of crude oil last year Crude oil import up 11% in first half (Xinhua) China, the world's second-largest energy consumer, imported 11 percent more crude oil in the first half of 2008 than in the year-earlier period. Crude imports stood at 90.53 million tons, the General Administration of Customs said on Thursday. The growth rate was down 0.2 percentage points from last year. The imports were valued at $64.98 billion, up 85.8 percent, as world prices surged. Import prices hit a record high of $849.10 per ton in June. Angola, Saudi Arabia, and Iran were the top three oil suppliers. China also imported 21.01 millio",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.chinadaily.com.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "OPEC annual statistical bulletin China crude imports"
+        },
+        {
+          "title": "Crude oil import up 11% in first half -- china.org.cn",
+          "url": "http://www.china.org.cn/business/2008-07/11/content_15994244.htm",
+          "snippet": "Adjust font size:  China, the world's second-largest energy consumer, imported 11 percent more crude oil in the first half of 2008 than in the year-earlier period. Crude imports stood at 90.53 million tons, the General Administration of Customs said on Thursday. The growth rate was down 0.2 percentage points from last year. The imports were valued at $64.98 billion, up 85.8 percent, as world prices surged. Import prices hit a record high of $849.10 per ton in June. Angola, Saudi Arabia, and Iran were the top three oil suppliers. China also imported 21.01 million tons of refined oil products in the first half, up 16.4 percent year-on-year. Meanwhile, the country exported 2.37 million tons of crude and 7.88 million tons of refined products, up 30.6 percent and down 0.3 percent, respectively,",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.china.org.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "OPEC annual statistical bulletin China crude imports"
+        },
+        {
+          "title": "China to leapfrog US in oil imports by 2017 - Headlines, features, photo and videos from ecns.cnchinanewschinanewsecnscns",
+          "url": "http://www.ecns.cn/business/2013/08-22/78119.shtml",
+          "snippet": "China will surpass the United States as the biggest crude oil importer by 2017 as its economy continues to grow and as Chinese drivers push up demand for fuel, according to a report on Tuesday by global energy consultancy Wood Mackenzie. According to the report, China will spend $500 billion annually on crude imports by 2020. \"The price China pays will far outstrip the peak cost ever incurred by the US of $335 billion annually with US import spend falling to only $160 billion annually by 2020,\" the report said. From 2005 to 2020, China's oil imports will rise from 2.5 million barrels per day to 9.2 million barrels a day. US imports, on the other hand, will fall from a peak of 10.1 to 6.8 million barrels per day within the same period. That roughly represents a 360 percent increase in China",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.ecns.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "OPEC annual statistical bulletin China crude imports"
+        },
+        {
+          "title": "- China Imports Crude Oil in August MarketNews--Chinese Science Information Research Institute-中科纵横信息网",
+          "url": "http://www.zkreport.com/yuanchuang/?type=detail&id=2030",
+          "snippet": "Hotline TEL:010-84675230 FAX:010-84673367 E-MAIL: service@zkreport.com China Imports Crude Oil in August Go to: home >> MarketNews >> Energy >> Energy 【Topic】: 【Time】: 2010.10 【TEL】: 010-84675230 【FAX】: 010-84673367 China Imports 20.9 Million Tons of Crude Oil in August China's crude oil imports were 20.9 million tons or 4.94 million barrels per day in August, up from the 19 million tons recorded in July or 18.47 million tons in the same month of last year, according to statistics released by the General Administration of Customs of China. However, the August figure is significantly lower than June, when the country imported a record 22.27 million tons of crude oil. In the first seven months of this year, the country imported 157.87 million tons of crude oil, 22.6% more than in the same pe",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.zkreport.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "OPEC annual statistical bulletin China crude imports"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "SIPRI military expenditure Middle East 2024",
+      "researchGoal": "中东冲突强度与军费",
+      "category": "general",
+      "intentTokens": [
+        "sipri",
+        "military",
+        "expenditure",
+        "middle",
+        "east",
+        "中东冲突强度与军费"
+      ],
+      "engineUsed": [
+        "searxng"
+      ],
+      "subQueries": [
+        "SIPRI military expenditure Middle East 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.375,
+        "fallbackReasons": [
+          {
+            "subQuery": "SIPRI military expenditure Middle East 2024",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0.0625"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "3. Military expenditure | SIPRI",
+          "url": "http://www.sipri.org/yearbook/2025/03",
+          "snippet": "and Oceania (+46 per cent), the Americas (+19 per cent), the Middle East (+19 per cent) and Africa (+11 per cent). The United States remained by far the largest military spender in the world. Its expenditure of $997 billion in 2024 was 3.2 times more than the next biggest spender...",
+          "score": 0.5,
+          "source": "searxng",
+          "domain": "www.sipri.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "SIPRI military expenditure Middle East 2024"
+        },
+        {
+          "title": "Defence Spending: 2024's Total by Nation",
+          "url": "https://www.sogou.com/link?url=hedJjaC291MwzWuxQEdpNUqGCME4xhjh9RtB2j7pkCont7uIdBCnxc0BnrV_k77c9ZA0W1YrBpBb3_t5DZdy6Q..",
+          "snippet": "2025年7月4日- driven by numerous ongoing conflicts in the Middle East, Ukraine, and other ... SIPRI Military Expenditure Database to break down global defence outlays by ...",
+          "score": 0.25,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "SIPRI military expenditure Middle East 2024"
+        },
+        {
+          "title": "双语新闻:2024年全球军费开支达2.7万亿美元 - 英语家园",
+          "url": "https://www.enfamily.cn/thread-1055230-1-1.html",
+          "snippet": "Heightened geopolitical tension saw increased military spending in all world regions, with particularly rapid growth in both Europe and the Middle East, data from the Stockholm International Peace Research Institute (SIPRI) showed. 地缘政治紧张局势加剧使得全球各地区军费开支均有所增加, 斯德哥尔摩国际和平...",
+          "score": 0.3333333333333333,
+          "source": "searxng",
+          "domain": "www.enfamily.cn",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "SIPRI military expenditure Middle East 2024"
+        },
+        {
+          "title": "Military spending increases, including in Israel, US, China...",
+          "url": "http://www.jpost.com/israel-news/defense-news/article-852325",
+          "snippet": "\"Despite widespread expectations that many Middle Eastern countries would increase their military spending in 2024, major rises were limited to Israel and Lebanon,\" said Zubaida Karim, Researcher with the SIPRI Military Expenditure and Arms Production Programme. \"Elsewhere, countries either did not signi...",
+          "score": 0.25,
+          "source": "searxng",
+          "domain": "www.jpost.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "SIPRI military expenditure Middle East 2024"
+        },
+        {
+          "title": "SIPRI Military Expenditure Database | SIPRI",
+          "url": "https://www.sogou.com/link?url=hedJjaC291M3CgHdqBmS7SkjQw9XTH2ytAcU60fk_P34i2gziA9Msg..",
+          "snippet": "The SIPRI Military Expenditure Database contains consistent time series on the military spending of countries for the period 1949–2024. The database is updated annually, which may ...",
+          "score": 1,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "SIPRI military expenditure Middle East 2024"
+        },
+        {
+          "title": "Military expenditure | SIPRI",
+          "url": "http://www.sipri.org/research/armament-and-disarmament/arms-and-military-expenditure/military-expenditure",
+          "snippet": "The military expenditure project is fundamentally data driven. At the heart of the project is SIPRI’s unique, freely available,Military Expenditure Database. The database is updated annually, both with new data",
+          "score": 1,
+          "source": "searxng",
+          "domain": "www.sipri.org",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "SIPRI military expenditure Middle East 2024"
+        },
+        {
+          "title": "Visualized: Global Military Spending as a Share of GDP in 2024",
+          "url": "https://www.sogou.com/link?url=hedJjaC291MwzWuxQEdpNUqGCME4xhjh9RtB2j7pkCqxARQL3BQftv_GQ-zCRlBofXTW4pSHQql5Z5IPBA2IOnXUzT5_v_bVjYeQESKnyx8skcnXFqRD28QP2mR1Y9Za",
+          "snippet": "2025年5月21日- NATO Military Expenditure in 2024 In 2014, the NATO alliance set a guideline for members to spend at least 2% of their GDP on defense. According to SIPRI...",
+          "score": 0.3333333333333333,
+          "source": "searxng",
+          "domain": "www.sogou.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "SIPRI military expenditure Middle East 2024"
+        },
+        {
+          "title": "Global military spending jumped more in 2024 than any year...",
+          "url": "http://www.cbsnews.com/news/global-military-spending-2024-highest-since-cold-war-sipri-data/",
+          "snippet": "SIPRI said Iran's military expenditure fell in real terms by 10% to $7.9 billion, despite itsinvolvement in regional conflicts. U.S. military spending grew by 5.7% to $997 billion, amounting to 66% of NATO spending in 2024 and 37% of global military spending. ...",
+          "score": 0.2,
+          "source": "searxng",
+          "domain": "www.cbsnews.com",
+          "matchedTokens": 3,
+          "relevanceScore": 0.5,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.5,
+          "subQuery": "SIPRI military expenditure Middle East 2024"
+        }
+      ],
+      "subErrors": []
+    },
+    {
+      "query": "UN Security Council resolution Gaza ceasefire 2024",
+      "researchGoal": "关键国际政治事件节点",
+      "category": "general",
+      "intentTokens": [
+        "security",
+        "council",
+        "resolution",
+        "gaza",
+        "ceasefire",
+        "关键国际政治事件节点"
+      ],
+      "engineUsed": [
+        "bocha"
+      ],
+      "subQueries": [
+        "UN Security Council resolution Gaza ceasefire 2024"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 8,
+        "trustedDomainRatio": 0,
+        "maxDomainRatio": 0.125,
+        "fallbackReasons": []
+      },
+      "results": [
+        {
+          "title": "UN Security Council approves Gaza ceasefire resolution  UN Web TV",
+          "url": "http://webtv.un.org/en/asset/k1o/k1oxg6lvf1",
+          "snippet": "Production Date Video Length 00:01:02 Asset Language Broadcasting UN Entity Geographic Subject Corporate Name Summary Update on the situation in Gaza: the United Nations Security Council approves a ceasefire resolution. View more View less Share Facebook Twitter Copy link Media Home Related Links UN Audiovisual Library Media for Professionals",
+          "score": null,
+          "source": "bocha",
+          "domain": "webtv.un.org",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "UN Security Council resolution Gaza ceasefire 2024"
+        },
+        {
+          "title": "U.N. Security Council adopts 1st resolution that endorses Gaza ceasefire plan - National  Globalnews.ca",
+          "url": "https://globalnews.ca/news/10558267/israel-hamas-gaza-ceasefire-un-security-council/",
+          "snippet": "Search Site theme toggle. Switch between light or dark mode Light Dark Share Close Share this item on Facebook facebook Share this item on Twitter twitter Send this page to someone via email email Sha Select Add to Home Screen Press Add Comments Close comments menu Advertisement Close X 2:08 War in Gaza: Israel, Hamas mulling ceasefire proposal from mediators The United Nation Security Council (UNSC) has approved a U.S.-backed ceasefire proposal aimed at ending the bloodshed in Gaza and securing the release of hostages taken on Oct. 7. But as Crystal Goomansingh reports, whilebluesky Copy article link Copy link Descrease article font size Increase article font size The U.N. Security Council on Monday approved its first resolution endorsing a cease-fire plan aimed at ending the eight-month",
+          "score": null,
+          "source": "bocha",
+          "domain": "globalnews.ca",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "UN Security Council resolution Gaza ceasefire 2024"
+        },
+        {
+          "title": "Statement on the Cabinet Meeting of Wednesday of 27 March 2024 | The Presidency",
+          "url": "https://www.thepresidency.gov.za/node/8021",
+          "snippet": "A.\nISSUES\nFROM\nTHE\nENVIRONMENT\n1.\nINTERNATIONAL\nMATTERS\n1.1.\nUN\nSecurity\nCouncil\nResolution\non\nGaza\n1.1.1.\nCabinet\nwelcomed\nthe\nUnited\nNations\nSecurity\nCouncil\nResolution\npassed\non\nMonday,\n25\nMarch\n2024\nthat\ndemand\nan\nimmediate\nceasefire\nfor\nthe\nHoly\nMonth\nof\nRamadan,\nthe\nunconditional\nrelease\nof\nall\nhostages,\nand\nthe\nurgent\nneed\nto\nexpand\nthe\nflow\nof\naid\ninto\nGaza.\n1.1.2.\nThis\nSecurity\nCouncil\nResolution\nis\na\nre-affirmation\nof\nthe\ncorrectness\nof\nSouth\nAfrica’s\nposition\non\nthe\nneed\nto\nprevent\nthe\ngenocide\nand\nthe\nviolations\nof\nthe\nhuman\nrights\nof\nPalestinians\nand\nthe\nrelease\nof\nhostages\nby\nHamas.\n1.1.3.\nUN\nSecurity\nCouncil\nresolutions\nare\nbinding\non\nthe\nparties\nand\nthe\nSecurity\nCouncil\nhas\nto\nensure\ncompliance\nwith\nits\nresolutions.\n1.1.4.\nThe\nadoption\nof\nthis\nResolution\nby\nthe\nUN\nSecurity",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.thepresidency.gov.za",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "UN Security Council resolution Gaza ceasefire 2024"
+        },
+        {
+          "title": "Indonesia welcomes UNSC resolution on ceasefire in Gaza Strip - ANTARA News",
+          "url": "https://en.antaranews.com/news/315741/indonesia-welcomes-unsc-resolution-on-ceasefire-in-gaza-strip",
+          "snippet": "Jakarta\n(ANTARA)\n-\nThe\nIndonesian\ngovernment\nwelcomed\nthe\nadoption\nof\nthe\nUnited\nNations\nSecurity\nCouncil\n(UNSC)\nresolution\non\nceasefire\nand\ncomprehensive\nresolution\nof\nthe\nconflict\nin\nthe\nGaza\nStrip\ndue\nto\nIsraeli\naggression\nsince\nOctober\n2023.\nUNSC\nResolution\n2735\n(2024)\nwas\nadopted\non\nMonday\n(June\n10)\nwith\nsupport\nfrom\n14\nUN\nSecurity\nCouncil\nmembers,\nincluding\nthe\nUnited\nStates,\nwho\nproposed\nthe\nthree-phase\nceasefire\nscheme\nin\nthe\nresolution.\nRussia\nabstained\nfrom\nthe\nvote.\n\"The\nadoption\nof\nUNSC\nResolution\n2735\n(2024)\non\nthe\nthree-phase\nceasefire\nproposal\nis\nlong\noverdue\nyet\nan\nimportant\nstep\nto\nstop\nthe\nongoing\natrocities\nagainst\nthe\npeople\nof\nPalestine\nand\ntowards\nachieving\nan\nimmediate\nand\npermanent\nceasefire\nin\nGaza,\"\nas\nstated\nby\nIndonesia's\nForeign\nMinistry\nin\nJakarta,\nTuesday.\nA",
+          "score": null,
+          "source": "bocha",
+          "domain": "en.antaranews.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "UN Security Council resolution Gaza ceasefire 2024"
+        },
+        {
+          "title": "South Africa: SA Welcomes Adoption of the UNSC Resolution On Gaza Ceasefire - allAfrica.com",
+          "url": "https://allafrica.com/stories/202403260264.html",
+          "snippet": "South Africa has expressed its support for the United Nations Security Council (UNSC) resolution calling for an immediate ceasefire in Gaza. This comes after the adoption of Resolution 2728 (2024) by the UNSC on Monday, which demands an \"immediate ceasefire\" in the Gaza Strip for the duration of the Muslim holy month of Ramadan, which ends in two weeks. While the United States of America abstained from the vote, the 14 other council members all voted in favour to none against the Security Council ceasefire resolution. \"South Africa is pleased that the Security Council has, at long last, demanded an immediate and lasting ceasefire for the month of Ramadan and the resolution must also propose that this ceasefire should lead to a lasting sustainable ceasefire,\" said International Relations an",
+          "score": null,
+          "source": "bocha",
+          "domain": "allafrica.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "UN Security Council resolution Gaza ceasefire 2024"
+        },
+        {
+          "title": "UN Security Council resolution demands Gaza ceasefire during Ramadan  The National",
+          "url": "https://www.thenationalnews.com/world/us-news/2024/03/25/un-security-council-adopts-gaza-ceasefire-resolution/",
+          "snippet": "UN Security Council resolution demands Gaza ceasefire during Ramadan Resolution passed with 14 votes in favour and one abstention, from the US United Nations",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.thenationalnews.com",
+          "matchedTokens": 5,
+          "relevanceScore": 0.8333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.8333,
+          "subQuery": "UN Security Council resolution Gaza ceasefire 2024"
+        },
+        {
+          "title": "UN Security Council adopts resolution demanding cease-fire in Gaza for Ramadan  GDToday",
+          "url": "https://www.newsgd.com/node_e75cadc545/f72c008385.shtml",
+          "snippet": "Copied to clipboard Representatives vote on a draft resolution during a Security Council meeting at the UN headquarters in New York, on March 25, 2024. The Security Council on Monday adopted a",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.newsgd.com",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "UN Security Council resolution Gaza ceasefire 2024"
+        },
+        {
+          "title": "UN Security Council adopts first cease-fire for Gaza",
+          "url": "http://www.ecns.cn/news/2024-03-26/detail-ihcyyfhe2563611.shtml",
+          "snippet": "The United Nations Security Council on Monday adopted a resolution demanding an immediate cease-fire in Gaza for the holy month of Ramadan, marking the first such directive since the current Israeli-Palestinian conflict began on Oct 7, 2023. The resolution, put forward by the 10 nonpermanent members of the Security Council, was approved with 14 out of 15 votes. The United States, which had vetoed three previous cease-fire drafts, abstained from the vote, allowing the resolution to pass. The resolution demands \"an immediate cease-fire\" for Ramadan respected by all parties, \"leading to a permanent sustainable cease-fire\". It also demands an immediate and unconditional release of hostages and emphasizes \"the urgent need to expand the flow\" of aid into Gaza. Zhang Jun, China's permanent repres",
+          "score": null,
+          "source": "bocha",
+          "domain": "www.ecns.cn",
+          "matchedTokens": 4,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "UN Security Council resolution Gaza ceasefire 2024"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

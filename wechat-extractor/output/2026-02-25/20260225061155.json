@@ -1,0 +1,20 @@
+{
+  "title": "Star数已经达到了恐怖的322K,这3个爆火的GitHub开源项目无敌！",
+  "author": "大东实战",
+  "nickname": "大东实战",
+  "publishTime": "2026-02-25T03:10:49.000Z",
+  "digest": "",
+  "url": "https://mp.weixin.qq.com/s/wIwc8UqmGChXLt1xJ0d-Vg",
+  "content": "嗨喽各位宝子！又到开源项目盘点的时间了，公众号每天都会送上3款GitHub 开源项目，供大家学习使用！\n\n**1**\n\n##\n**copyparty**\n今天要认识的是copyparty\n拖一下文件，瞬间上传，这就是 copy party 一个 Python 文件搞定一切。\n这个文件秒传神器，100%完全开源。\nGitHub 一周疯涨17K star 手机、电脑、树莓派全部兼容，它不只是文件服务器，更是完整的数据管理中心，磁盘监控、权限控制、并发上传、状态追踪、企业级功能全都有。\n看这专业级界面，不光管文件，还能管项目，从个人播客到企业代码库，可用空间实时监控，上传队列状态一目了然，上传到一半断网没关系，重连秒恢复。\n这就是为极客量身定制的暴力美学。\n看这操作有多丝滑，直接拖文件到搜索框并发上传，自动优化磁盘空间实时监控，从只读到管理员权限控制精确到位。\n\nhttps://github.com/9001/copyparty\n\n**2**\n\n##\n**PandaWiki**\n今天要认识的是PandaWikiGitHub上这个开源的知识管理平台最近火了。\n一键构建文档、手册、FAQ、博客系统、AI协作、问答、搜索样样精通，在GitHub上迅速拿下6K star。\n不仅如此，Markdown编辑、多人协作、版本控制、权限管理、全文搜索、数据导出、再加AI辅助，这就是降维打击。\n那么部署有多简单？ROOT登录服务器，一条命令搞定，几分钟后直接可用。\n安装好后直接用左边目录结构，一目了然。\nMarkdown:编辑实时预览，多人同时编辑也不会冲突。\n搜一下马上找到，还有更多功能，权限管理，想怎么设就怎么设，版本记录随时能回退，而且完全开源，代码想看就看，企业用也完全够。\n\nhttps://github.com/chaitin/PandaWiki\n\n**3**\n\n##\n**workout-cool**\n今天要认识的是workout-cool它是一个开源免费的健身平台，既可以本地部署，也可以直接打开网页使用，选好器械和部位，训练计划立刻生成，每个动作都有详细的视频，跟着做就行，动作演示清晰详细。\n 跟着视频练就行，再也不怕动作不标准。\n练完还能打卡复盘，训练数据全记录。\n最重要的是完全免费，界面清爽无广告，赶快去试试吧。\n本地安装也简单，克隆仓库、安装依赖、启动开发环境localhost3000就可以访问。\n\nhttps://github.com/Snouzy/workout-cool\n\n**⚠️ 特别提醒：**\n别人花钱买信息，你只需要长按识别二维码：\n\n**--完--**\n\n读到这里说明你喜欢本公众号的文章，欢迎 **置顶（标星）**本公众号**大东实战**，这样就可以第一时间获取推送了~\n\n**觉得内容还不错的话，给我点个“在看”呗**\n\n            var first_sceen__time = (+new Date());\n            if (\"\" == 1 && document.getElementById('js_content')) {\n              document.getElementById('js_content').addEventListener(\"selectstart\",function(e){ e.preventDefault(); });\n            }\n\n                        预览时标签不可点",
+  "images": [
+    "https://mmbiz.qpic.cn/mmbiz_png/tjNL5vjsNMDGOicajOxh1FCtjFZSTXjaKwFv3gtvKBustk2WzVHtlRQPibxSzSJMPfJDYDibibGvkxbsOjwFdSH4zmNKfpQEBibgaCLgplAGlDeo/640?wx_fmt=png&from=appmsg",
+    "https://mmbiz.qpic.cn/sz_mmbiz_png/tjNL5vjsNMDnG7gYM0iarjXlibz4faKqC5hZEx8xOZJDGNsRyhia3VPw9SBoOo5iaYEf7LOWP0Ms1m0KYx2icib9Og0wOzRSmkyCfKz3V6huAuK2M/640?wx_fmt=png&from=appmsg",
+    "https://mmbiz.qpic.cn/sz_mmbiz_png/tjNL5vjsNMCYo31SnnriaPt7f1z3LVBPP3AV4Ql5fjXwnPCoayzBmNcrLiafOtGsO6x3kkkCe6a4mia9Iy1AkicCMCPUF5nBs25NTYlG7dteuwM/640?wx_fmt=png&from=appmsg",
+    "https://mmbiz.qpic.cn/mmbiz_png/osmqTRU96XH1WLhbG3G9ib4BfnMUboaWNhH8FvYP2CyfqPuXg1BwWHzO5KsQ4tiaU5svnYbnUiaCZiad2kmvItCs3w/640?wx_fmt=png&from=appmsg&tp=webp&wxfrom=5&wx_lazy=1#imgIndex=3",
+    "https://mmbiz.qpic.cn/mmbiz_gif/tR4PotgqHgWGiblicTAOSBQDXs0yWp66OA54ia73zKtqRmZvtZLXoDXV9IQMMibiadeAgNy2OVI7aGnDIllKR152vRQ/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=wxpic#imgIndex=5",
+    "https://mmbiz.qpic.cn/mmbiz_gif/q4vwes8O1svGNxVZkpl6DGxD7v9g6cX37C84qNZbr5eKu6dG6icJ8f7hfzOKpKez7s12IrF8jtWB0bvFHSXeyLg/640?wx_fmt=gif&wxfrom=5&wx_lazy=1&tp=wxpic#imgIndex=6"
+  ],
+  "contentLength": 1472,
+  "imageCount": 6,
+  "extractedAt": "2026-02-25T06:11:55.332Z"
+}

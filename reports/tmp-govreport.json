@@ -1,0 +1,185 @@
+{
+  "ok": true,
+  "engine": "auto",
+  "lang": "zh",
+  "maxResults": 10,
+  "thresholds": {
+    "minRelevanceRatio": 0.45,
+    "minRelevanceScore": 0.2
+  },
+  "generatedAt": "2026-03-05T03:07:05.043Z",
+  "results": [
+    {
+      "query": "site:gov.cn 2025 政府工作报告 全文",
+      "researchGoal": "政府工作报告官方链接",
+      "category": "general",
+      "intentTokens": [
+        "政府工作报告",
+        "全文",
+        "政府工作报告官方链接"
+      ],
+      "engineUsed": [
+        "searxng"
+      ],
+      "subQueries": [
+        "site:gov.cn 2025 政府工作报告 全文"
+      ],
+      "quality": {
+        "relevanceRatio": 1,
+        "relevantCount": 10,
+        "trustedDomainRatio": 0.2,
+        "maxDomainRatio": 0.1,
+        "fallbackReasons": [
+          {
+            "subQuery": "site:gov.cn 2025 政府工作报告 全文",
+            "reason": "grok_error:Grok HTTP 401 (model: grok-4-1-fast-non-reasoning): {\"error\":{\"message\":\"令牌无效，长度 38\",\"type\":\"authentication_error\",\"code\":\"invalid_token\"}} -> bocha_low_relevance:0.15"
+          }
+        ]
+      },
+      "results": [
+        {
+          "title": "政府工作报告（全文）",
+          "url": "https://sthjt.sc.gov.cn/sthjt/C168891/2025/3/12/9b9d407e7a634ac8b2b479ca1f95ba4d.shtml",
+          "snippet": "2025年3月12日 · 政府工作报告（全文） 过去一年，我国发展历程很不平凡。党的二十届三中全会胜利召开，对进一步全面深化改革、推进中国式现代化作出部署。我们隆重庆祝中华人民共和国成立75周 …",
+          "score": 0.6,
+          "source": "searxng",
+          "domain": "sthjt.sc.gov.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.7867,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.7867,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        },
+        {
+          "title": "政府工作报告_2025全国两会_中国网",
+          "url": "http://www.china.com.cn/lianghui/news/node_9015043.shtml",
+          "snippet": "2025年3月12日 · 政府工作报告 政府工作报告（全文） 2025-03-12 AI读政府工作报告：中国2024年“成绩单”亮眼 2025-03-11 政府工作报告里这些名词，释放出哪些新信号 ...",
+          "score": 0.39999999999999997,
+          "source": "searxng",
+          "domain": "www.china.com.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        },
+        {
+          "title": "2025政府工作报告全文",
+          "url": "https://cp.baidu.com/landing/tscp_doc/c07f26e016717d1b33bf23f25ddffbac",
+          "snippet": "《2025年国务院政府工作报告》是中国国务院总理李强代表国务院向十四届全国人大三次会议作的政府工作报告。以下为该报告的全文概要： 一、2024年工作回顾 过去一年，我国发展历程很不平凡。面对 …",
+          "score": 0.19999999999999998,
+          "source": "searxng",
+          "domain": "cp.baidu.com",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        },
+        {
+          "title": "2025年全国两会 - 求是网",
+          "url": "https://www.qstheory.cn/zt2025/2025qglh/index.htm",
+          "snippet": "《政府工作报告》全文 全国人民代表大会常务委员会工作报告 关于2024年国民经济和社会发展计划执行情况与2025年计划 草案的报告 关于2024年中央和地方预算执行情况与2025年中央和地方预算 草案 …",
+          "score": 0.13333333333333333,
+          "source": "searxng",
+          "domain": "www.qstheory.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        },
+        {
+          "title": "【中英文对照】2025年政府工作报告（全文）_中国翻译研究院",
+          "url": "http://www.catl.org.cn/2025-06/04/content_117925134.html",
+          "snippet": "2025年6月4日 · 3月5日，李强总理代表国务院在十四届全国人大三次会议上作《政府工作报告》。 [新华社记者 刘彬 摄] Chinese Premier Li Qiang delivers a government work report at the opening …",
+          "score": 0.12,
+          "source": "searxng",
+          "domain": "www.catl.org.cn",
+          "matchedTokens": 2,
+          "relevanceScore": 0.6667,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.6667,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        },
+        {
+          "title": "政府工作报告__中国政府网",
+          "url": "https://www.gov.cn/yaowen/liebiao/202503/content_7013163.htm",
+          "snippet": "新华社北京3月12日电 政府工作报告 ——2025年3月5日在第十四届全国人民代表大会第三次会议上 国务院总理 李强 3月5日，李强总理代表国务院在十四届全国人大三次会议上作《政府工作报告》。新华 …",
+          "score": 1.2,
+          "source": "searxng",
+          "domain": "www.gov.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.4533,
+          "trustedDomain": true,
+          "noiseDomain": false,
+          "finalScore": 0.4533,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        },
+        {
+          "title": "2025年国务院政府工作报告",
+          "url": "https://www.ynkjcx.com/Uploads/file/20250305/1741144874413678.pdf",
+          "snippet": "2025年3月5日 · 2025 年国务院政府工作报告 《2025年国务院政府工作报告》是中国国务院总理李强代表国务院向十四届全国人大三次会议作的政府工作报告。报告共分三个部分:2024 年工作回顾,2025年 …",
+          "score": 0.3,
+          "source": "searxng",
+          "domain": "www.ynkjcx.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        },
+        {
+          "title": "两会受权发布丨政府工作报告",
+          "url": "https://lianghui.huanqiu.com/article/4LpfeY6Bc8M",
+          "snippet": "7003383 7005136 7005137 4LpfeY6Bc8M lianghui.huanqiu.com article 两会受权发布丨政府工作报告 /e3pn4lb1l/fq8bi76jg/fq8bif6j3",
+          "score": 0.24,
+          "source": "searxng",
+          "domain": "lianghui.huanqiu.com",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        },
+        {
+          "title": "政府工作报告丨2025年经济社会发展主要目标任务顺利完成 ...",
+          "url": "https://www.thepaper.cn/newsDetail_forward_32703598",
+          "snippet": "1 小时前 · 政府工作报告说，2025年是很不平凡的一年。 党的二十届四中全会胜利召开，擘画了未来五年我国发展的宏伟蓝图。 我们隆重纪念中国人民抗日战争暨世界反法西斯战争胜利80周年，设立台湾 …",
+          "score": 0.17142857142857143,
+          "source": "searxng",
+          "domain": "www.thepaper.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        },
+        {
+          "title": "两会受权发布丨李强在政府工作报告中指出，“十四五”圆满 ...",
+          "url": "https://www.news.cn/politics/20260305/f17f7f68dba04f2296240e8df07939f1/c.html",
+          "snippet": "1 小时前 · 两会受权发布丨李强在政府工作报告中指出，“十四五”圆满收官，中国式现代化迈出新的坚实步伐- 新华社北京3月5日电 国务院总理李强5日在政府工作报告中指出，2025年是很不平凡的一年。党 …",
+          "score": 0.15,
+          "source": "searxng",
+          "domain": "www.news.cn",
+          "matchedTokens": 1,
+          "relevanceScore": 0.3333,
+          "trustedDomain": false,
+          "noiseDomain": false,
+          "finalScore": 0.3333,
+          "subQuery": "site:gov.cn 2025 政府工作报告 全文"
+        }
+      ],
+      "subErrors": []
+    }
+  ],
+  "errors": []
+}

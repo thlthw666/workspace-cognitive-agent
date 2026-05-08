@@ -1,0 +1,50 @@
+{
+  "question": "为什么中国能重生？写在中国两会召开和中东战火交映之际",
+  "mode": "deep",
+  "generatedAt": "2026-03-05T03:01:45.904Z",
+  "stats": {
+    "learningCount": 0,
+    "sourceCount": 0,
+    "coverage": {
+      "price": false,
+      "futures": false,
+      "supply": false,
+      "demand": false,
+      "cost": false,
+      "policy_trade": false
+    }
+  },
+  "learnings": [],
+  "followUpQuestions": [
+    "site:unesco.org China 5000 years civilization archaeology Liangzhu site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:chinadaily.com.cn Chinese civilization continuity discourse site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:britannica.com Abrahamic religions Middle East history site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:pewresearch.org religion middle east identity politics site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:worldbank.org MENA fragile conflict violence site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:icj-cij.org south africa v israel order 2024 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:csis.org china middle east diplomacy saudi iran site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+    "site:brookings.edu middle east regional order 2025 site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+  ],
+  "sources": [],
+  "reflection": {
+    "is_sufficient": false,
+    "knowledge_gap": [
+      "缺少price维度的有效证据",
+      "缺少futures维度的有效证据",
+      "缺少supply维度的有效证据",
+      "缺少demand维度的有效证据",
+      "缺少cost维度的有效证据",
+      "缺少policy_trade维度的有效证据",
+      "learnings 数量不足（当前0，目标至少12）",
+      "来源多样性不足（当前0，目标至少4）",
+      "必需维度未覆盖：price, futures, supply, demand, policy_trade, cost"
+    ],
+    "follow_up_queries": [
+      "site:unesco.org China 5000 years civilization archaeology Liangzhu site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "site:chinadaily.com.cn Chinese civilization continuity discourse site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "site:britannica.com Abrahamic religions Middle East history site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "site:pewresearch.org religion middle east identity politics site:100ppi.com OR site:mysteel.com OR site:eastmoney.com",
+      "site:worldbank.org MENA fragile conflict violence site:100ppi.com OR site:mysteel.com OR site:eastmoney.com"
+    ]
+  }
+}
